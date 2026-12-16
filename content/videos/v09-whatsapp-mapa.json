@@ -1,0 +1,136 @@
+{
+ "id": "v09-whatsapp-mapa",
+ "titulo": "#9 Todos venden por WhatsApp con Claude y nadie te muestra cómo",
+ "grupo": "A",
+ "palabraClave": "WHATSAPP",
+ "resaltar": [
+  "Claude",
+  "WHATSAPP",
+  "WhatsApp",
+  "cómo",
+  "Uno:",
+  "Dos:",
+  "Tres:",
+  "Cuatro:"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.2,
+   "vo": "Todo el mundo está usando Claude para vender por WhatsApp... y nadie te muestra cómo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "mapa-burbujas",
+    "modo": "todos",
+    "titulo": "Todos venden por WhatsApp con Claude…",
+    "resaltar": [
+     "WhatsApp",
+     "Claude…"
+    ]
+   }
+  },
+  {
+   "id": "vos",
+   "beat": "problema",
+   "segundos": 3.6,
+   "vo": "Mientras tanto, la dietética de Lucía, en Rosario: cero mensajes.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "mapa-burbujas",
+    "modo": "vos",
+    "titulo": "…y nadie te muestra cómo",
+    "resaltar": [
+     "cómo"
+    ]
+   }
+  },
+  {
+   "id": "p1",
+   "beat": "paso",
+   "segundos": 4.0,
+   "vo": "Uno: Claude separa a sus clientes en tres grupos. Frecuentes, dormidos y nuevos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "paso-campania",
+    "paso": 1,
+    "titulo": "Separa tus clientes"
+   }
+  },
+  {
+   "id": "p2",
+   "beat": "paso",
+   "segundos": 4.0,
+   "vo": "Dos: escribe un mensaje distinto para cada grupo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "paso-campania",
+    "paso": 2,
+    "titulo": "Un mensaje por grupo"
+   }
+  },
+  {
+   "id": "p3",
+   "beat": "paso",
+   "segundos": 3.8,
+   "vo": "Tres: elige el momento. Martes a las siete, cuando más leen.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "paso-campania",
+    "paso": 3,
+    "titulo": "Elige el momento"
+   }
+  },
+  {
+   "id": "p4",
+   "beat": "paso",
+   "segundos": 4.0,
+   "vo": "Cuatro: deja listas las respuestas a lo que siempre preguntan.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "paso-campania",
+    "paso": 4,
+    "titulo": "Respuestas listas"
+   }
+  },
+  {
+   "id": "loco",
+   "beat": "lo más loco",
+   "segundos": 4.4,
+   "vo": "Y lo más loco: el martes a la noche, a Lucía le empezaron a contestar.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "vuelven-respuestas",
+    "respuestas": [
+     "¿Me guardás granola?",
+     "¡Voy mañana!",
+     "¿Tenés mix de frutos?",
+     "Pasame la lista 🙌",
+     "¡Qué bueno volver!"
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.4,
+   "vo": "La campaña completa está en el Kit Negocio en Marcha. Comentá WHATSAPP y te la paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "WHATSAPP",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "la campaña de WhatsApp paso a paso"
+   }
+  }
+ ]
+}
