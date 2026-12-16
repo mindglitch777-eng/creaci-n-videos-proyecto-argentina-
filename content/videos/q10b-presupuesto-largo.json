@@ -1,0 +1,237 @@
+{
+ "id": "q10b-presupuesto-largo",
+ "titulo": "Las 4 partes de un presupuesto que cierra",
+ "grupo": "A",
+ "palabraClave": "PRESUPUESTO",
+ "resaltar": [
+  "Claude",
+  "PRESUPUESTO",
+  "primero",
+  "Kit",
+  "comunidad"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "El que responde primero se queda con el trabajo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "El que responde primero se queda con el trabajo.",
+    "resaltar": [
+     "primero"
+    ],
+    "efecto": "cronometro",
+    "objeto": "⏱️",
+    "estilo": "hud"
+   }
+  },
+  {
+   "id": "promesa",
+   "beat": "promesa",
+   "segundos": 3,
+   "vo": "Te enseño las cuatro partes de un presupuesto que se cierra.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-promesa",
+    "numero": "4",
+    "que": "partes de un presupuesto que cierra",
+    "segundos": 60,
+    "estilo": "hud"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "Porque si mandás un número suelto por WhatsApp, te clavan el visto.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "timeline": false,
+    "estilo": "hud",
+    "pov": "POV: mandaste un número suelto y te clavaron el visto",
+    "contador": "DÍAS SIN RESPUESTA",
+    "hasta": 4,
+    "unidad": "",
+    "objeto": "🔧",
+    "expresion": "concentrado",
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f4a6a",
+    "barba": true
+   }
+  },
+  {
+   "id": "p1",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Uno: el problema, con sus palabras. No: arreglo de caño. Sí: pérdida bajo la bacha, con humedad en la pared. Así ve que lo escuchaste.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 1,
+    "nombre": "El problema",
+    "formula": "Lo que vi: [el problema con sus palabras].",
+    "malo": "Arreglo de caño",
+    "bueno": "Pérdida bajo la bacha, con humedad en la pared",
+    "porque": "Ve que lo escuchaste.",
+    "estilo": "hud",
+    "etiqueta": "PARTE",
+    "de": 4,
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f4a6a",
+    "barba": true
+   }
+  },
+  {
+   "id": "p2",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Dos: qué incluye y qué no. No: mano de obra. Sí: cambio de flexible y sellado, materiales incluidos. Así evitás el regateo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 2,
+    "nombre": "Qué incluye",
+    "formula": "Incluye: [trabajo y materiales]. No incluye: [extras].",
+    "malo": "Mano de obra",
+    "bueno": "Cambio de flexible y sellado, materiales incluidos",
+    "porque": "Evitás el regateo.",
+    "estilo": "hud",
+    "etiqueta": "PARTE",
+    "de": 4,
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f4a6a",
+    "barba": true
+   }
+  },
+  {
+   "id": "p3",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Tres: dos opciones de precio. No: un solo número. Sí: el arreglo hoy, o el arreglo más la llave nueva con garantía. Así elige entre tus opciones, no entre vos y otro.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 3,
+    "nombre": "Dos opciones",
+    "formula": "Opción A: [lo básico]. Opción B: [lo completo].",
+    "malo": "Un solo número",
+    "bueno": "Arreglo hoy, o arreglo + llave nueva con garantía",
+    "porque": "Elige entre tus opciones, no entre vos y otro.",
+    "estilo": "hud",
+    "etiqueta": "PARTE",
+    "de": 4,
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f4a6a",
+    "barba": true
+   }
+  },
+  {
+   "id": "p4",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Cuatro: cuándo y hasta cuándo. Sí: voy mañana a las nueve, y el precio vale hasta el viernes. Le das un motivo para decidir ya.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 4,
+    "nombre": "Cuándo y hasta cuándo",
+    "formula": "Voy el [día y hora]. Precio válido hasta el [fecha].",
+    "malo": "Avisame cualquier cosa",
+    "bueno": "Voy mañana 9 h. Precio válido hasta el viernes",
+    "porque": "Le das un motivo para decidir ya.",
+    "estilo": "hud",
+    "etiqueta": "PARTE",
+    "de": 4,
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f4a6a",
+    "barba": true
+   }
+  },
+  {
+   "id": "muro",
+   "beat": "muro",
+   "segundos": 5,
+   "vo": "Ahora, armar esto prolijo para cada cliente, desde el auto, entre obra y obra.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-muro",
+    "tarea": "Un presupuesto prolijo por cliente",
+    "porDia": 4,
+    "dias": 30,
+    "estilo": "hud",
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f4a6a",
+    "barba": true
+   }
+  },
+  {
+   "id": "llave",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Ahí entra Claude con el Kit Negocio en Marcha. Le mandás un audio y te devuelve el presupuesto con las cuatro partes.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 1,
+    "resultados": [
+     "Audio → presupuesto",
+     "Las 4 partes",
+     "PDF con tu marca"
+    ],
+    "estilo": "hud",
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f4a6a",
+    "barba": true
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá PRESUPUESTO y te sumo a la comunidad, donde está la plantilla. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "PRESUPUESTO",
+    "promesa": "te sumo a la comunidad",
+    "pantallaTexto": "Presupuesto enviado ✓",
+    "extra": "Primeros 30 de la comunidad: descuento en el Kit",
+    "estilo": "hud",
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f4a6a",
+    "barba": true
+   }
+  }
+ ]
+}
