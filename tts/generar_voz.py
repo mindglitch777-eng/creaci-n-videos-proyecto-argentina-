@@ -146,7 +146,9 @@ class Gemini:
 
     def __init__(self, voz: str, modelo: str, estilo: str, voces: dict[str, str] | None = None):
         self.voces = voces or {}
-        self.key = os.environ.get("GEMINI_API_KEY")
+        # varias claves separadas por coma: si una llega a su cupo diario, pasa a la siguiente
+        self.claves = [k.strip() for k in os.environ.get("GEMINI_API_KEY", "").split(",") if k.strip()]
+        self.key = self.claves[0] if self.claves else None
         if not self.key:
             raise SystemExit("Falta GEMINI_API_KEY (creala gratis en https://aistudio.google.com/apikey).")
         self.voz, self.modelo, self.estilo = voz, modelo, estilo
@@ -163,7 +165,7 @@ class Gemini:
             "contents": [{"parts": [{"text": f"{self.estilo} {texto}".strip()}]}],
             "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": speech},
         }
-        for intento in range(6):
+        for intento in range(12):
             req = urllib.request.Request(self.URL.format(m=self.modelo), data=json.dumps(cuerpo).encode(), method="POST")
             req.add_header("Content-Type", "application/json")
             req.add_header("x-goog-api-key", self.key)
@@ -172,6 +174,11 @@ class Gemini:
                     d = json.loads(r.read())
                 break
             except urllib.error.HTTPError as e:
+                if e.code == 429 and len(self.claves) > 1:
+                    self.claves.pop(0)
+                    self.key = self.claves[0]
+                    print("  … cupo agotado en esa clave, paso a la siguiente", file=sys.stderr)
+                    continue
                 if e.code in (429, 500, 503) and intento < 5:
                     espera = 15 * (intento + 1)
                     print(f"  … Gemini respondió {e.code}, reintento en {espera} s", file=sys.stderr)
