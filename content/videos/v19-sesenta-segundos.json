@@ -1,0 +1,143 @@
+{
+ "id": "v19-sesenta-segundos",
+ "titulo": "#19 Claude para tu negocio, desde cero, en 60 segundos",
+ "grupo": "E",
+ "palabraClave": "CERO",
+ "resaltar": [
+  "Claude",
+  "CERO",
+  "cero,",
+  "segundos.",
+  "Clientes:",
+  "Ventas:",
+  "Contenido:",
+  "Ideas:",
+  "Sistema:"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 3.6,
+   "vo": "Claude para tu negocio, desde cero, en sesenta segundos. Lavandería Burbujas. Largamos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "circuito-60",
+    "estacion": -1,
+    "tIni": 60.0,
+    "tFin": 50.6,
+    "titulo": "Claude para tu negocio, desde cero, en 60 segundos",
+    "resaltar": [
+     "Claude",
+     "cero,",
+     "60"
+    ]
+   }
+  },
+  {
+   "id": "e0",
+   "beat": "estación",
+   "segundos": 3.6,
+   "vo": "Clientes: la lista de quién no vuelve hace un mes.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "circuito-60",
+    "estacion": 0,
+    "tIni": 50.6,
+    "tFin": 38.0,
+    "resultado": "Quién no vuelve hace un mes"
+   }
+  },
+  {
+   "id": "e1",
+   "beat": "estación",
+   "segundos": 3.4,
+   "vo": "Ventas: combo lavado más planchado.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "circuito-60",
+    "estacion": 1,
+    "tIni": 38.0,
+    "tFin": 31.9,
+    "resultado": "Combo lavado + planchado"
+   }
+  },
+  {
+   "id": "e2",
+   "beat": "estación",
+   "segundos": 3.4,
+   "vo": "Contenido: cuatro posteos de la semana.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "circuito-60",
+    "estacion": 2,
+    "tIni": 31.9,
+    "tFin": 26.2,
+    "resultado": "4 posteos de la semana"
+   }
+  },
+  {
+   "id": "e3",
+   "beat": "estación",
+   "segundos": 3.6,
+   "vo": "Ideas: retiro y entrega a domicilio los viernes.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "circuito-60",
+    "estacion": 3,
+    "tIni": 26.2,
+    "tFin": 14.4,
+    "resultado": "Retiro y entrega los viernes"
+   }
+  },
+  {
+   "id": "e4",
+   "beat": "estación",
+   "segundos": 3.6,
+   "vo": "Sistema: una planilla con todos los pedidos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "circuito-60",
+    "estacion": 4,
+    "tIni": 14.4,
+    "tFin": 8.1,
+    "resultado": "Planilla de pedidos"
+   }
+  },
+  {
+   "id": "meta",
+   "beat": "lo más loco",
+   "segundos": 4.0,
+   "vo": "Y antes del cero: el negocio entero, en marcha.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "circuito-60",
+    "estacion": 5,
+    "tIni": 8.1,
+    "tFin": 0
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "Es el Kit Negocio en Marcha. Comentá CERO y arrancamos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "CERO",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "de cero a negocio en marcha"
+   }
+  }
+ ]
+}
