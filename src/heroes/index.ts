@@ -7,6 +7,7 @@ import {Fusion, KitAbre, MataAgenda, ResultadoAgenda, TarjetaModulo} from './age
 import {Compuerta, FotoEntra, MapaCompuertas, MaquinaFinal, Palanca} from './maquina';
 import {CajaSplit} from './caja';
 import {Avalancha, Cartero, Detective, Fotografo, Montania, Remate} from './dialogo';
+import {Carrera, Compartir} from './carrera';
 import {AgendaHolo, AntesDespues, CierreCTA, Embudo, Fabrica, GiroSello, GolpeNucleo, PasosOrbita, Radar, RedMensajes, Versus} from './futuro';
 
 // Escenas héroe a medida. En el JSON: {"tipo": "heroe", "heroe": "reloj-24h", ...props}
@@ -69,4 +70,7 @@ export const heroes: Record<string, React.FC<any>> = {
   fotografo: Fotografo,
   montania: Montania,
   remate: Remate,
+  // carrera novato vs pro (heroes/carrera.tsx)
+  carrera: Carrera,
+  compartir: Compartir,
 };
