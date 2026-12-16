@@ -57,8 +57,9 @@ const Cajon: React.FC<{x: number; y: number}> = ({x, y}) => (
   </g>
 );
 
-export const Vidriera: React.FC<{ancho?: number; triste?: boolean; f?: number}> = ({ancho = 900, triste = false, f: fProp}) => {
+export const Vidriera: React.FC<{ancho?: number; triste?: boolean; f?: number; rubro?: 'verduleria' | 'panaderia'}> = ({ancho = 900, triste = false, f: fProp, rubro = 'verduleria'}) => {
   const frame = useCurrentFrame();
+  const pan = rubro === 'panaderia';
   const f = fProp ?? frame;
   const ondaToldo = (i: number) => Math.sin(f / 8 + i) * 3;
   return (
@@ -77,10 +78,10 @@ export const Vidriera: React.FC<{ancho?: number; triste?: boolean; f?: number}> 
       <rect width="900" height="700" fill="url(#ladrillos)" />
       {/* cartel del local */}
       <rect x="150" y="20" width="600" height="100" rx="14" fill="#f6efe0" stroke="#3b2b1d" strokeWidth={6} />
-      <text x="450" y="88" textAnchor="middle" fontFamily="Inter" fontWeight={900} fontSize="56" fill="#2f7a2f" letterSpacing="2">VERDULERÍA MARTA</text>
+      <text x="450" y="88" textAnchor="middle" fontFamily="Inter" fontWeight={900} fontSize="56" fill={pan ? '#8a4b1c' : '#2f7a2f'} letterSpacing="2">{pan ? 'PANADERÍA MARTA' : 'VERDULERÍA MARTA'}</text>
       {/* toldo a rayas con borde festoneado */}
       {Array.from({length: 10}, (_, i) => (
-        <path key={i} d={`M ${60 + i * 78} 140 L ${60 + (i + 1) * 78} 140 L ${60 + (i + 1) * 78} 200 Q ${60 + i * 78 + 39} ${226 + ondaToldo(i)} ${60 + i * 78} 200 Z`} fill={i % 2 ? '#f6efe0' : '#2f9a46'} stroke="#1f5a2c" strokeWidth={3} />
+        <path key={i} d={`M ${60 + i * 78} 140 L ${60 + (i + 1) * 78} 140 L ${60 + (i + 1) * 78} 200 Q ${60 + i * 78 + 39} ${226 + ondaToldo(i)} ${60 + i * 78} 200 Z`} fill={i % 2 ? '#f6efe0' : pan ? '#c0392b' : '#2f9a46'} stroke="#1f5a2c" strokeWidth={3} />
       ))}
       {/* vidriera */}
       <rect x="80" y="230" width="480" height="210" rx="6" fill="url(#vidrio)" stroke="#2a2a2a" strokeWidth={8} />
@@ -98,8 +99,8 @@ export const Vidriera: React.FC<{ancho?: number; triste?: boolean; f?: number}> 
       <g transform={`rotate(${-3 + Math.sin(f / 20) * 0.6} 700 290)`}>
         <rect x="610" y="215" width="180" height="160" rx="8" fill="#22302a" stroke="#7a5532" strokeWidth={8} />
         <text x="700" y="258" textAnchor="middle" fontFamily="Inter" fontWeight={700} fontSize="26" fill="#f4f1e8" fontStyle="italic">hoy</text>
-        <text x="700" y="298" textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize="28" fill="#f4f1e8" fontStyle="italic">Tomate $??</text>
-        <text x="700" y="338" textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize="28" fill="#ffd54f" fontStyle="italic">Palta ¡OFERTA!</text>
+        <text x="700" y="298" textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize="28" fill="#f4f1e8" fontStyle="italic">{pan ? 'Medialunas $??' : 'Tomate $??'}</text>
+        <text x="700" y="338" textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize="28" fill="#ffd54f" fontStyle="italic">{pan ? 'Pan ¡RECIÉN!' : 'Palta ¡OFERTA!'}</text>
       </g>
       {/* vereda */}
       <rect x="0" y="600" width="900" height="100" fill="#5b5b63" />
@@ -109,10 +110,21 @@ export const Vidriera: React.FC<{ancho?: number; triste?: boolean; f?: number}> 
       <Cajon x={270} y={440} />
       <Cajon x={460} y={440} />
       <Cajon x={650} y={440} />
-      <Frutas x={70} y={440} color="#e53935" sombra="#8e1c1a" semilla="t" f={f} />
-      <Frutas x={270} y={440} color="#4e6b2a" sombra="#26361a" semilla="p" forma="palta" f={f} />
-      <Frutas x={460} y={440} color="#fb8c00" sombra="#a24e00" semilla="m" f={f} />
-      <Frutas x={650} y={440} color="#fdd835" sombra="#a68b00" semilla="b" forma="banana" f={f} />
+      {pan ? (
+        <>
+          <Frutas x={70} y={440} color="#e0a050" sombra="#8a5420" semilla="t" forma="banana" f={f} />
+          <Frutas x={270} y={440} color="#c98a45" sombra="#6e4318" semilla="p" forma="palta" f={f} />
+          <Frutas x={460} y={440} color="#7a4a2a" sombra="#3d2312" semilla="m" f={f} />
+          <Frutas x={650} y={440} color="#f0c070" sombra="#9a6a20" semilla="b" forma="palta" f={f} />
+        </>
+      ) : (
+        <>
+          <Frutas x={70} y={440} color="#e53935" sombra="#8e1c1a" semilla="t" f={f} />
+          <Frutas x={270} y={440} color="#4e6b2a" sombra="#26361a" semilla="p" forma="palta" f={f} />
+          <Frutas x={460} y={440} color="#fb8c00" sombra="#a24e00" semilla="m" f={f} />
+          <Frutas x={650} y={440} color="#fdd835" sombra="#a68b00" semilla="b" forma="banana" f={f} />
+        </>
+      )}
     </svg>
   );
 };
