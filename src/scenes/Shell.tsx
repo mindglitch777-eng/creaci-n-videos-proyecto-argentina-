@@ -4,15 +4,15 @@ import {clamp, pop} from '../lib/anim';
 import {theme} from '../theme';
 import {Telefono} from '../components/ui/Telefono';
 
-export type Entrada = 'zoom' | 'deslizar' | 'blur' | 'latigazo' | 'ninguna';
+export type Entrada = 'zoom' | 'deslizar' | 'blur' | 'latigazo' | 'ninguna' | 'fija'; // fija: sin cámara ni salida (videos en loop)
 
 // Envoltorio de cada escena: entrada, leve "respiración" de cámara y salida rápida. Cambio visual garantizado en cada tramo.
 export const Shell: React.FC<{children: React.ReactNode; entrada?: Entrada; enTelefono?: boolean; duracion: number}> = ({children, entrada = 'zoom', enTelefono, duracion}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const p = entrada === 'ninguna' ? 1 : pop(frame, fps, 0, 160);
-  const salida = interpolate(frame, [duracion - 5, duracion], [0, 1], clamp);
-  const camara = 1 + frame * 0.0006; // zoom lento continuo
+  const p = entrada === 'ninguna' || entrada === 'fija' ? 1 : pop(frame, fps, 0, 160);
+  const salida = entrada === 'fija' ? 0 : interpolate(frame, [duracion - 5, duracion], [0, 1], clamp);
+  const camara = entrada === 'fija' ? 1 : 1 + frame * 0.0006; // zoom lento continuo
 
   let t = '';
   let filtro = '';
@@ -33,7 +33,7 @@ export const Shell: React.FC<{children: React.ReactNode; entrada?: Entrada; enTe
         padding: `${theme.seguro.arriba}px ${theme.seguro.lados}px ${theme.seguro.abajo}px`,
         transform: `${t} scale(${camara * (1 - salida * 0.08)})`,
         filter: filtro || undefined,
-        opacity: Math.min(entrada === 'ninguna' ? 1 : Math.min(1, p * 2), 1 - salida),
+        opacity: Math.min(entrada === 'ninguna' || entrada === 'fija' ? 1 : Math.min(1, p * 2), 1 - salida),
       }}
     >
       {contenido}

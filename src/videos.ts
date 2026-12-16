@@ -1,5 +1,6 @@
 import type {VideoData} from './schema';
 import catalogo from '../content/catalogo-estilos.json';
+import m2 from '../content/videos/m2-cerrando-la-caja.json';
 import m1 from '../content/videos/m1-maquina-del-kit.json';
 import a5 from '../content/videos/a5-falta-de-clientes.json';
 import a4 from '../content/videos/a4-foto-vidriera.json';
@@ -9,5 +10,5 @@ import a3v2 from '../content/videos/a3-peluqueria-24h-v2.json';
 import a3v4 from '../content/videos/a3-peluqueria-24h-v4.json';
 
 // Cada guion nuevo: agregá el import y sumalo a la lista. Aparece solo en Remotion Studio.
-export const videos = [m1, a5, a4, c1, a3v4, a3v2, a3] as unknown as VideoData[];
+export const videos = [m2, m1, a5, a4, c1, a3v4, a3v2, a3] as unknown as VideoData[];
 export const catalogoEstilos = catalogo as unknown as VideoData;

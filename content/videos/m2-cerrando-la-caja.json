@@ -1,0 +1,13 @@
+{
+  "id": "m2-cerrando-la-caja",
+  "titulo": "Otros cerrando la caja / Yo con Claude (12 s en loop, sin voz)",
+  "grupo": "B",
+  "palabraClave": "CAJA",
+  "resaltar": ["Claude", "CAJA"],
+  "estilo": "futurista",
+  "subtitulos": false,
+  "tramos": [
+    {"id": "meme", "beat": "golpe", "segundos": 11.4, "vo": "(sin voz: solo música y texto)",
+     "escena": {"tipo": "heroe", "heroe": "caja-split", "arriba": "Otros cerrando la caja:", "abajo": "Yo con Claude:", "panel": ["Vendiste $184.300", "Lo que más salió: medialunas 🥐", "Mañana: hacé más de 9 a 11"], "remate": "Y ya les avisé a los 12 clientes que preguntaron por pan dulce ✓", "clientes": 12, "palabra": "CAJA", "entrada": "fija"}}
+  ]
+}

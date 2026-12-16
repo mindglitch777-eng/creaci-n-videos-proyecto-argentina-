@@ -5,6 +5,7 @@ import {Calendario, FeedDesierto, FeedLleno, HookOrbita, Meta, Pava, Piezas, Ten
 import {Disparo, EscaneoVision, Estallido, Palta, Pedidos, PiezasCelular, VidrieraTriste} from './vidriera';
 import {Fusion, KitAbre, MataAgenda, ResultadoAgenda, TarjetaModulo} from './agenda';
 import {Compuerta, FotoEntra, MapaCompuertas, MaquinaFinal, Palanca} from './maquina';
+import {CajaSplit} from './caja';
 import {AgendaHolo, AntesDespues, CierreCTA, Embudo, Fabrica, GiroSello, GolpeNucleo, PasosOrbita, Radar, RedMensajes, Versus} from './futuro';
 
 // Escenas héroe a medida. En el JSON: {"tipo": "heroe", "heroe": "reloj-24h", ...props}
@@ -58,4 +59,6 @@ export const heroes: Record<string, React.FC<any>> = {
   'mapa-compuertas': MapaCompuertas,
   compuerta: Compuerta,
   'maquina-final': MaquinaFinal,
+  // meme pantalla dividida (heroes/caja.tsx)
+  'caja-split': CajaSplit,
 };
