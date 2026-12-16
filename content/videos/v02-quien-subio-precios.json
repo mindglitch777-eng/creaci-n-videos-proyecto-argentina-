@@ -1,0 +1,163 @@
+{
+ "id": "v02-quien-subio-precios",
+ "titulo": "#2 Claude, ¿quién le subió los precios a todo el local?",
+ "grupo": "B",
+ "palabraClave": "PRECIOS",
+ "resaltar": [
+  "Claude",
+  "PRECIOS",
+  "literal.",
+  "Uno:",
+  "Dos:",
+  "Tres:",
+  "combo"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 3.6,
+   "vo": "Silvia: Claude, ¿quién le subió los precios a todo el local?",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "interrogatorio",
+    "titulo": "Claude, ¿quién le subió los precios a todo el local?",
+    "resaltar": [
+     "Claude,",
+     "precios"
+    ],
+    "pregunta": "¿¡Quién subió los precios!?"
+   }
+  },
+  {
+   "id": "conf",
+   "beat": "giro",
+   "segundos": 4.4,
+   "vo": "Claudio: Fui yo. Vos me dijiste: dejá de regalar. Lo tomé literal.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "confesion",
+    "respuesta": "Fui yo. Lo tomé literal.",
+    "recuerdo": "¡Dejá de regalar!"
+   }
+  },
+  {
+   "id": "p0",
+   "beat": "prueba",
+   "segundos": 3.6,
+   "vo": "Claudio: Uno: el cuaderno lo vendías más barato de lo que te costaba reponerlo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pizarron",
+    "pruebas": [
+     {
+      "producto": "Cuaderno A4",
+      "icono": "📓",
+      "razon": "Lo vendías más barato de lo que te costaba reponerlo"
+     },
+     {
+      "producto": "Fotocopias",
+      "icono": "🖨️",
+      "razon": "El toner subió y el precio no"
+     },
+     {
+      "producto": "Kit escolar",
+      "icono": "🎒",
+      "razon": "Armé un combo que vale más que las cosas sueltas"
+     }
+    ],
+    "activa": 0
+   }
+  },
+  {
+   "id": "p1",
+   "beat": "prueba",
+   "segundos": 3.0,
+   "vo": "Claudio: Dos: el toner subió, y las fotocopias no.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pizarron",
+    "pruebas": [
+     {
+      "producto": "Cuaderno A4",
+      "icono": "📓",
+      "razon": "Lo vendías más barato de lo que te costaba reponerlo"
+     },
+     {
+      "producto": "Fotocopias",
+      "icono": "🖨️",
+      "razon": "El toner subió y el precio no"
+     },
+     {
+      "producto": "Kit escolar",
+      "icono": "🎒",
+      "razon": "Armé un combo que vale más que las cosas sueltas"
+     }
+    ],
+    "activa": 1
+   }
+  },
+  {
+   "id": "p2",
+   "beat": "prueba",
+   "segundos": 3.4,
+   "vo": "Claudio: Tres: armé un combo escolar que vale más que todo suelto.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pizarron",
+    "pruebas": [
+     {
+      "producto": "Cuaderno A4",
+      "icono": "📓",
+      "razon": "Lo vendías más barato de lo que te costaba reponerlo"
+     },
+     {
+      "producto": "Fotocopias",
+      "icono": "🖨️",
+      "razon": "El toner subió y el precio no"
+     },
+     {
+      "producto": "Kit escolar",
+      "icono": "🎒",
+      "razon": "Armé un combo que vale más que las cosas sueltas"
+     }
+    ],
+    "activa": 2
+   }
+  },
+  {
+   "id": "remate",
+   "beat": "lo más loco",
+   "segundos": 5.0,
+   "vo": "Silvia: ¿Y los clientes?\nClaudio: Ya les mandé el combo. Hay doce encargues para el lunes.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "remate-fiesta",
+    "pregunta": "¿Y los clientes?",
+    "respuesta": "Ya les mandé el combo: 12 encargues 📦",
+    "sello": "DEJÓ DE REGALAR"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.4,
+   "vo": "Claudio: El Constructor de ofertas está en el Kit Negocio en Marcha. Comentá PRECIOS y te lo paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "PRECIOS",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "el Constructor de ofertas"
+   }
+  }
+ ]
+}
