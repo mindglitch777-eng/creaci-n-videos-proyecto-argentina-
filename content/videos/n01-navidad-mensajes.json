@@ -1,0 +1,107 @@
+{
+ "id": "n01-navidad-mensajes",
+ "titulo": "N1 3 mensajes que tenés que mandar esta Navidad",
+ "grupo": "A",
+ "palabraClave": "NAVIDAD",
+ "resaltar": [
+  "Claude",
+  "NAVIDAD",
+  "Navidad",
+  "Uno:",
+  "Dos:",
+  "Tres:",
+  "gracias",
+  "regalo",
+  "último"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.0,
+   "vo": "Tres mensajes que tenés que mandar esta Navidad a tus clientes. Clara, de la perfumería, se los pidió a Claude.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "adviento-hook",
+    "titulo": "3 mensajes que tenés que mandar esta Navidad",
+    "resaltar": [
+     "3",
+     "Navidad"
+    ]
+   }
+  },
+  {
+   "id": "m0",
+   "beat": "mensaje",
+   "segundos": 4.4,
+   "vo": "Uno: el gracias. Corto, con nombre, sin vender nada. El que más se responde.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "puerta-mensaje",
+    "n": 0,
+    "titulo": "El gracias",
+    "mensaje": "¡Hola Marta! Gracias por elegirnos este año 💜 Te esperamos para brindar. Clara",
+    "dia": "20/12"
+   }
+  },
+  {
+   "id": "m1",
+   "beat": "mensaje",
+   "segundos": 4.6,
+   "vo": "Dos: el regalo resuelto. Para el que no sabe qué regalar, tres combos armados.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "puerta-mensaje",
+    "n": 1,
+    "titulo": "El regalo resuelto",
+    "mensaje": "¿No sabés qué regalar? 🎁 Armamos 3 combos listos para envolver. Te los muestro?",
+    "dia": "22/12"
+   }
+  },
+  {
+   "id": "m2",
+   "beat": "mensaje",
+   "segundos": 4.0,
+   "vo": "Tres: el último aviso. Hasta qué hora podés pasar el veinticuatro.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "puerta-mensaje",
+    "n": 2,
+    "titulo": "El último aviso",
+    "mensaje": "⏰ El 24 abrimos hasta las 14. Si querés, te lo dejamos envuelto y pagás al retirar",
+    "dia": "23/12"
+   }
+  },
+  {
+   "id": "trineo",
+   "beat": "lo más loco",
+   "segundos": 4.4,
+   "vo": "Y lo más loco: Claude ya los dejó programados. Clara, tranquila, a treinta y cinco grados.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "trineo-mensajes",
+    "sello": "NAVIDAD RESUELTA"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "Los tres mensajes están en el Kit Negocio en Marcha. Comentá NAVIDAD y te los paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "NAVIDAD",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "los 3 mensajes de Navidad"
+   }
+  }
+ ]
+}
