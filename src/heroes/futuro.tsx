@@ -6,6 +6,7 @@ import {KineticText} from '../components/text/KineticText';
 import {Typewriter} from '../components/ui/Typewriter';
 import {Nucleo} from '../fx/Nucleo';
 import {LogoClaude} from '../fx/LogoClaude';
+import {Robot} from '../fx/Robot';
 import {Explosion, Onda, Warp} from '../fx/Particulas';
 import type {Base} from '../scenes/basicas';
 
@@ -104,7 +105,7 @@ export const GiroSello: React.FC<Base & {sello?: string; pero: string; dato: str
 };
 
 // 3. VERSUS: pantalla de pelea estilo videojuego. Problema vs Claude, y abajo se escribe la orden.
-export const Versus: React.FC<Base & {izq: string; izqSub?: string; der?: string; derSub?: string; orden?: string}> = ({izq, izqSub, der = 'CLAUDE', derSub, orden, acento, duracion}) => {
+export const Versus: React.FC<Base & {izq: string; izqSub?: string; der?: string; derSub?: string; orden?: string; robot?: boolean}> = ({izq, izqSub, der = 'CLAUDE', derSub, orden, robot, acento, duracion}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const a = pop(frame, fps, 0, 130);
@@ -125,8 +126,8 @@ export const Versus: React.FC<Base & {izq: string; izqSub?: string; der?: string
       </div>
       <div style={{position: 'absolute', left: 0, top: 160, width: 1080, height: 760, clipPath: 'polygon(100% 0, 100% 100%, 0 100%)', background: `linear-gradient(315deg, ${acento}66, #1a0f08)`, transform: `translateX(${(1 - b) * 1100}px)`}}>
         <div style={{position: 'absolute', right: 70, bottom: 90, display: 'flex', flexDirection: 'column', alignItems: 'flex-end'}}>
-          <Nucleo size={250} color={acento} etiqueta={null} />
-          <div style={{display: 'flex', alignItems: 'center', gap: 18, fontWeight: 900, fontSize: 100, marginTop: 20, textShadow: `0 0 30px ${acento}`}}><LogoClaude size={86} color="#D97757" />{der}</div>
+          {robot ? <Robot size={250} pose="senala" emocion="enfocado" mirarX={-0.6} /> : <Nucleo size={250} color={acento} etiqueta={null} />}
+          <div style={{display: 'flex', alignItems: 'center', gap: 18, fontWeight: 900, fontSize: robot ? 84 : 100, marginTop: robot ? 0 : 20, textShadow: `0 0 30px ${acento}`}}>{!robot && <LogoClaude size={86} color="#D97757" />}{der}</div>
           {derSub && <div style={{fontSize: 40, color: theme.color.textoSuave}}>{derSub}</div>}
         </div>
       </div>
@@ -248,7 +249,7 @@ export const Fabrica: React.FC<Base & {promo: string; mensajes: string[]}> = ({p
 };
 
 // 7. RED: el núcleo manda paquetes de luz a los celulares de clientes; cada uno se enciende al recibir.
-export const RedMensajes: React.FC<Base & {cantidad?: number; sello?: string; titulo?: string}> = ({cantidad = 6, sello, titulo, acento, duracion}) => {
+export const RedMensajes: React.FC<Base & {cantidad?: number; sello?: string; titulo?: string; robot?: boolean}> = ({cantidad = 6, sello, titulo, robot, acento, duracion}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const cx = 540;
@@ -256,7 +257,7 @@ export const RedMensajes: React.FC<Base & {cantidad?: number; sello?: string; ti
   const sS = pop(frame, fps, Math.round(duracion * 0.65), 150);
   return (
     <Lienzo>
-      {titulo && <div style={{position: 'absolute', top: 250, width: '100%', textAlign: 'center', fontFamily: theme.fuenteMono, fontSize: 42, color: acento, letterSpacing: 5}}>{titulo}</div>}
+      {titulo && <div style={{position: 'absolute', top: 270, width: '100%', textAlign: 'center', fontFamily: theme.fuenteMono, fontSize: 42, color: acento, letterSpacing: 5}}>{titulo}</div>}
       <svg style={{position: 'absolute', inset: 0}} width={1080} height={1920}>
         {Array.from({length: cantidad}, (_, i) => {
           const ang = -Math.PI / 2 + Math.PI / cantidad + (i / cantidad) * Math.PI * 2;
@@ -265,7 +266,7 @@ export const RedMensajes: React.FC<Base & {cantidad?: number; sello?: string; ti
           return <path key={i} d={`M ${cx} ${cy} Q ${(cx + x) / 2 + 80} ${(cy + y) / 2 - 80} ${x} ${y}`} stroke={acento} strokeWidth={3} fill="none" opacity={0.35} />;
         })}
       </svg>
-      <div style={{position: 'absolute', left: cx - 130, top: cy - 130}}><Nucleo size={260} color={acento} etiqueta={null} /></div>
+      {robot ? <div style={{position: 'absolute', left: cx - 120, top: cy - 170}}><Robot size={240} pose="brazos-abiertos" emocion="feliz" /></div> : <div style={{position: 'absolute', left: cx - 130, top: cy - 130}}><Nucleo size={260} color={acento} etiqueta={null} /></div>}
       {Array.from({length: cantidad}, (_, i) => {
         const ang = -Math.PI / 2 + Math.PI / cantidad + (i / cantidad) * Math.PI * 2;
         const x = cx + Math.cos(ang) * 400;
@@ -300,8 +301,8 @@ export const RedMensajes: React.FC<Base & {cantidad?: number; sello?: string; ti
 };
 
 // 8. AGENDA HOLOGRAMA: agenda en 3D flotando; rayos del núcleo cargan los turnos uno por uno.
-export const AgendaHolo: React.FC<Base & {consulta?: string; respuesta?: string; dias?: string[]; huecos?: [number, number][]}> = ({
-  consulta, respuesta, dias = ['LUN', 'MAR', 'MIÉ', 'JUE', 'VIE'], huecos = [[1, 1], [1, 3], [2, 0], [2, 2], [2, 4], [1, 4]], acento, duracion,
+export const AgendaHolo: React.FC<Base & {consulta?: string; respuesta?: string; dias?: string[]; huecos?: [number, number][]; robot?: boolean}> = ({
+  consulta, respuesta, dias = ['LUN', 'MAR', 'MIÉ', 'JUE', 'VIE'], huecos = [[1, 1], [1, 3], [2, 0], [2, 2], [2, 4], [1, 4]], robot, acento, duracion,
 }) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -322,7 +323,7 @@ export const AgendaHolo: React.FC<Base & {consulta?: string; respuesta?: string;
           <Typewriter texto={respuesta} inicio={20} cps={40} cursor={false} />
         </div>
       )}
-      <div style={{position: 'absolute', left: 540 - 70, top: 560}}><Nucleo size={140} color={acento} etiqueta={null} /></div>
+      {robot ? <div style={{position: 'absolute', left: 540 - 75, top: 500}}><Robot size={150} pose="trabaja" emocion="enfocado" /></div> : <div style={{position: 'absolute', left: 540 - 70, top: 560}}><Nucleo size={140} color={acento} etiqueta={null} /></div>}
       <div style={{position: 'absolute', left: gx, top: gy, transform: 'perspective(1200px) rotateX(38deg) rotateZ(-6deg)', transformOrigin: 'center top'}}>
         <div style={{display: 'grid', gridTemplateColumns: `repeat(${dias.length}, ${celda - 14}px)`, gap: 14}}>
           {dias.map((d) => <div key={d} style={{textAlign: 'center', fontFamily: theme.fuenteMono, fontSize: 32, color: acento}}>{d}</div>)}

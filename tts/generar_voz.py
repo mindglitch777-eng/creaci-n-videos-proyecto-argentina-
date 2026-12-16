@@ -203,6 +203,42 @@ class Prueba:
         return audio
 
 
+def cortar_por_silencios(audio: np.ndarray, largos: list[int]) -> list[np.ndarray]:
+    """Corta una locución completa en N tramos: estima dónde cae cada corte según el largo del texto
+    y lo ajusta al silencio más cercano."""
+    ventana = int(SR * 0.02)
+    energia = np.array([np.abs(audio[i:i + ventana]).mean() for i in range(0, len(audio), ventana)])
+    silencio = energia < max(0.004, np.percentile(energia, 20) * 1.5)
+    # tramos de silencio (inicio, fin) en ventanas, de al menos 120 ms
+    huecos, i = [], 0
+    while i < len(silencio):
+        if silencio[i]:
+            j = i
+            while j < len(silencio) and silencio[j]:
+                j += 1
+            if j - i >= 6:
+                huecos.append((i, j))
+            i = j
+        else:
+            i += 1
+    total = sum(largos)
+    cortes, acum, usados = [], 0, set()
+    for n in largos[:-1]:
+        acum += n
+        objetivo = len(energia) * acum / total
+        candidatos = [(abs((a + b) / 2 - objetivo) - (b - a) * 0.5, k) for k, (a, b) in enumerate(huecos) if k not in usados]
+        if not candidatos:
+            cortes.append(int(objetivo))
+            continue
+        _, k = min(candidatos)
+        usados.add(k)
+        a, b = huecos[k]
+        cortes.append((a + b) // 2)
+    cortes = sorted(cortes)
+    bordes = [0] + [c * ventana for c in cortes] + [len(audio)]
+    return [audio[bordes[i]:bordes[i + 1]] for i in range(len(largos))]
+
+
 # ---------- palabras aproximadas (motores sin tiempos) ----------
 
 def palabras_aproximadas(tramos: list[dict], textos: dict[str, str]) -> list[dict]:
@@ -229,6 +265,7 @@ def main() -> None:
     ap.add_argument("--velocidad", type=float, default=1.08, help="1.0 normal; 1.05-1.12 ritmo de video corto")
     ap.add_argument("--semilla", type=int, help="fija la toma para que salga igual cada vez")
     ap.add_argument("--solo", help="regenerar solo estos tramos (ids separados por coma); el resto se reutiliza")
+    ap.add_argument("--una-llamada", action="store_true", help="Gemini: genera todo el guion en 1 sola llamada y lo corta por silencios (ahorra cupo diario gratis)")
     ap.add_argument("--listar-voces", action="store_true", help="muestra las voces de VoiceStudio y sale")
     args = ap.parse_args()
 
@@ -257,7 +294,18 @@ def main() -> None:
     prueba = Prueba()
     textos: dict[str, str] = {}
     audios: list[np.ndarray] = []
-    for t in data["tramos"]:
+    if args.motor == "gemini" and args.una_llamada:
+        for t in data["tramos"]:
+            textos[t["id"]] = texto_hablado(t["vo"])
+        print(f"  · todo el guion en 1 llamada ({args.modelo})…")
+        completo = gemini.decir("\n\n".join(textos[t["id"]] for t in data["tramos"]))
+        partes_audio = cortar_por_silencios(completo, [len(textos[t["id"]]) for t in data["tramos"]])
+        for t, a in zip(data["tramos"], partes_audio):
+            a = recortar_silencio(a)
+            guardar_wav(carpeta_tramos / f"{t['id']}.wav", a)
+            palabras_tramo[t["id"]] = []
+            audios.append(a)
+    for t in ([] if audios else data["tramos"]):
         texto = texto_hablado(t["vo"])
         textos[t["id"]] = texto
         destino = carpeta_tramos / f"{t['id']}.wav"
