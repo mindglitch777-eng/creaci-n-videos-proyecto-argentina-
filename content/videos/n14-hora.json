@@ -1,0 +1,124 @@
+{
+ "id": "n14-hora",
+ "titulo": "N14 ¿Cuánto vale tu hora? (costurera)",
+ "grupo": "A",
+ "palabraClave": "HORA",
+ "resaltar": [
+  "Claude",
+  "HORA",
+  "hora",
+  "coser",
+  "corta",
+  "cinta"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.0,
+   "vo": "¿Cuánto vale tu hora? Mirta es costurera, y Claude le midió el día con su propia cinta métrica.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "hora-hook",
+    "titulo": "¿Cuánto vale tu hora?",
+    "resaltar": [
+     "vale",
+     "hora?"
+    ]
+   }
+  },
+  {
+   "id": "medida",
+   "beat": "medida",
+   "segundos": 6.5,
+   "vo": "De diez horas, coser de verdad: cuatro. El resto: contestar cuánto sale un ruedo, explicar precios y perseguir a los que no retiran.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "medida-dia",
+    "titulo": "El día de Mirta, medido en su cinta"
+   }
+  },
+  {
+   "id": "c1",
+   "beat": "corte",
+   "segundos": 4.5,
+   "vo": "Claude corta el primero: cuando preguntan cuánto sale, la lista de precios sale sola.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "corte-cinta",
+    "n": 0,
+    "cortados": [],
+    "titulo": "Corte 1: el “¿cuánto sale?”",
+    "detalle": "✂️ Ruedo de pantalón $4.500 · Cierre $6.000 · Achicar $7.000. ¿Te tomo el arreglo?",
+    "canal": "whatsapp"
+   }
+  },
+  {
+   "id": "c2",
+   "beat": "corte",
+   "segundos": 4.5,
+   "vo": "Corta el segundo: el presupuesto con foto, para que nadie discuta el precio.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "corte-cinta",
+    "n": 2,
+    "cortados": [
+     0
+    ],
+    "titulo": "Corte 2: explicar precios",
+    "detalle": "📸 Mandame una foto de la prenda y te paso el presupuesto exacto",
+    "canal": "whatsapp"
+   }
+  },
+  {
+   "id": "c3",
+   "beat": "corte",
+   "segundos": 4.5,
+   "vo": "Y el tercero: avisa cuando el arreglo está listo, y le recuerda al que no pasó.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "corte-cinta",
+    "n": 4,
+    "cortados": [
+     0,
+     2
+    ],
+    "titulo": "Corte 3: perseguir a los que no retiran",
+    "detalle": "🧵 ¡Hola Sofi! Tu vestido ya está listo. Te espero hasta las 19",
+    "canal": "whatsapp"
+   }
+  },
+  {
+   "id": "final",
+   "beat": "remate",
+   "segundos": 4.0,
+   "vo": "Y Mirta recupera sus horas para lo que vale: coser. Usá tu hora en lo que solo vos sabés hacer.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "hora-final",
+    "sello": "TU HORA VALE"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "La calculadora de horas está en el Kit Negocio en Marcha. Comentá HORA y te la paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "HORA",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "la calculadora de tus horas"
+   }
+  }
+ ]
+}
