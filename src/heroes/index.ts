@@ -10,6 +10,7 @@ import {Avalancha, Cartero, Detective, Fotografo, Montania, Remate} from './dial
 import {Carrera, Compartir} from './carrera';
 import {ArmaEquipo, CaeClaudio, Carpeta, EmpleadoMuestra, TicketSueldos} from './equipo';
 import {CajaHistoria} from './caja2';
+import {HoraHook, MedidaDia, CorteCinta, HoraFinal} from './costura';
 import {AnioHook, Comparacion, BiciFinal} from './bici';
 import {AbuelaHook, AudioPosteo, CuadernoPedidos, RecordatorioSabado, AbuelaFinal} from './abuela';
 import {LunesHook, CaosLunes, ClasificaLunes, LunesFinal} from './dentista';
@@ -110,6 +111,10 @@ export const heroes: Record<string, React.FC<any>> = {
   'ticket-sueldos': TicketSueldos,
   carpeta: Carpeta,
   'caja-historia': CajaHistoria,
+  'hora-hook': HoraHook,
+  'medida-dia': MedidaDia,
+  'corte-cinta': CorteCinta,
+  'hora-final': HoraFinal,
   'anio-hook': AnioHook,
   'comparacion-2019': Comparacion,
   'bici-final': BiciFinal,
