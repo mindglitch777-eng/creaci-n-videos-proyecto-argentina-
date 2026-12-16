@@ -1,0 +1,147 @@
+{
+ "id": "v07-enchufes",
+ "titulo": "#7 Los que le sacan provecho a Claude tienen esto",
+ "grupo": "E",
+ "palabraClave": "KIT",
+ "resaltar": [
+  "Claude",
+  "KIT",
+  "Kit",
+  "enchufes",
+  "Desenchufado."
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 3.6,
+   "vo": "Los que le sacan provecho a Claude en su negocio tienen esto.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tablero-enchufes",
+    "conectados": 5,
+    "titulo": "Los que le sacan provecho a Claude tienen esto:",
+    "resaltar": [
+     "provecho",
+     "Claude"
+    ]
+   }
+  },
+  {
+   "id": "suelto",
+   "beat": "problema",
+   "segundos": 3.6,
+   "vo": "La mayoría usa a Claude como un chat suelto. Desenchufado.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tablero-enchufes",
+    "conectados": 0,
+    "chatSuelto": "Hola, ¿en qué te ayudo?"
+   }
+  },
+  {
+   "id": "e0",
+   "beat": "enchufe",
+   "segundos": 4.8,
+   "vo": "Vero, de la veterinaria Patitas, lo enchufó a sus clientes: le marcó quién no vuelve hace dos meses.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tablero-enchufes",
+    "conectados": 0,
+    "nuevo": 0,
+    "resultado": "Quién no vuelve hace 2 meses",
+    "detalle": "y el mensaje para cada uno"
+   }
+  },
+  {
+   "id": "e1",
+   "beat": "enchufe",
+   "segundos": 3.2,
+   "vo": "A ventas: le armó el combo baño más antipulgas.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tablero-enchufes",
+    "conectados": 1,
+    "nuevo": 1,
+    "resultado": "Combo baño + antipulgas",
+    "detalle": "con precio y texto para la vidriera"
+   }
+  },
+  {
+   "id": "e2",
+   "beat": "enchufe",
+   "segundos": 3.2,
+   "vo": "A contenido: las fotos de la semana, con el texto listo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tablero-enchufes",
+    "conectados": 2,
+    "nuevo": 2,
+    "resultado": "Las fotos de la semana",
+    "detalle": "cada una con su texto"
+   }
+  },
+  {
+   "id": "e3",
+   "beat": "enchufe",
+   "segundos": 3.2,
+   "vo": "A ideas: el club del cumpleaños de las mascotas.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tablero-enchufes",
+    "conectados": 3,
+    "nuevo": 3,
+    "resultado": "Club del cumple de tu mascota",
+    "detalle": "un mimo el día del cumple"
+   }
+  },
+  {
+   "id": "e4",
+   "beat": "enchufe",
+   "segundos": 3.2,
+   "vo": "Y al sistema: turnos y stock en una sola planilla.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tablero-enchufes",
+    "conectados": 4,
+    "nuevo": 4,
+    "resultado": "Turnos + stock en una planilla",
+    "detalle": "se actualiza sola cada semana"
+   }
+  },
+  {
+   "id": "todo",
+   "beat": "lo más loco",
+   "segundos": 3.4,
+   "vo": "Cinco enchufes. Eso es el Kit Negocio en Marcha.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "todo-enchufado",
+    "local": "VETERINARIA PATITAS"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 3.6,
+   "vo": "Comentá KIT y te muestro cómo enchufarlo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "KIT",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "5 enchufes para Claude"
+   }
+  }
+ ]
+}
