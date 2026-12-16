@@ -1,0 +1,217 @@
+{
+ "id": "q03b-hooks-largo",
+ "titulo": "Las 3 fórmulas de hook",
+ "grupo": "A",
+ "palabraClave": "HOOKS",
+ "resaltar": [
+  "Claude",
+  "HOOKS",
+  "error",
+  "secreto",
+  "después",
+  "Kit"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "Nadie te ignora por casualidad.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "Nadie te ignora por casualidad.",
+    "resaltar": [
+     "casualidad."
+    ],
+    "efecto": "alarma",
+    "estilo": "cinetica"
+   }
+  },
+  {
+   "id": "promesa",
+   "beat": "promesa",
+   "segundos": 3,
+   "vo": "En un minuto te enseño las tres fórmulas de hook que más retienen.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-promesa",
+    "numero": "3",
+    "que": "fórmulas de hook",
+    "segundos": 60,
+    "estilo": "cinetica"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "Porque si tu video muere en el segundo dos, el problema no es el video. Es el hook.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "pov": "POV: te scrollean en el segundo 2",
+    "contador": "SEGUNDOS DE ATENCIÓN",
+    "hasta": 2,
+    "unidad": "s",
+    "objeto": "📉",
+    "expresion": "enojado",
+    "timeline": false,
+    "estilo": "cinetica",
+    "piel": "#8d5a3c",
+    "pelo": "#120b08",
+    "peinado": "rulos",
+    "ropa": "#1f3a4a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "f1",
+   "beat": "leccion",
+   "segundos": 8,
+   "vo": "Fórmula uno: el error. Dejá de hacer algo si querés un resultado. No digas: hoy les hablo de marketing. Decí: dejá de publicar todos los días si querés crecer. Funciona porque la gente frena para ver si lo está haciendo mal.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 1,
+    "nombre": "El error",
+    "formula": "Dejá de [hacer X] si querés [resultado].",
+    "malo": "Hoy les hablo de marketing",
+    "bueno": "Dejá de publicar todos los días si querés crecer",
+    "porque": "La gente frena para ver si lo está haciendo mal.",
+    "estilo": "cinetica",
+    "piel": "#8d5a3c",
+    "pelo": "#120b08",
+    "peinado": "rulos",
+    "ropa": "#1f3a4a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "f2",
+   "beat": "leccion",
+   "segundos": 8,
+   "vo": "Fórmula dos: el secreto. Nadie te dice esto sobre tu tema. No: tips para Instagram. Sí: nadie te dice esto sobre el algoritmo. Abre una pregunta que solo se cierra mirando el video.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 2,
+    "nombre": "El secreto",
+    "formula": "Nadie te dice esto sobre [tu tema]…",
+    "malo": "Tips para Instagram",
+    "bueno": "Nadie te dice esto sobre el algoritmo",
+    "porque": "Abre una pregunta que solo se cierra mirando.",
+    "estilo": "cinetica",
+    "piel": "#8d5a3c",
+    "pelo": "#120b08",
+    "peinado": "rulos",
+    "ropa": "#1f3a4a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "f3",
+   "beat": "leccion",
+   "segundos": 8,
+   "vo": "Fórmula tres: el antes y después. Así lo hacía, y así lo hago ahora. No: mi proceso de edición. Sí: así editaba en cuatro horas, y así lo hago hoy. El cerebro quiere ver la diferencia.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 3,
+    "nombre": "Antes y después",
+    "formula": "Así [lo hacía antes]… y así lo hago [ahora].",
+    "malo": "Mi proceso de edición",
+    "bueno": "Así editaba en 4 horas… y así lo hago hoy",
+    "porque": "El cerebro quiere ver la diferencia.",
+    "estilo": "cinetica",
+    "piel": "#8d5a3c",
+    "pelo": "#120b08",
+    "peinado": "rulos",
+    "ropa": "#1f3a4a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "muro",
+   "beat": "muro",
+   "segundos": 5,
+   "vo": "Ahora, escribir tres hooks buenos para cada video, todos los días, a mano. Son noventa por mes.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-muro",
+    "tarea": "3 hooks por video, todos los días",
+    "porDia": 3,
+    "dias": 30,
+    "estilo": "cinetica",
+    "piel": "#8d5a3c",
+    "pelo": "#120b08",
+    "peinado": "rulos",
+    "ropa": "#1f3a4a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "llave",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Ahí entra Claude con el Kit Negocio en Marcha. En ideas, te escribe los hooks con estas tres fórmulas, para tu tema.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 3,
+    "resultados": [
+     "Las 3 fórmulas aplicadas",
+     "Para tu tema",
+     "En segundos"
+    ],
+    "estilo": "cinetica",
+    "piel": "#8d5a3c",
+    "pelo": "#120b08",
+    "peinado": "rulos",
+    "ropa": "#1f3a4a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "filtro",
+   "beat": "desarrollo",
+   "segundos": 6,
+   "vo": "Y los filtra por claridad, curiosidad y retención. Vos elegís el que más te guste.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-filtro-hooks",
+    "estilo": "cinetica"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 5,
+   "vo": "Este video también lo hizo Claude. Comentá HOOKS y te paso las tres fórmulas y el prompt.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "HOOKS",
+    "promesa": "te paso las fórmulas y el prompt",
+    "pantallaTexto": "Hook que frena el scroll",
+    "estilo": "cinetica",
+    "piel": "#8d5a3c",
+    "pelo": "#120b08",
+    "peinado": "rulos",
+    "ropa": "#1f3a4a",
+    "anteojos": true
+   }
+  }
+ ]
+}
