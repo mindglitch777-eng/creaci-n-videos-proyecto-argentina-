@@ -8,6 +8,9 @@ import {Subtitulos, captionsAproximadas} from './components/Subtitulos';
 import {Shell} from './scenes/Shell';
 import {RenderEscena} from './scenes/registry';
 import {BarraProgreso} from './components/BarraProgreso';
+import {FondoFuturo} from './fx/FondoFuturo';
+import {HUD} from './fx/HUD';
+import {Destello} from './fx/Destello';
 
 export type VideoProps = {data: VideoData; timeline?: Timeline | null};
 
@@ -50,7 +53,8 @@ export const Video: React.FC<VideoProps> = ({data, timeline}) => {
 
   return (
     <AbsoluteFill style={{background: theme.color.fondo}}>
-      <Fondo acento={acento} />
+      {data.estilo === 'futurista' ? <FondoFuturo acento={acento} /> : <Fondo acento={acento} />}
+      {data.estilo === 'futurista' && <HUD color={acento} />}
       {tramos.map((t, i) => {
         const from = Math.round((t.inicioMs / 1000) * fps);
         const hasta = i === tramos.length - 1 ? Math.round(((t.finMs + COLA_MS) / 1000) * fps) : Math.round((tramos[i + 1].inicioMs / 1000) * fps);
@@ -60,6 +64,7 @@ export const Video: React.FC<VideoProps> = ({data, timeline}) => {
             <Shell entrada={t.escena.entrada ?? (i % 2 ? 'deslizar' : 'zoom')} enTelefono={t.escena.enTelefono} duracion={dur}>
               <RenderEscena escena={t.escena} duracion={dur} acento={acento} />
             </Shell>
+            {data.estilo === 'futurista' && i > 0 && <Destello />}
           </Sequence>
         );
       })}
