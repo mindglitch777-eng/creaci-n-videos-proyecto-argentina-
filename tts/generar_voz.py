@@ -1,0 +1,255 @@
+#!/usr/bin/env python3
+"""Genera la voz en off de un video a partir de su guion JSON, usando VoiceStudio.
+
+Salida en public/voz/<id>/:
+  tramos/<tramo>.wav   un audio por tramo
+  voz.wav              todo unido (lo que suena en el video)
+  timeline.json        inicio/fin de cada tramo + tiempo de cada palabra (para subtítulos)
+
+Motores (--motor):
+  voicestudio  (por defecto) la app VoiceStudio abierta en esta PC. Usa su API local compatible con
+               ElevenLabs (http://127.0.0.1:3900/elevenlabs) y trae el tiempo de cada palabra.
+  archivos     No genera nada: usa los WAV/MP3 que pongas en public/voz/<id>/tramos/<tramo>.wav
+               (exportados a mano de VoiceStudio, una grabación tuya, etc.).
+  prueba       Silencio con la duración estimada. Solo para probar el pipeline.
+
+Ejemplos:
+  python3 tts/generar_voz.py --listar-voces
+  python3 tts/generar_voz.py content/videos/a3-peluqueria-24h.json --voz <voice_id>
+  python3 tts/generar_voz.py content/videos/a3-peluqueria-24h.json --voz <voice_id> --solo golpe,cta
+"""
+from __future__ import annotations
+
+import argparse
+import base64
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.request
+import wave
+from pathlib import Path
+
+import numpy as np
+
+RAIZ = Path(__file__).resolve().parent.parent
+SR = 24000  # todo se normaliza a 24 kHz mono
+PAUSA_MS = 180  # aire entre tramos
+
+
+def texto_hablado(vo: str) -> str:
+    """Lo que se le pasa al TTS: sin comillas ni corchetes de datos a completar."""
+    t = vo.replace("“", "").replace("”", "").replace('"', "")
+    if "[" in t:
+        print(f"  ⚠ el tramo tiene datos sin completar: {re.findall(r'\[[^]]+\]', t)}", file=sys.stderr)
+    return re.sub(r"[\[\]]", "", t).strip()
+
+
+def a_mono_sr(audio: np.ndarray, sr: int) -> np.ndarray:
+    audio = np.asarray(audio, dtype=np.float32)
+    if audio.ndim > 1:
+        audio = audio.mean(axis=0 if audio.shape[0] < audio.shape[-1] else 1)
+    if sr != SR:
+        n = int(len(audio) * SR / sr)
+        audio = np.interp(np.linspace(0, len(audio) - 1, n), np.arange(len(audio)), audio).astype(np.float32)
+    return audio
+
+
+def recortar_silencio(audio: np.ndarray, umbral=0.01, margen_ms=60) -> np.ndarray:
+    idx = np.where(np.abs(audio) > umbral)[0]
+    if len(idx) == 0:
+        return audio
+    m = int(SR * margen_ms / 1000)
+    return audio[max(0, idx[0] - m): idx[-1] + m]
+
+
+def guardar_wav(ruta: Path, audio: np.ndarray) -> None:
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    pcm = (np.clip(audio, -1, 1) * 32767).astype(np.int16)
+    with wave.open(str(ruta), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes(pcm.tobytes())
+
+
+def leer_wav(ruta: Path) -> np.ndarray:
+    import soundfile as sf
+
+    audio, sr = sf.read(str(ruta), dtype="float32")
+    return a_mono_sr(audio.T if audio.ndim > 1 else audio, sr)
+
+
+# ---------- motores ----------
+
+class VoiceStudio:
+    """Cliente mínimo de la API local de VoiceStudio (compatible con ElevenLabs). Solo usa la librería estándar."""
+
+    def __init__(self, url: str, voz: str, modelo: str, velocidad: float, semilla: int | None):
+        self.base = url.rstrip("/") + "/elevenlabs"
+        self.voz, self.modelo, self.velocidad, self.semilla = voz, modelo, velocidad, semilla
+        self.key = os.environ.get("OMNIVOICE_API_KEY")
+
+    def _pedir(self, metodo: str, ruta: str, cuerpo: dict | None = None) -> dict:
+        req = urllib.request.Request(self.base + ruta, method=metodo, data=json.dumps(cuerpo).encode() if cuerpo else None)
+        req.add_header("Content-Type", "application/json")
+        if self.key:
+            req.add_header("xi-api-key", self.key)
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            raise SystemExit(f"VoiceStudio respondió {e.code}: {e.read().decode(errors='ignore')[:400]}")
+        except urllib.error.URLError as e:
+            raise SystemExit(f"No encuentro VoiceStudio en {self.base} ({e.reason}). ¿Está la app abierta? Podés cambiar la dirección con --url.")
+
+    def voces(self) -> list[dict]:
+        return self._pedir("GET", "/v1/voices").get("voices", [])
+
+    def decir(self, texto: str) -> tuple[np.ndarray, list[dict]]:
+        cuerpo = {"text": texto, "model_id": self.modelo, "language_code": "es", "voice_settings": {"speed": self.velocidad}}
+        if self.semilla is not None:
+            cuerpo["seed"] = self.semilla
+        r = self._pedir("POST", f"/v1/text-to-speech/{self.voz}/with-timestamps?output_format=pcm_{SR}", cuerpo)
+        pcm = np.frombuffer(base64.b64decode(r["audio_base64"]), dtype="<i2").astype(np.float32) / 32768
+        return pcm, palabras_desde_caracteres(r.get("alignment") or r.get("normalized_alignment"))
+
+
+def palabras_desde_caracteres(al: dict | None) -> list[dict]:
+    """Convierte la alineación por caracter de la API en palabras con inicio/fin en ms."""
+    if not al:
+        return []
+    out, actual = [], None
+    for ch, ini, fin in zip(al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]):
+        if ch.isspace():
+            if actual:
+                out.append(actual)
+            actual = None
+            continue
+        if actual is None:
+            actual = {"text": ch, "startMs": round(ini * 1000), "endMs": round(fin * 1000)}
+        else:
+            actual["text"] += ch
+            actual["endMs"] = round(fin * 1000)
+    if actual:
+        out.append(actual)
+    return out
+
+
+class Archivos:
+    def __init__(self, carpeta: Path):
+        self.carpeta = carpeta
+
+    def decir_tramo(self, tramo_id: str) -> np.ndarray:
+        for ext in ("wav", "flac", "mp3"):
+            p = self.carpeta / f"{tramo_id}.{ext}"
+            if p.exists():
+                return leer_wav(p)
+        raise SystemExit(f"Falta el audio del tramo '{tramo_id}' en {self.carpeta}")
+
+
+class Prueba:
+    def decir(self, texto: str) -> np.ndarray:
+        segundos = max(0.6, len(texto.split()) / 2.7)  # ~2,7 palabras/seg, ritmo de video corto
+        audio = np.zeros(int(SR * segundos), dtype=np.float32)
+        audio[:: SR // 4] = 0.2  # clics para no ser silencio absoluto
+        return audio
+
+
+# ---------- palabras aproximadas (motores sin tiempos) ----------
+
+def palabras_aproximadas(tramos: list[dict], textos: dict[str, str]) -> list[dict]:
+    """Reparte las palabras del guion dentro de cada tramo, ponderando por largo de palabra."""
+    out = []
+    for t in tramos:
+        palabras = textos[t["id"]].split()
+        pesos = np.array([len(p) + 2 for p in palabras], dtype=float)
+        cortes = np.concatenate([[0], np.cumsum(pesos) / pesos.sum()])
+        dur = t["finMs"] - t["inicioMs"]
+        for i, p in enumerate(palabras):
+            out.append({"text": p, "startMs": round(t["inicioMs"] + cortes[i] * dur), "endMs": round(t["inicioMs"] + cortes[i + 1] * dur)})
+    return out
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("guion", type=Path, nargs="?")
+    ap.add_argument("--motor", choices=["voicestudio", "archivos", "prueba"], default="voicestudio")
+    ap.add_argument("--url", default=os.environ.get("VOICESTUDIO_URL", "http://127.0.0.1:3900"), help="dirección de VoiceStudio")
+    ap.add_argument("--voz", default=os.environ.get("VOICESTUDIO_VOZ", "default"), help="voice_id del perfil de voz (ver --listar-voces)")
+    ap.add_argument("--modelo", default=os.environ.get("VOICESTUDIO_MODELO", "voxcpm2"), help="motor de VoiceStudio (voxcpm2 = Apache-2.0, uso comercial)")
+    ap.add_argument("--velocidad", type=float, default=1.08, help="1.0 normal; 1.05-1.12 ritmo de video corto")
+    ap.add_argument("--semilla", type=int, help="fija la toma para que salga igual cada vez")
+    ap.add_argument("--solo", help="regenerar solo estos tramos (ids separados por coma); el resto se reutiliza")
+    ap.add_argument("--listar-voces", action="store_true", help="muestra las voces de VoiceStudio y sale")
+    args = ap.parse_args()
+
+    vs = VoiceStudio(args.url, args.voz, args.modelo, args.velocidad, args.semilla)
+    if args.listar_voces:
+        for v in vs.voces():
+            print(f"{v.get('voice_id'):<40} {v.get('name', '')}  {v.get('category', '')}")
+        return
+    if not args.guion:
+        ap.error("falta el guion (ej: content/videos/a3-peluqueria-24h.json)")
+
+    data = json.loads(args.guion.read_text(encoding="utf-8"))
+    vid = data["id"]
+    salida = RAIZ / "public" / "voz" / vid
+    carpeta_tramos = salida / "tramos"
+    solo = set(args.solo.split(",")) if args.solo else None
+    cache_palabras = salida / "palabras_tramos.json"
+    palabras_tramo: dict[str, list[dict]] = json.loads(cache_palabras.read_text(encoding="utf-8")) if cache_palabras.exists() else {}
+
+    archivos = Archivos(carpeta_tramos)
+    prueba = Prueba()
+    textos: dict[str, str] = {}
+    audios: list[np.ndarray] = []
+    for t in data["tramos"]:
+        texto = texto_hablado(t["vo"])
+        textos[t["id"]] = texto
+        destino = carpeta_tramos / f"{t['id']}.wav"
+        reutilizar = args.motor == "archivos" or (solo is not None and t["id"] not in solo and destino.exists())
+        if reutilizar:
+            audio = archivos.decir_tramo(t["id"])
+            if args.motor == "archivos":
+                palabras_tramo.pop(t["id"], None)
+        else:
+            print(f"  · {t['id']}: {texto[:60]}…")
+            if args.motor == "prueba":
+                audio, pals = prueba.decir(texto), []
+            else:
+                audio, pals = vs.decir(texto)
+                # recorta silencio inicial y corre las palabras en consecuencia
+                idx = np.where(np.abs(audio) > 0.01)[0]
+                corte = max(0, int(idx[0]) - int(SR * 0.06)) if len(idx) else 0
+                audio = recortar_silencio(audio)
+                pals = [{**p, "startMs": max(0, p["startMs"] - round(corte / SR * 1000)), "endMs": max(0, p["endMs"] - round(corte / SR * 1000))} for p in pals]
+            guardar_wav(destino, audio)
+            palabras_tramo[t["id"]] = pals
+        audios.append(audio)
+
+    pausa = np.zeros(int(SR * PAUSA_MS / 1000), dtype=np.float32)
+    tramos, partes, cursor, palabras = [], [], 0, []
+    for t, a in zip(data["tramos"], audios):
+        ini = cursor
+        fin = ini + round(len(a) / SR * 1000)
+        tramos.append({"id": t["id"], "inicioMs": ini, "finMs": fin})
+        propias = palabras_tramo.get(t["id"]) or palabras_aproximadas([tramos[-1]], textos)
+        palabras += [{**p, "startMs": p["startMs"] + (ini if palabras_tramo.get(t["id"]) else 0), "endMs": p["endMs"] + (ini if palabras_tramo.get(t["id"]) else 0)} for p in propias]
+        partes += [a, pausa]
+        cursor = fin + PAUSA_MS
+    total = np.concatenate(partes)
+    pico = np.abs(total).max() or 1
+    total = total * (0.89 / pico)  # normaliza a ~-1 dBFS
+    ruta_voz = salida / "voz.wav"
+    guardar_wav(ruta_voz, total)
+    cache_palabras.write_text(json.dumps(palabras_tramo, ensure_ascii=False), encoding="utf-8")
+
+    timeline = {"audio": f"voz/{vid}/voz.wav", "motor": args.motor, "voz": args.voz, "modelo": args.modelo, "tramos": tramos, "palabras": palabras}
+    (salida / "timeline.json").write_text(json.dumps(timeline, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Listo: {ruta_voz.relative_to(RAIZ)} ({cursor / 1000:.1f} s) + timeline.json")
+
+
+if __name__ == "__main__":
+    main()

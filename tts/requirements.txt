@@ -1,0 +1,3 @@
+# El motor de voz es la app VoiceStudio (se instala aparte). Esto es lo único que necesita el script.
+numpy
+soundfile
