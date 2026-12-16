@@ -5,7 +5,7 @@ import {clamp} from '../lib/anim';
 // Flash blanco + aberración cromática en los primeros frames de una escena: el "golpe" de corte.
 export const Destello: React.FC<{color?: string; frames?: number}> = ({color = 'white', frames = 6}) => {
   const frame = useCurrentFrame();
-  const o = interpolate(frame, [0, frames], [0.85, 0], clamp);
+  const o = interpolate(frame, [0, frames], [frames < 5 ? 0.3 : 0.85, 0], clamp);
   if (o <= 0) return null;
   return <AbsoluteFill style={{background: color, opacity: o, mixBlendMode: 'screen', pointerEvents: 'none'}} />;
 };

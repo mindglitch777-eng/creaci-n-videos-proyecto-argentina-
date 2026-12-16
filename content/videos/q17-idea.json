@@ -1,0 +1,136 @@
+{
+ "id": "q17-idea",
+ "titulo": "Tu idea tiene un agujero",
+ "grupo": "A",
+ "palabraClave": "IDEA",
+ "resaltar": [
+  "Claude",
+  "agujero",
+  "IDEA",
+  "Kit"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "Tu idea tiene un agujero. Y lo vas a descubrir tarde.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "Tu idea tiene un agujero. Y lo vas a descubrir tarde.",
+    "resaltar": [
+     "agujero."
+    ],
+    "efecto": "zoom",
+    "objeto": "🕳️",
+    "sello": "X",
+    "estilo": "vidrio"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "A menos que se la pases a cinco agentes de Claude. Mirá a esta emprendedora.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "estilo": "vidrio",
+    "timeline": false,
+    "pov": "POV: invertiste todo en una idea sin probarla",
+    "contador": "MESES ARMANDO",
+    "hasta": 6,
+    "unidad": "",
+    "objeto": "💸",
+    "expresion": "concentrado",
+    "piel": "#d9a07a",
+    "pelo": "#1a1010",
+    "peinado": "rodete",
+    "ropa": "#3a2a5a"
+   }
+  },
+  {
+   "id": "despertar",
+   "beat": "despertar",
+   "segundos": 7,
+   "vo": "Si no sabías que una idea se puede revisar antes de invertir, ahora sí. Si lo sabías pero no sabés cómo, tranqui. Y si lo hacés a ojo, es una apuesta.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-tres",
+    "lineas": [
+     "No sabe que la idea se puede probar antes.",
+     "Sabe, pero no sabe qué preguntar.",
+     "Decide a ojo y cruza los dedos."
+    ],
+    "estilo": "vidrio"
+   }
+  },
+  {
+   "id": "revelacion",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Claude activa el Kit Negocio en Marcha. En ideas, cinco agentes revisan tu idea desde cinco lados distintos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 3,
+    "resultados": [
+     "Mercado y precio",
+     "Clientes y riesgos",
+     "Plan de 30 días"
+    ],
+    "estilo": "vidrio",
+    "piel": "#d9a07a",
+    "pelo": "#1a1010",
+    "peinado": "rodete",
+    "ropa": "#3a2a5a"
+   }
+  },
+  {
+   "id": "desarrollo",
+   "beat": "resultado",
+   "segundos": 8,
+   "vo": "Mercado, precio, clientes, riesgos y plan. Y uno de los cinco encuentra el agujero antes de que te cueste plata.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "estilo": "vidrio",
+    "heroe": "pro-mesa",
+    "idea": "Viandas saludables para oficinas",
+    "notas": [
+     "Hay demanda en tu zona",
+     "Precio competitivo",
+     "Oficinas con 20+ empleados",
+     "Sin plan de reparto",
+     "Arrancá con 3 oficinas"
+    ],
+    "agujero": 3
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 5,
+   "vo": "Este video también lo hizo Claude. Comentá IDEA y te paso los cinco agentes.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "IDEA",
+    "promesa": "te paso los 5 agentes",
+    "pantallaTexto": "Idea revisada ✓",
+    "estilo": "vidrio",
+    "piel": "#d9a07a",
+    "pelo": "#1a1010",
+    "peinado": "rodete",
+    "ropa": "#3a2a5a"
+   }
+  }
+ ]
+}

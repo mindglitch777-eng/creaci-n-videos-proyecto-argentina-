@@ -65,6 +65,7 @@ export const Video: React.FC<VideoProps> = ({data, timeline}) => {
               <RenderEscena escena={t.escena} duracion={dur} acento={acento} />
             </Shell>
             {data.estilo === 'futurista' && i > 0 && <Destello />}
+            {data.estilo === 'pro' && i > 0 && <Destello frames={4} color="#ffd9c4" />}
           </Sequence>
         );
       })}

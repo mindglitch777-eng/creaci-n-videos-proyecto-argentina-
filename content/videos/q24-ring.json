@@ -1,0 +1,131 @@
+{
+ "id": "q24-ring",
+ "titulo": "Estás pagando 5 apps para hacer lo que hace una",
+ "grupo": "A",
+ "palabraClave": "RING",
+ "resaltar": [
+  "Claude",
+  "5",
+  "RING",
+  "Kit"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "Estás pagando cinco apps para hacer lo que hace una.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "Estás pagando 5 apps para hacer lo que hace una.",
+    "resaltar": [
+     "5",
+     "una."
+    ],
+    "efecto": "ring",
+    "objeto": "",
+    "sello": "X",
+    "estilo": "neon"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "Mirá este negocio: una app para cada cosa, y ninguna habla con la otra.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "estilo": "neon",
+    "timeline": false,
+    "pov": "POV: tenés 5 apps y ninguna se habla",
+    "contador": "APPS ABIERTAS",
+    "hasta": 5,
+    "unidad": "",
+    "objeto": "📲",
+    "expresion": "enojado",
+    "piel": "#8d5a3c",
+    "pelo": "#120b08",
+    "peinado": "pelado",
+    "ropa": "#4a2a1a",
+    "barba": true
+   }
+  },
+  {
+   "id": "despertar",
+   "beat": "despertar",
+   "segundos": 7,
+   "vo": "Si no sabías que esto se puede unir, ahora lo sabés. Si lo sabías pero no sabés cómo, tranqui. Y si copiás datos de una app a otra, perdés horas.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-tres",
+    "lineas": [
+     "No sabe que todo se puede unir.",
+     "Sabe, pero no sabe por dónde empezar.",
+     "Copia y pega de una app a otra."
+    ],
+    "estilo": "neon"
+   }
+  },
+  {
+   "id": "revelacion",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Claude activa el Kit Negocio en Marcha: clientes, ventas, contenido, ideas y sistema. Todo en un solo lugar.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 4,
+    "resultados": [
+     "Todo conectado",
+     "Un solo lugar",
+     "Sin copiar y pegar"
+    ],
+    "estilo": "neon",
+    "piel": "#8d5a3c",
+    "pelo": "#120b08",
+    "peinado": "pelado",
+    "ropa": "#4a2a1a",
+    "barba": true
+   }
+  },
+  {
+   "id": "desarrollo",
+   "beat": "resultado",
+   "segundos": 8,
+   "vo": "Así que lo puse en un ring contra las cinco. Agenda, posts, WhatsApp, video y planilla. Round por round.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "estilo": "neon",
+    "heroe": "pro-ring"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 5,
+   "vo": "Este video también lo hizo Claude. Comentá RING y te mando el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "RING",
+    "promesa": "te mando el Kit",
+    "pantallaTexto": "Todo en un lugar ✓",
+    "estilo": "neon",
+    "piel": "#8d5a3c",
+    "pelo": "#120b08",
+    "peinado": "pelado",
+    "ropa": "#4a2a1a",
+    "barba": true
+   }
+  }
+ ]
+}

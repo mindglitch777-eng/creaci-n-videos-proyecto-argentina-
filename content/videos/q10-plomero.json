@@ -1,0 +1,167 @@
+{
+ "id": "q10-plomero",
+ "titulo": "El que responde primero se queda con el trabajo",
+ "grupo": "A",
+ "palabraClave": "PRESUPUESTO",
+ "resaltar": [
+  "Claude",
+  "primero",
+  "PRESUPUESTO",
+  "Kit"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "El que responde primero se queda con el trabajo. Siempre.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "El que responde primero se queda con el trabajo.",
+    "resaltar": [
+     "primero"
+    ],
+    "efecto": "cronometro",
+    "objeto": "⏱️",
+    "estilo": "hud"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "Mirá este plomero: el presupuesto lo pasa al otro día. Y ya es tarde.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "estilo": "hud",
+    "pov": "POV: el presupuesto lo pasás mañana",
+    "contador": "HORAS SIN RESPONDER",
+    "hasta": 18,
+    "unidad": "h",
+    "objeto": "🔧",
+    "expresion": "concentrado",
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f4a6a",
+    "barba": true,
+    "timeline": false
+   }
+  },
+  {
+   "id": "despertar",
+   "beat": "despertar",
+   "segundos": 7,
+   "vo": "Si no sabías que se puede presupuestar en el momento, ahora sí. Si sabías pero no sabés cómo, pasa. Y si lo hacés a mano en un papel, perdés trabajos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-tres",
+    "lineas": [
+     "No sabe que el cliente ya llamó a otro.",
+     "Sabe, pero no tiene tiempo en la obra.",
+     "Lo escribe en un papel a la noche."
+    ],
+    "estilo": "hud"
+   }
+  },
+  {
+   "id": "revelacion",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Claude activa el Kit Negocio en Marcha. En ventas, le mandás un audio desde el auto y te devuelve el presupuesto armado.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 1,
+    "resultados": [
+     "Audio → presupuesto",
+     "PDF con tu marca",
+     "Enviado en minutos"
+    ],
+    "estilo": "hud",
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f4a6a",
+    "barba": true
+   }
+  },
+  {
+   "id": "resultados",
+   "beat": "resultado",
+   "segundos": 8,
+   "vo": "Lo que cambia: el presupuesto sale en el momento y con seguimiento. La cuenta: si cerrás dos trabajos más por mes de ochenta mil, son ciento sesenta mil pesos más.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-resultados",
+    "estilo": "hud",
+    "antes": [
+     [
+      "Presupuesto",
+      "Al otro día"
+     ],
+     [
+      "Formato",
+      "Foto de un papel"
+     ],
+     [
+      "Seguimiento",
+      "Ninguno"
+     ]
+    ],
+    "despues": [
+     [
+      "Presupuesto",
+      "En el momento"
+     ],
+     [
+      "Formato",
+      "PDF con tu marca"
+     ],
+     [
+      "Seguimiento",
+      "Recordatorio automático"
+     ]
+    ],
+    "cuenta": [
+     "2 trabajos más por mes",
+     "× $80.000 cada uno"
+    ],
+    "total": "+$160.000 / mes",
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f4a6a",
+    "barba": true
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 5,
+   "vo": "Este video también lo hizo Claude. Comentá PRESUPUESTO y te paso el flujo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "PRESUPUESTO",
+    "promesa": "te paso el flujo",
+    "pantallaTexto": "Presupuesto enviado ✓",
+    "estilo": "hud",
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f4a6a",
+    "barba": true
+   }
+  }
+ ]
+}

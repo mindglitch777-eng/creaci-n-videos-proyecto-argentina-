@@ -288,7 +288,7 @@ export const ProRevelacion: React.FC<Base & {destaca?: number; resultados?: stri
           const y = 640 + Math.sin(ang) * r * 0.85;
           const es = k === destaca;
           const fx = es ? interpolate(foco, [0, 1], [x, 540]) : x;
-          const fy = es ? interpolate(foco, [0, 1], [y, 980]) : y;
+          const fy = es ? interpolate(foco, [0, 1], [y, 880]) : y;
           const sc = es ? 1 + foco * 0.5 : 1 - foco * 0.25;
           return (
             <div key={k} style={{position: 'absolute', left: fx - 100, top: fy - 75, width: 200, height: 150, transform: `scale(${sc}) rotateY(${Math.sin(f / 30 + k) * 12}deg)`, opacity: abre * (es || foco < 0.5 ? 1 : 1 - foco * 0.6), zIndex: es ? 2 : 1}}>
@@ -301,10 +301,10 @@ export const ProRevelacion: React.FC<Base & {destaca?: number; resultados?: stri
         })}
       </AbsoluteFill>
       {/* resultados del área destacada */}
-      <div style={{position: 'absolute', left: 120, right: 120, top: 1110, display: 'flex', flexDirection: 'column', gap: 12, alignItems: 'center'}}>
+      <div style={{position: 'absolute', left: 120, right: 120, top: 1035, display: 'flex', flexDirection: 'column', gap: 8, alignItems: 'center'}}>
         {resultados.map((r, k) => {
           const e = t01(f, Math.round(duracion * 0.62) + k * 7, Math.round(duracion * 0.62) + k * 7 + 10);
-          return <div key={k} style={{opacity: e, transform: `translateY(${(1 - e) * 20}px)`, fontSize: 34, fontWeight: 700, ...vidrio(AREAS[destaca].c), borderRadius: 999, padding: '8px 26px'}}><span style={{color: '#5aff8a'}}>✓</span> {r}</div>;
+          return <div key={k} style={{opacity: e, transform: `translateY(${(1 - e) * 20}px)`, fontSize: 31, fontWeight: 700, ...vidrio(AREAS[destaca].c), borderRadius: 999, padding: '6px 24px'}}><span style={{color: '#5aff8a'}}>✓</span> {r}</div>;
         })}
       </div>
     </Escena>

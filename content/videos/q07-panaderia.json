@@ -1,0 +1,166 @@
+{
+ "id": "q07-panaderia",
+ "titulo": "Tu competencia ya no trabaja más que vos",
+ "grupo": "A",
+ "palabraClave": "KIT",
+ "resaltar": [
+  "Claude",
+  "IA",
+  "KIT",
+  "Kit"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "Tu competencia ya no trabaja más que vos. Trabaja con IA.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "Tu competencia ya no trabaja más que vos. Trabaja con IA.",
+    "resaltar": [
+     "IA."
+    ],
+    "efecto": "caida",
+    "objeto": "🏆",
+    "estilo": "iso"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "Mirá esta panadería: hornea desde las cinco y no tiene tiempo ni de postear.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "estilo": "iso",
+    "pov": "POV: horneás desde las 5 y no posteás nunca",
+    "contador": "DÍAS SIN PUBLICAR",
+    "hasta": 12,
+    "unidad": "",
+    "objeto": "🥐",
+    "piel": "#e3b08e",
+    "pelo": "#4a2a18",
+    "peinado": "rodete",
+    "ropa": "#7a3b2a",
+    "delantal": "#f2e6d8",
+    "timeline": false
+   }
+  },
+  {
+   "id": "despertar",
+   "beat": "despertar",
+   "segundos": 7,
+   "vo": "Si no sabías que esto se automatiza, ahora lo sabés. Si lo sabías pero no sabés cómo, tranqui. Y si lo hacés a mano, no te da el día.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-tres",
+    "lineas": [
+     "No sabe que las redes se pueden automatizar.",
+     "Sabe, pero no sabe por dónde arrancar.",
+     "Postea a mano cuando le queda un rato."
+    ],
+    "estilo": "iso"
+   }
+  },
+  {
+   "id": "revelacion",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Ahí entra Claude con el Kit Negocio en Marcha. En contenido, le arma los posts de la semana y le ordena los pedidos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 2,
+    "resultados": [
+     "Posts de toda la semana",
+     "Fotos con texto listo",
+     "Pedidos ordenados"
+    ],
+    "estilo": "iso",
+    "piel": "#e3b08e",
+    "pelo": "#4a2a18",
+    "peinado": "rodete",
+    "ropa": "#7a3b2a",
+    "delantal": "#f2e6d8"
+   }
+  },
+  {
+   "id": "resultados",
+   "beat": "resultado",
+   "segundos": 8,
+   "vo": "Lo que cambia: publica todos los días y no pierde pedidos. Y la cuenta es simple: si consigue cinco clientes nuevos por semana que gastan seis mil, son ciento veinte mil pesos más por mes.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-resultados",
+    "estilo": "iso",
+    "antes": [
+     [
+      "Publica",
+      "1 vez por mes"
+     ],
+     [
+      "Pedidos por WhatsApp",
+      "Se pierden"
+     ],
+     [
+      "Tiempo en redes",
+      "Nada"
+     ]
+    ],
+    "despues": [
+     [
+      "Publica",
+      "Todos los días"
+     ],
+     [
+      "Pedidos por WhatsApp",
+      "Anotados solos"
+     ],
+     [
+      "Tiempo en redes",
+      "15 min por día"
+     ]
+    ],
+    "cuenta": [
+     "5 clientes nuevos por semana",
+     "× $6.000 cada uno × 4 semanas"
+    ],
+    "total": "+$120.000 / mes",
+    "piel": "#e3b08e",
+    "pelo": "#4a2a18",
+    "peinado": "rodete",
+    "ropa": "#7a3b2a",
+    "delantal": "#f2e6d8"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 5,
+   "vo": "Este video también lo hizo Claude. Comentá KIT y te mando el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "KIT",
+    "promesa": "te mando el Kit",
+    "pantallaTexto": "Semana de posts lista",
+    "estilo": "iso",
+    "piel": "#e3b08e",
+    "pelo": "#4a2a18",
+    "peinado": "rodete",
+    "ropa": "#7a3b2a",
+    "delantal": "#f2e6d8"
+   }
+  }
+ ]
+}

@@ -99,7 +99,7 @@ export const ProEscritorio: React.FC<Base & PersonaProps & {frase: string; resal
 };
 
 // ---------- POV: la persona sufriendo el problema ----------
-export const ProPOV: React.FC<Base & PersonaProps & {pov: string; contador?: string; hasta?: number; unidad?: string; estilo?: Estilo; expresion?: Expresion; objeto?: string}> = ({pov, contador = 'HORAS EDITANDO', hasta = 4, unidad = 'h', estilo = 'vidrio', expresion = 'cansado', objeto = '☕', acento, duracion, ...p}) => {
+export const ProPOV: React.FC<Base & PersonaProps & {pov: string; contador?: string; hasta?: number; unidad?: string; estilo?: Estilo; expresion?: Expresion; objeto?: string; timeline?: boolean}> = ({pov, timeline = true, contador = 'HORAS EDITANDO', hasta = 4, unidad = 'h', estilo = 'vidrio', expresion = 'cansado', objeto = '☕', acento, duracion, ...p}) => {
   const f = useCurrentFrame();
   const v = interpolate(f, [8, duracion - 10], [0, hasta], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.in(Easing.quad)});
   return (
@@ -113,9 +113,9 @@ export const ProPOV: React.FC<Base & PersonaProps & {pov: string; contador?: str
       {/* contador */}
       <div style={{position: 'absolute', right: 70, top: 560, ...vidrio(ROSA), padding: '18px 28px', textAlign: 'center', transform: `rotate(3deg)`}}>
         <div style={{...mono, fontSize: 20, letterSpacing: 3, color: '#ffffff99'}}>{contador}</div>
-        <div style={{fontWeight: 900, fontSize: 96, color: ROSA, textShadow: `0 0 30px ${ROSA}`, lineHeight: 1}}>{v.toFixed(1).replace('.', ',')}{unidad}</div>
+        <div style={{fontWeight: 900, fontSize: 96, color: ROSA, textShadow: `0 0 30px ${ROSA}`, lineHeight: 1}}>{hasta >= 3 && unidad !== 'h' ? Math.round(v) : v.toFixed(1).replace('.', ',')}{unidad}</div>
       </div>
-      <div style={{position: 'absolute', left: 150, right: 150, top: 1020, transform: 'perspective(900px) rotateX(24deg) scale(0.8)'}}><Timeline f={f} ancho={780} caos={v / hasta} /></div>
+      {timeline && <div style={{position: 'absolute', left: 150, right: 150, top: 1020, transform: 'perspective(900px) rotateX(24deg) scale(0.8)'}}><Timeline f={f} ancho={780} caos={v / hasta} /></div>}
     </Fondo>
   );
 };
@@ -203,6 +203,44 @@ export const ProCierrePersona: React.FC<Base & PersonaProps & {palabra: string; 
           <div style={{marginLeft: 'auto', fontSize: 26, fontWeight: 700, color: '#ffffffcc', maxWidth: 260, textAlign: 'right'}}>y {promesa}</div>
         </div>
       </div>
+    </Fondo>
+  );
+};
+
+// ---------- RESULTADOS: antes/después + la cuenta a la vista (casos de negocio) ----------
+export const ProResultados: React.FC<Base & PersonaProps & {antes: [string, string][]; despues: [string, string][]; cuenta: string[]; total: string; estilo?: Estilo}> = ({antes, despues, cuenta, total, estilo = 'vidrio', acento, duracion, ...p}) => {
+  const f = useCurrentFrame();
+  const cambio = t01(f, Math.round(duracion * 0.18), Math.round(duracion * 0.3));
+  const cta = t01(f, Math.round(duracion * 0.5), Math.round(duracion * 0.6));
+  const totalE = t01(f, Math.round(duracion * 0.72), Math.round(duracion * 0.8), Easing.out(Easing.back(2)));
+  return (
+    <Fondo estilo={estilo} acento={acento}>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 120, textAlign: 'center', ...mono, fontSize: 28, letterSpacing: 6, color: acento}}>LO QUE CAMBIA</div>
+      <div style={{position: 'absolute', left: 120, right: 120, top: 190, display: 'flex', flexDirection: 'column', gap: 16}}>
+        {antes.map(([k, a], i) => {
+          const e = t01(f, 4 + i * 5, 14 + i * 5);
+          const d = despues[i][1];
+          return (
+            <div key={i} style={{...vidrio(cambio > 0.5 ? '#5aff8a' : ROSA), padding: '16px 26px', display: 'flex', alignItems: 'center', gap: 20, opacity: e, transform: `translateX(${(1 - e) * -300}px)`, borderRadius: 24}}>
+              <div style={{width: 230, ...mono, fontSize: 22, color: '#ffffffaa', letterSpacing: 1}}>{k.toUpperCase()}</div>
+              <div style={{flex: 1, position: 'relative', height: 52}}>
+                <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', fontSize: 40, fontWeight: 800, color: '#ff9db5', opacity: 1 - cambio, transform: `translateY(${-cambio * 30}px)`, textDecoration: 'line-through'}}>{a}</div>
+                <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', fontSize: 42, fontWeight: 900, color: '#7dffa8', opacity: cambio, transform: `translateY(${(1 - cambio) * 30}px)`, textShadow: '0 0 20px #5aff8a66'}}>✓ {d}</div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+      {/* la cuenta */}
+      <div style={{position: 'absolute', left: 120, right: 120, top: 660, opacity: cta, transform: `translateY(${(1 - cta) * 60}px)`}}>
+        <div style={{...vidrio(acento), padding: '24px 30px'}}>
+          <div style={{...mono, fontSize: 22, letterSpacing: 4, color: acento}}>LA CUENTA</div>
+          {cuenta.map((c, i) => <div key={i} style={{fontSize: 42, fontWeight: 700, marginTop: 8, opacity: t01(f, Math.round(duracion * 0.55) + i * 8, Math.round(duracion * 0.6) + i * 8)}}>{c}</div>)}
+          <div style={{height: 2, background: `linear-gradient(90deg, ${acento}, transparent)`, margin: '16px 0'}} />
+          <div style={{fontWeight: 900, fontSize: 96, whiteSpace: 'nowrap', lineHeight: 1, transform: `scale(${0.6 + totalE * 0.4})`, transformOrigin: '0 50%', opacity: totalE, backgroundImage: 'linear-gradient(180deg, #fff, #7dffa8)', WebkitBackgroundClip: 'text', color: 'transparent', filter: 'drop-shadow(0 0 24px #5aff8a88)'}}>{total}</div>
+        </div>
+      </div>
+      <div style={{position: 'absolute', left: 1080 - 400, top: 1430}}><Persona f={f} size={380} expresion={cambio > 0.5 ? 'feliz' : 'cansado'} luz={acento} id="res" {...p} /></div>
     </Fondo>
   );
 };
