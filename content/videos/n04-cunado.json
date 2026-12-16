@@ -1,0 +1,106 @@
+{
+ "id": "n04-cunado",
+ "titulo": "N4 Claude vs tu cuñado (parrilla al paso)",
+ "grupo": "A",
+ "palabraClave": "CUÑADO",
+ "resaltar": [
+  "Claude",
+  "CUÑADO",
+  "cuñado",
+  "Round",
+  "combo",
+  "humo",
+  "cero"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.0,
+   "vo": "Claude contra tu cuñado. Pablo tiene una parrilla al paso y les hizo tres preguntas. Gana el mejor consejo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "asado-hook",
+    "titulo": "Claude vs tu cuñado",
+    "resaltar": [
+     "Claude",
+     "cuñado"
+    ]
+   }
+  },
+  {
+   "id": "r1",
+   "beat": "round",
+   "segundos": 7.0,
+   "vo": "Round uno: ¿cómo vendo más el domingo? Tu cuñado: un cartel, el mejor asado del mundo. Claude: combo para cuatro, con pedido hasta el viernes.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "round-asado",
+    "n": 1,
+    "pregunta": "¿Cómo vendo más el domingo?",
+    "cunado": "Poné un cartel: EL MEJOR ASADO DEL MUNDO",
+    "claude": "Combo para 4 con pedido hasta el viernes: sabés cuánto comprar"
+   }
+  },
+  {
+   "id": "r2",
+   "beat": "round",
+   "segundos": 6.0,
+   "vo": "Round dos: subió la carne. Tu cuñado: bajá todo a la mitad. Claude: armá el corte del día con lo que conviene.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "round-asado",
+    "n": 2,
+    "pregunta": "Subió la carne, ¿qué hago?",
+    "cunado": "Bajá todo a la mitad, así te llenás",
+    "claude": "Armá el corte del día con lo que conviene comprar esa semana"
+   }
+  },
+  {
+   "id": "r3",
+   "beat": "round",
+   "segundos": 6.0,
+   "vo": "Round tres: ¿qué subo a redes? Tu cuñado: bailá en TikTok. Claude: filmá la parrilla prendiendo a las once. El humo vende.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "round-asado",
+    "n": 3,
+    "pregunta": "¿Qué subo a las redes?",
+    "cunado": "Bailá en TikTok, eso pega",
+    "claude": "Filmá la parrilla prendiendo a las 11. El humo vende"
+   }
+  },
+  {
+   "id": "final",
+   "beat": "remate",
+   "segundos": 4.5,
+   "vo": "Tres a cero. Y lo más loco: ahora el cuñado también le pregunta a Claude.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cunado-pregunta",
+    "pedido": "Che Claude... ¿y para mi lavadero qué me recomendás?",
+    "sello": "HASTA EL CUÑADO"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "Los consejos para tu rubro están en el Kit Negocio en Marcha. Comentá CUÑADO y te los paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "CUÑADO",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "consejos concretos para tu rubro"
+   }
+  }
+ ]
+}
