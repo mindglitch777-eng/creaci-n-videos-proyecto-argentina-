@@ -1,0 +1,108 @@
+{
+ "id": "n13-2019",
+ "titulo": "N13 Mi bicicletería en 2019 vs ahora con Claude",
+ "grupo": "A",
+ "palabraClave": "2019",
+ "resaltar": [
+  "Claude",
+  "2019",
+  "Antes,",
+  "Ahora,",
+  "presupuesto",
+  "service"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.5,
+   "vo": "Así atendía Facu su bicicletería en dos mil diecinueve. Y así la atiende ahora, con Claude.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "anio-hook",
+    "titulo": "Mi bicicletería en 2019 vs ahora con Claude",
+    "resaltar": [
+     "2019",
+     "ahora",
+     "Claude"
+    ]
+   }
+  },
+  {
+   "id": "c1",
+   "beat": "comparación",
+   "segundos": 6.5,
+   "vo": "El presupuesto: antes, un papelito con lápiz que el cliente perdía. Ahora, Claude se lo manda por WhatsApp, prolijo y con foto.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "comparacion-2019",
+    "modo": "presupuesto",
+    "titulo": "El presupuesto",
+    "antes": "papelito que se pierde",
+    "ahora": "por WhatsApp",
+    "mensaje": "📋 Presupuesto: cubierta trasera + ajuste de frenos. Listo el jueves. ¿Te lo confirmo?"
+   }
+  },
+  {
+   "id": "c2",
+   "beat": "comparación",
+   "segundos": 6.0,
+   "vo": "¿Está lista mi bici? Antes, el teléfono sonando toda la tarde. Ahora, Facu marca lista y Claude le avisa al cliente.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "comparacion-2019",
+    "modo": "lista",
+    "titulo": "¿Está lista mi bici?",
+    "antes": "el teléfono toda la tarde",
+    "ahora": "aviso automático",
+    "mensaje": "🚲 ¡Tu bici está lista! Podés pasar hasta las 19 hs"
+   }
+  },
+  {
+   "id": "c3",
+   "beat": "comparación",
+   "segundos": 5.5,
+   "vo": "Y el service: antes nadie volvía. Ahora, a los seis meses, Claude le escribe: tu bici pide service.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "comparacion-2019",
+    "modo": "service",
+    "titulo": "El service",
+    "antes": "nadie volvía",
+    "ahora": "a los 6 meses",
+    "mensaje": "Hola Juli! Pasaron 6 meses: tu bici pide service 🔧 ¿Te reservo un lugar?"
+   }
+  },
+  {
+   "id": "final",
+   "beat": "remate",
+   "segundos": 3.5,
+   "vo": "Mismo taller, mismas manos. Otra forma de atender.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "bici-final",
+    "sello": "MISMO TALLER, OTRA ATENCIÓN"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "Todo esto está en el Kit Negocio en Marcha. Comentá dos mil diecinueve y te lo paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "2019",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "cómo atender como ahora"
+   }
+  }
+ ]
+}
