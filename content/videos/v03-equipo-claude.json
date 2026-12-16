@@ -1,0 +1,156 @@
+{
+ "id": "v03-equipo-claude",
+ "titulo": "#3 ¿Te parece caro pagar Claude? (equipo de robots)",
+ "grupo": "E",
+ "palabraClave": "EQUIPO",
+ "resaltar": [
+  "Claude",
+  "equipo",
+  "EQUIPO",
+  "cinco",
+  "veinte"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "golpe",
+   "segundos": 3.5,
+   "vo": "¿Te parece caro pagar Claude? Hagamos la cuenta.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "cae-claudio",
+    "precio": "USD 20/mes",
+    "entrada": "ninguna"
+   }
+  },
+  {
+   "id": "giro",
+   "beat": "giro",
+   "segundos": 4,
+   "vo": "Yo no lo anoto como un programa. Lo anoto como un equipo.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "arma-equipo",
+    "entrada": "ninguna"
+   }
+  },
+  {
+   "id": "e1",
+   "beat": "ráfaga",
+   "segundos": 4,
+   "vo": "El analista te dice qué anda mal.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "empleado-muestra",
+    "i": 0,
+    "resultado": "La tarde está muerta",
+    "detalle": "De 15 a 19 vendés la mitad",
+    "entrada": "ninguna"
+   }
+  },
+  {
+   "id": "e2",
+   "beat": "ráfaga",
+   "segundos": 4,
+   "vo": "El vendedor arma las ofertas.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "empleado-muestra",
+    "i": 1,
+    "resultado": "Merienda 2x1, de 17 a 19",
+    "detalle": "Pensada para tu peor horario",
+    "entrada": "ninguna"
+   }
+  },
+  {
+   "id": "e3",
+   "beat": "ráfaga",
+   "segundos": 4,
+   "vo": "El community manager escribe el mes.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "empleado-muestra",
+    "i": 2,
+    "resultado": "30 publicaciones listas",
+    "detalle": "Con tu voz y tus fotos",
+    "entrada": "ninguna"
+   }
+  },
+  {
+   "id": "e4",
+   "beat": "ráfaga",
+   "segundos": 4,
+   "vo": "El de campañas le habla a tus clientes.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "empleado-muestra",
+    "i": 3,
+    "resultado": "Promo enviada a 212 clientes",
+    "detalle": "Solo a los que ya te compraron",
+    "entrada": "ninguna"
+   }
+  },
+  {
+   "id": "e5",
+   "beat": "ráfaga",
+   "segundos": 4,
+   "vo": "Y el administrativo ordena las ventas.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "empleado-muestra",
+    "i": 4,
+    "resultado": "Ventas de la semana, ordenadas",
+    "detalle": "Y qué dejar de hacer",
+    "entrada": "ninguna"
+   }
+  },
+  {
+   "id": "loco",
+   "beat": "lo más loco",
+   "segundos": 8,
+   "vo": "Contratar a los cinco son cinco sueldos por mes, más cargas sociales. El equipo entero de Claude: veinte dólares por mes. Y no se toman vacaciones en enero.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "ticket-sueldos",
+    "lineas": [
+     "Analista ..... 1 sueldo",
+     "Vendedor ..... 1 sueldo",
+     "Community .... 1 sueldo",
+     "Campañas ..... 1 sueldo",
+     "Administr. ... 1 sueldo",
+     "Cargas ....... + + +",
+     "Aguinaldo .... + + +"
+    ],
+    "sello": "CLAUDE PRO · USD 20/MES",
+    "entrada": "blur"
+   }
+  },
+  {
+   "id": "honesto",
+   "beat": "honestidad",
+   "segundos": 4,
+   "vo": "Ojo: no reemplazan a tu gente. Le sacan el trabajo pesado.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "carpeta",
+    "texto": "NO REEMPLAZAN A TU GENTE",
+    "entrada": "zoom"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.5,
+   "vo": "Comentá EQUIPO y te muestro cómo armar el tuyo.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "cierre-kit",
+    "palabra": "EQUIPO",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "y armás tu equipo de Claude",
+    "entrada": "zoom"
+   }
+  }
+ ]
+}
