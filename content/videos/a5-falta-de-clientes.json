@@ -1,0 +1,35 @@
+{
+  "id": "a5-falta-de-clientes",
+  "titulo": "Claude acaba de matar a la falta de clientes",
+  "grupo": "A",
+  "palabraClave": "CLIENTES",
+  "resaltar": ["Claude", "clientes", "31", "74", "Kit", "CLIENTES", "competencia"],
+  "estilo": "futurista",
+  "tramos": [
+    {"id": "golpe", "beat": "golpe", "segundos": 5, "vo": "Claude acaba de matar a la falta de clientes. Y si tenés un local, tu competencia ya lo está usando.",
+     "escena": {"tipo": "heroe", "heroe": "mata-agenda", "muerto": "FALTA DE CLIENTES", "titulo": "CLAUDE ACABA DE MATAR A LA FALTA DE CLIENTES", "resaltar": ["CLAUDE", "CLIENTES"], "entrada": "ninguna"}},
+    {"id": "resultado", "beat": "prueba", "segundos": 6.5, "vo": "Mirá: Sofía tiene un centro de estética en Palermo. Pasó de 6 turnos por semana a 31, sin pagar publicidad.",
+     "escena": {"tipo": "heroe", "heroe": "resultado-agenda", "negocio": "Centro de estética · Palermo", "antes": 6, "despues": 31, "mensajes": ["¿Tenés lugar el jueves para uñas?", "Vi el post, quiero la limpieza facial", "¿Me reservás el sábado a las 11?"], "entrada": "zoom"}},
+    {"id": "kit", "beat": "giro", "segundos": 5.5, "vo": "No fue magia. Conectó Claude al Kit Negocio en Marcha, y el Kit le dice exactamente qué hacer.",
+     "escena": {"tipo": "heroe", "heroe": "kit-abre", "entrada": "blur"}},
+    {"id": "clientes", "beat": "ráfaga", "segundos": 5.5, "vo": "Módulo clientes: encontró 74 clientas que hacía meses no volvían, y le escribió a cada una.",
+     "escena": {"tipo": "heroe", "heroe": "tarjeta-modulo", "modulo": "CLIENTES", "numero": "74", "etiqueta": "clientas recuperadas", "color": "#FF7A3D", "items": [
+       {"marca": "whatsapp", "texto": "Mensaje personal para cada una"},
+       {"marca": "googlecalendar", "texto": "Huecos libres ofrecidos primero"},
+       {"marca": "gmail", "texto": "Recordatorio el día anterior"}], "entrada": "latigazo"}},
+    {"id": "contenido", "beat": "ráfaga", "segundos": 4.5, "vo": "Módulo contenido: siete posts por semana, listos para publicar.",
+     "escena": {"tipo": "heroe", "heroe": "tarjeta-modulo", "modulo": "CONTENIDO", "numero": "7", "etiqueta": "posts por semana", "color": "#C86BFA", "items": [
+       {"marca": "instagram", "texto": "Antes y después de tratamientos"},
+       {"marca": "tiktok", "texto": "Reel: un día en el centro"},
+       {"marca": "facebook", "texto": "Promo de martes y miércoles"}], "entrada": "latigazo"}},
+    {"id": "ventas", "beat": "ráfaga", "segundos": 5, "vo": "Módulo ventas: responde cada consulta en segundos, y la convierte en turno.",
+     "escena": {"tipo": "heroe", "heroe": "tarjeta-modulo", "modulo": "VENTAS", "numero": "8s", "etiqueta": "en responder cada consulta", "color": "#2ED47A", "items": [
+       {"marca": "whatsapp", "texto": "¿Precio de la limpieza? → turno"},
+       {"marca": "instagram", "texto": "DM respondido → turno"},
+       {"marca": "googlemaps", "texto": "Consulta de Maps → turno"}], "entrada": "latigazo"}},
+    {"id": "fusion", "beat": "comparación", "segundos": 6, "vo": "Es como tener una recepcionista, una community manager y un vendedor, por menos de lo que sale un café por día.",
+     "escena": {"tipo": "heroe", "heroe": "fusion", "resultado": "CLAUDE + KIT POR MENOS QUE UN CAFÉ", "entrada": "zoom"}},
+    {"id": "cta", "beat": "palabra clave", "segundos": 5, "vo": "Comentá CLIENTES y te mando el Kit Negocio en Marcha.",
+     "escena": {"tipo": "heroe", "heroe": "cierre-kit", "palabra": "CLIENTES", "kit": "KIT NEGOCIO EN MARCHA", "abajo": "y empezás hoy con tu local", "entrada": "zoom"}}
+  ]
+}
