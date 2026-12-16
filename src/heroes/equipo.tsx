@@ -72,7 +72,7 @@ const Escritorio: React.FC<{color: string; f: number; pantalla: string; vacio?: 
   </svg>
 );
 
-const Accesorio: React.FC<{tipo: string; color: string}> = ({tipo, color}) => {
+export const Accesorio: React.FC<{tipo: string; color: string}> = ({tipo, color}) => {
   if (tipo === 'lentes') return <svg width="90" height="30" viewBox="0 0 90 30" style={{position: 'absolute', left: 37, top: 52}}><circle cx="22" cy="15" r="13" fill="none" stroke={LINEA} strokeWidth={4} /><circle cx="68" cy="15" r="13" fill="none" stroke={LINEA} strokeWidth={4} /><line x1="35" y1="15" x2="55" y2="15" stroke={LINEA} strokeWidth={4} /></svg>;
   if (tipo === 'corbata') return <svg width="30" height="50" viewBox="0 0 30 50" style={{position: 'absolute', left: 65, top: 112}}><path d="M 8 0 L 22 0 L 18 8 L 26 40 L 15 50 L 4 40 L 12 8 Z" fill="#c0392b" stroke={LINEA} strokeWidth={3} /></svg>;
   if (tipo === 'gorra') return <svg width="110" height="50" viewBox="0 0 110 50" style={{position: 'absolute', left: 22, top: 2}}><path d="M 14 40 Q 14 4 55 4 Q 96 4 96 40 Z" fill={color} stroke={LINEA} strokeWidth={4} /><path d="M 70 38 L 108 42 L 96 48 L 60 46 Z" fill={color} stroke={LINEA} strokeWidth={4} /></svg>;
