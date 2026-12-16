@@ -10,6 +10,7 @@ import {Avalancha, Cartero, Detective, Fotografo, Montania, Remate} from './dial
 import {Carrera, Compartir} from './carrera';
 import {ArmaEquipo, CaeClaudio, Carpeta, EmpleadoMuestra, TicketSueldos} from './equipo';
 import {CajaHistoria} from './caja2';
+import {VidrieraHook, AntesVidriera, AgenteVidriera, GenteFrena} from './vidriera2';
 import {AdvientoHook, PuertaMensaje, TrineoMensajes} from './navidad';
 import {Circuito60} from './sesenta';
 import {Droste, AgenteVideo, CodigoEscena, BotonAprobar} from './meta';
@@ -98,6 +99,10 @@ export const heroes: Record<string, React.FC<any>> = {
   'ticket-sueldos': TicketSueldos,
   carpeta: Carpeta,
   'caja-historia': CajaHistoria,
+  'vidriera-hook': VidrieraHook,
+  'antes-vidriera': AntesVidriera,
+  'agente-vidriera': AgenteVidriera,
+  'gente-frena': GenteFrena,
   'adviento-hook': AdvientoHook,
   'puerta-mensaje': PuertaMensaje,
   'trineo-mensajes': TrineoMensajes,
