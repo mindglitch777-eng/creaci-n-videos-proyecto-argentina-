@@ -1,0 +1,119 @@
+{
+ "id": "v06-tarea-humana",
+ "titulo": "#6 ¿Qué tarea de tu negocio no podría hacer nunca una IA?",
+ "grupo": "D",
+ "palabraClave": "HUMANO",
+ "resaltar": [
+  "Claude",
+  "HUMANO",
+  "tuyo.",
+  "Lo",
+  "hace."
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.0,
+   "vo": "Vos, ¿qué tarea de tu negocio no podría hacer nunca una IA? Ana, de la florería, le puso cinco pruebas a Claude.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "concurso-hook",
+    "titulo": "¿Qué tarea de tu negocio no podría hacer nunca una IA?",
+    "resaltar": [
+     "nunca",
+     "IA?"
+    ]
+   }
+  },
+  {
+   "id": "t0",
+   "beat": "prueba",
+   "segundos": 3.2,
+   "vo": "Describir los ramos para Instagram. Lo hace.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tarea-reto",
+    "n": 0
+   }
+  },
+  {
+   "id": "t1",
+   "beat": "prueba",
+   "segundos": 3.2,
+   "vo": "Contestar a las once de la noche si hacen envíos. Lo hace.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tarea-reto",
+    "n": 1
+   }
+  },
+  {
+   "id": "t2",
+   "beat": "prueba",
+   "segundos": 3.2,
+   "vo": "Calcular cuánto cobrar el ramo de novia. Lo hace.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tarea-reto",
+    "n": 2
+   }
+  },
+  {
+   "id": "t3",
+   "beat": "prueba",
+   "segundos": 3.8,
+   "vo": "Atender en persona a alguien que entra triste a comprar flores. No. Eso es tuyo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tarea-reto",
+    "n": 3
+   }
+  },
+  {
+   "id": "t4",
+   "beat": "prueba",
+   "segundos": 3.8,
+   "vo": "Decidir si abrir un segundo local. Te arma los números, pero decidís vos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tarea-reto",
+    "n": 4
+   }
+  },
+  {
+   "id": "res",
+   "beat": "lo más loco",
+   "segundos": 3.8,
+   "vo": "Tres de cinco. Y está perfecto: Claude hace lo repetitivo, y vos lo humano.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "resultado-honesto",
+    "marcador": "3/5",
+    "sello": "VOS + CLAUDE"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "Las tres que sí hace vienen listas en el Kit Negocio en Marcha. Comentá HUMANO.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "HUMANO",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "Claude lo repetitivo, vos lo humano"
+   }
+  }
+ ]
+}
