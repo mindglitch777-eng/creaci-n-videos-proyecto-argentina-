@@ -1,0 +1,161 @@
+{
+ "id": "v11-sin-presupuesto",
+ "titulo": "#11 Los comercios sin presupuesto me van a amar",
+ "grupo": "A",
+ "palabraClave": "GRATIS",
+ "resaltar": [
+  "Claude",
+  "GRATIS",
+  "gratis",
+  "cero",
+  "presupuesto"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 3.6,
+   "vo": "Los comercios sin presupuesto me van a amar cuando vean esto de Claude.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "amor-sin-plata",
+    "titulo": "Comercios SIN presupuesto: Claude gratis",
+    "resaltar": [
+     "SIN",
+     "gratis",
+     "Claude"
+    ]
+   }
+  },
+  {
+   "id": "promesa",
+   "beat": "promesa",
+   "segundos": 4.2,
+   "vo": "Nico tiene un lavadero de autos y cero pesos para publicidad. Todo esto lo hizo con la cuenta gratis.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "presenta-lavadero",
+    "cartel": "Presupuesto: $0"
+   }
+  },
+  {
+   "id": "p1",
+   "beat": "tutorial",
+   "segundos": 4.6,
+   "vo": "Uno: le pidió una lista de precios clara. Claude se la armó lista para imprimir.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tutorial-gratis",
+    "paso": 1,
+    "pedido": "Armame la lista de precios del lavadero",
+    "resultado": {
+     "tipo": "precios",
+     "titulo": "Lista de precios",
+     "items": [
+      "Lavado simple",
+      "Lavado completo",
+      "Interior a fondo",
+      "Encerado"
+     ]
+    }
+   }
+  },
+  {
+   "id": "p2",
+   "beat": "tutorial",
+   "segundos": 4.4,
+   "vo": "Dos: ocho publicaciones para toda la semana. Gastó cero.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tutorial-gratis",
+    "paso": 2,
+    "pedido": "Dame 8 posts para Instagram esta semana",
+    "resultado": {
+     "tipo": "posts",
+     "titulo": "8 posts listos",
+     "items": []
+    }
+   }
+  },
+  {
+   "id": "p3",
+   "beat": "tutorial",
+   "segundos": 4.8,
+   "vo": "Tres: respuestas armadas para WhatsApp, así no tarda en contestar a nadie.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tutorial-gratis",
+    "paso": 3,
+    "pedido": "Respuestas para los mensajes de WhatsApp",
+    "resultado": {
+     "tipo": "respuestas",
+     "titulo": "Respuestas WhatsApp",
+     "items": [
+      "¿Cuánto sale? → lista + turno",
+      "¿Hay turno hoy? → horarios libres",
+      "¿Dónde están? → ubicación"
+     ]
+    }
+   }
+  },
+  {
+   "id": "p4",
+   "beat": "tutorial",
+   "segundos": 4.4,
+   "vo": "Cuatro: una promo para los días de lluvia, que es cuando no va nadie.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "tutorial-gratis",
+    "paso": 4,
+    "pedido": "Una promo para los días de lluvia",
+    "resultado": {
+     "tipo": "promo",
+     "titulo": "Promo día de lluvia",
+     "items": [
+      "Llueve = lavás con descuento",
+      "Cartel + historia + mensaje",
+      "Para clientes que ya vinieron"
+     ]
+    }
+   }
+  },
+  {
+   "id": "loco",
+   "beat": "lo más loco",
+   "segundos": 5.2,
+   "vo": "Y lo más loco: le dejó el plan del mes entero. Y el chanchito, intacto.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "plan-gratis",
+    "semanas": [
+     "Presentar el lavadero",
+     "Antes y después de autos",
+     "Promo lluvia + reseñas",
+     "Clientes que vuelven"
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.6,
+   "vo": "Los pedidos exactos están en el Kit Negocio en Marcha. Comentá GRATIS y te los paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "GRATIS",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "todo con la cuenta gratis de Claude"
+   }
+  }
+ ]
+}
