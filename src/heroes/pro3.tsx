@@ -237,7 +237,7 @@ export const ProResultados: React.FC<Base & PersonaProps & {antes: [string, stri
           <div style={{...mono, fontSize: 22, letterSpacing: 4, color: acento}}>LA CUENTA</div>
           {cuenta.map((c, i) => <div key={i} style={{fontSize: 42, fontWeight: 700, marginTop: 8, opacity: t01(f, Math.round(duracion * 0.55) + i * 8, Math.round(duracion * 0.6) + i * 8)}}>{c}</div>)}
           <div style={{height: 2, background: `linear-gradient(90deg, ${acento}, transparent)`, margin: '16px 0'}} />
-          <div style={{fontWeight: 900, fontSize: 96, whiteSpace: 'nowrap', lineHeight: 1, transform: `scale(${0.6 + totalE * 0.4})`, transformOrigin: '0 50%', opacity: totalE, backgroundImage: 'linear-gradient(180deg, #fff, #7dffa8)', WebkitBackgroundClip: 'text', color: 'transparent', filter: 'drop-shadow(0 0 24px #5aff8a88)'}}>{total}</div>
+          <div style={{fontWeight: 900, fontSize: 80, whiteSpace: 'nowrap', lineHeight: 1, transform: `scale(${0.6 + totalE * 0.4})`, transformOrigin: '0 50%', opacity: totalE, backgroundImage: 'linear-gradient(180deg, #fff, #7dffa8)', WebkitBackgroundClip: 'text', color: 'transparent', filter: 'drop-shadow(0 0 24px #5aff8a88)'}}>{total}</div>
         </div>
       </div>
       <div style={{position: 'absolute', left: 1080 - 400, top: 1430}}><Persona f={f} size={380} expresion={cambio > 0.5 ? 'feliz' : 'cansado'} luz={acento} id="res" {...p} /></div>
