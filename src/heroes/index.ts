@@ -10,6 +10,7 @@ import {Avalancha, Cartero, Detective, Fotografo, Montania, Remate} from './dial
 import {Carrera, Compartir} from './carrera';
 import {ArmaEquipo, CaeClaudio, Carpeta, EmpleadoMuestra, TicketSueldos} from './equipo';
 import {CajaHistoria} from './caja2';
+import {Droste, AgenteVideo, CodigoEscena, BotonAprobar} from './meta';
 import {SabadoLleno, MartesVacio, PlanMartes, MartesSiguiente} from './martes';
 import {MitoGigante, MitoLaboratorio, RealidadPaso} from './mito';
 import {ContadorLocal, PalancaConsultas, SigueSumando} from './contador';
@@ -95,6 +96,10 @@ export const heroes: Record<string, React.FC<any>> = {
   'ticket-sueldos': TicketSueldos,
   carpeta: Carpeta,
   'caja-historia': CajaHistoria,
+  'droste': Droste,
+  'agente-video': AgenteVideo,
+  'codigo-escena': CodigoEscena,
+  'boton-aprobar': BotonAprobar,
   'sabado-lleno': SabadoLleno,
   'martes-vacio': MartesVacio,
   'plan-martes': PlanMartes,
