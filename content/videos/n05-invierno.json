@@ -1,0 +1,128 @@
+{
+ "id": "n05-invierno",
+ "titulo": "N5 Claude, 1 hora y $0 para salvar la heladería en invierno",
+ "grupo": "A",
+ "palabraClave": "INVIERNO",
+ "resaltar": [
+  "Claude",
+  "INVIERNO",
+  "invierno",
+  "Minuto",
+  "cero",
+  "peso"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.5,
+   "vo": "Le di a Claude una hora y cero pesos para salvar la heladería de Gaby en pleno invierno.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "helado-hook",
+    "titulo": "1 hora y $0 para salvar la heladería en invierno",
+    "resaltar": [
+     "1",
+     "hora",
+     "$0",
+     "invierno"
+    ]
+   }
+  },
+  {
+   "id": "i1",
+   "beat": "idea",
+   "segundos": 4.5,
+   "vo": "Minuto diez: el submarino helado. Café caliente con una bocha adentro. Combo de invierno.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "bocha-idea",
+    "n": 0,
+    "minuto": 10,
+    "titulo": "Submarino helado",
+    "detalle": "Café caliente + 1 bocha adentro. Combo de invierno en la pizarra de la puerta.",
+    "etiquetas": [
+     "CAFÉ + BOCHA",
+     "POTE",
+     "TORTAS"
+    ]
+   }
+  },
+  {
+   "id": "i2",
+   "beat": "idea",
+   "segundos": 4.5,
+   "vo": "Minuto treinta: el pote para el freezer. Pedís por WhatsApp el jueves y te lo llevan el viernes.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "bocha-idea",
+    "n": 1,
+    "minuto": 30,
+    "titulo": "Pote para el freezer",
+    "detalle": "Pedido por WhatsApp hasta el jueves, entrega el viernes. Sin heladera abierta de más.",
+    "etiquetas": [
+     "CAFÉ + BOCHA",
+     "POTE",
+     "TORTAS"
+    ],
+    "canal": "whatsapp"
+   }
+  },
+  {
+   "id": "i3",
+   "beat": "idea",
+   "segundos": 4.5,
+   "vo": "Minuto cincuenta: tortas heladas para cumpleaños, por encargo. Claude ya escribió el posteo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "bocha-idea",
+    "n": 2,
+    "minuto": 50,
+    "titulo": "Tortas heladas por encargo",
+    "detalle": "¿Cumple en julio? Torta helada de 3 sabores. Encargala con 48 hs.",
+    "etiquetas": [
+     "CAFÉ + BOCHA",
+     "POTE",
+     "TORTAS"
+    ],
+    "canal": "instagram"
+   }
+  },
+  {
+   "id": "final",
+   "beat": "resultado",
+   "segundos": 4.0,
+   "vo": "Y sobraron diez minutos. Tres ideas listas para mañana, sin gastar un peso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "helado-final",
+    "etiquetas": [
+     "CAFÉ + BOCHA",
+     "POTE",
+     "TORTAS"
+    ],
+    "sello": "3 IDEAS · $0"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "Las ideas para temporada baja están en el Kit Negocio en Marcha. Comentá INVIERNO y te las paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "INVIERNO",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "ideas para tu temporada baja"
+   }
+  }
+ ]
+}
