@@ -4,7 +4,7 @@ import {z} from 'zod';
 export const escenaSchema = z
   .object({
     tipo: z.string(),
-    entrada: z.enum(['zoom', 'deslizar', 'blur', 'latigazo', 'ninguna']).optional(),
+    entrada: z.enum(['zoom', 'deslizar', 'blur', 'latigazo', 'ninguna', 'fija']).optional(),
     enTelefono: z.boolean().optional(),
   })
   .passthrough();
