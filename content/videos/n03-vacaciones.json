@@ -1,0 +1,111 @@
+{
+ "id": "n03-vacaciones",
+ "titulo": "N3 Nico se fue de vacaciones y dejó a Claude a cargo del parador",
+ "grupo": "A",
+ "palabraClave": "VACACIONES",
+ "resaltar": [
+  "Claude",
+  "VACACIONES",
+  "vacaciones",
+  "Día",
+  "dale",
+  "reposera"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.5,
+   "vo": "Nico se fue una semana de vacaciones y dejó a Claude a cargo de su parador. Mirá lo que pasó.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "vacaciones-hook",
+    "titulo": "Me fui de vacaciones y dejé a Claude a cargo",
+    "resaltar": [
+     "vacaciones",
+     "Claude"
+    ]
+   }
+  },
+  {
+   "id": "d1",
+   "beat": "día 1",
+   "segundos": 4.5,
+   "vo": "Día uno: todo el mundo pregunta si hay protector. Claude contesta al toque, con precio y foto.",
+   "escena": {
+    "entrada": "ninguna",
+    "heroe": "postal-dia",
+    "dia": 1,
+    "titulo": "el protector",
+    "pregunta": "Hola! tenés protector 50?",
+    "respuesta": "¡Sí! Factor 50 a $9.800 🧴 Te lo guardo, pasá por el parador frente a la bajada 3",
+    "modo": "whatsapp",
+    "tipo": "heroe"
+   }
+  },
+  {
+   "id": "d3",
+   "beat": "día 3",
+   "segundos": 4.0,
+   "vo": "Día tres: llegaron los churros calentitos. Claude sube la historia antes de que se enfríen.",
+   "escena": {
+    "entrada": "ninguna",
+    "heroe": "postal-dia",
+    "dia": 3,
+    "titulo": "los churros",
+    "respuesta": "¡RECIÉN HECHOS! 🔥",
+    "modo": "historia",
+    "tipo": "heroe"
+   }
+  },
+  {
+   "id": "d5",
+   "beat": "día 5",
+   "segundos": 5.0,
+   "vo": "Día cinco: quedan cuatro bolsas de hielo. Claude arma el pedido al proveedor, y Nico, desde la reposera, solo dice: dale.",
+   "escena": {
+    "entrada": "ninguna",
+    "heroe": "postal-dia",
+    "dia": 5,
+    "titulo": "el hielo",
+    "respuesta": "Quedan 4 bolsas de hielo. Le pido 30 a Hielos Sur para mañana 8 hs?",
+    "modo": "pedido",
+    "tipo": "heroe"
+   }
+  },
+  {
+   "id": "vuelve",
+   "beat": "resultado",
+   "segundos": 4.5,
+   "vo": "Nico volvió tostado y el parador seguía andando. Claude hace la parte pesada; vos aprobás desde la reposera.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "vuelve-nico",
+    "items": [
+     "Contestó consultas",
+     "Subió historias",
+     "Armó pedidos",
+     "Avisó lo urgente"
+    ],
+    "sello": "VOS SOLO APROBÁS"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "El modo vacaciones está en el Kit Negocio en Marcha. Comentá VACACIONES y te lo paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "VACACIONES",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "el modo vacaciones para tu negocio"
+   }
+  }
+ ]
+}
