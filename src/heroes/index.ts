@@ -10,6 +10,7 @@ import {Avalancha, Cartero, Detective, Fotografo, Montania, Remate} from './dial
 import {Carrera, Compartir} from './carrera';
 import {ArmaEquipo, CaeClaudio, Carpeta, EmpleadoMuestra, TicketSueldos} from './equipo';
 import {CajaHistoria} from './caja2';
+import {AsistenteHook, TurboTarea, FrenoPregunta} from './asistente';
 import {AmorSinPlata, PresentaLavadero, TutorialGratis, PlanGratis} from './sinplata';
 import {AgendaHolo, AntesDespues, CierreCTA, Embudo, Fabrica, GiroSello, GolpeNucleo, PasosOrbita, Radar, RedMensajes, Versus} from './futuro';
 
@@ -83,6 +84,9 @@ export const heroes: Record<string, React.FC<any>> = {
   'ticket-sueldos': TicketSueldos,
   carpeta: Carpeta,
   'caja-historia': CajaHistoria,
+  'asistente-hook': AsistenteHook,
+  'turbo-tarea': TurboTarea,
+  'freno-pregunta': FrenoPregunta,
   'amor-sin-plata': AmorSinPlata,
   'presenta-lavadero': PresentaLavadero,
   'tutorial-gratis': TutorialGratis,
