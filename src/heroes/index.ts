@@ -10,6 +10,7 @@ import {Avalancha, Cartero, Detective, Fotografo, Montania, Remate} from './dial
 import {Carrera, Compartir} from './carrera';
 import {ArmaEquipo, CaeClaudio, Carpeta, EmpleadoMuestra, TicketSueldos} from './equipo';
 import {CajaHistoria} from './caja2';
+import {ProPromesa, ProFormula, ProMuro} from './pro4';
 import {ProMesa, ProRing} from './pro4';
 import {ProResultados} from './pro3';
 import {ProEscritorio, ProPOV, ProTres, ProRevelaPersona, ProCierrePersona} from './pro3';
@@ -117,6 +118,9 @@ export const heroes: Record<string, React.FC<any>> = {
   'ticket-sueldos': TicketSueldos,
   carpeta: Carpeta,
   'caja-historia': CajaHistoria,
+  'pro-promesa': ProPromesa,
+  'pro-formula': ProFormula,
+  'pro-muro': ProMuro,
   'pro-mesa': ProMesa,
   'pro-ring': ProRing,
   'pro-resultados': ProResultados,

@@ -4,6 +4,7 @@ import {theme} from '../theme';
 import type {Base} from '../scenes/basicas';
 import {FondoPro, Grano, OrbeClaude, vidrio} from './pro';
 import {CapaEstilo, type Estilo} from './pro2';
+import {Persona} from '../fx/Persona';
 
 const NARANJA = '#ff7a3d';
 const VIOLETA = '#7b5cff';
@@ -125,6 +126,107 @@ export const ProRing: React.FC<Base & {estilo?: Estilo}> = ({estilo = 'neon', ac
       <div style={{position: 'absolute', left: 0, right: 0, top: 1040, textAlign: 'center', fontWeight: 900, fontSize: 46}}>
         <span style={{color: acento}}>Claude + Kit</span>: todo en un solo lugar
       </div>
+    </Marco>
+  );
+};
+
+// ---------- LECCIÓN: promesa, fórmula paso a paso y el muro ----------
+type Look = {piel?: string; pelo?: string; peinado?: 'corto' | 'largo' | 'rulos' | 'rodete' | 'pelado'; ropa?: string; anteojos?: boolean; barba?: boolean};
+
+export const ProPromesa: React.FC<Base & {numero: string; que: string; segundos?: number; estilo?: Estilo}> = ({numero, que, segundos = 60, estilo = 'cinetica', acento, duracion}) => {
+  const f = useCurrentFrame();
+  const e = t01(f, 0, 12, Easing.out(Easing.back(2)));
+  const arco = t01(f, 0, duracion);
+  return (
+    <Marco estilo={estilo} acento={acento}>
+      <div style={{position: 'absolute', left: 540 - 300, top: 260, width: 600, height: 600}}>
+        <svg width={600} height={600} viewBox="0 0 600 600" style={{position: 'absolute', inset: 0}}>
+          <circle cx={300} cy={300} r={270} fill="none" stroke="rgba(255,255,255,0.12)" strokeWidth={18} />
+          <circle cx={300} cy={300} r={270} fill="none" stroke={acento} strokeWidth={18} strokeLinecap="round" strokeDasharray={`${arco * 1696} 1696`} transform="rotate(-90 300 300)" style={{filter: `drop-shadow(0 0 16px ${acento})`}} />
+        </svg>
+        <div style={{position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', transform: `scale(${e})`}}>
+          <div style={{fontWeight: 900, fontSize: 260, lineHeight: 0.9, backgroundImage: `linear-gradient(180deg, #fff, ${acento})`, WebkitBackgroundClip: 'text', color: 'transparent', filter: `drop-shadow(0 0 40px ${acento}88)`}}>{numero}</div>
+          <div style={{fontWeight: 900, fontSize: 56, letterSpacing: 2, textTransform: 'uppercase', textAlign: 'center', maxWidth: 480, lineHeight: 1.05}}>{que}</div>
+          <div style={{...mono, fontSize: 28, color: '#ffffffaa', marginTop: 10}}>{segundos === 60 ? "EN 1 MINUTO" : `EN ${segundos} SEGUNDOS`}</div>
+        </div>
+      </div>
+    </Marco>
+  );
+};
+
+// fórmula con huecos [así] resaltados, ejemplo malo tachado y ejemplo bueno
+const Plantilla: React.FC<{texto: string; f: number; desde: number; acento: string}> = ({texto, f, desde, acento}) => {
+  const partes = texto.split(/(\[[^\]]+\])/);
+  let i = 0;
+  return (
+    <span>
+      {partes.map((p, k) => {
+        const hueco = p.startsWith('[');
+        const e = t01(f, desde + i * 4, desde + i * 4 + 8);
+        i++;
+        return <span key={k} style={{opacity: e, display: 'inline', background: hueco ? `${acento}33` : undefined, border: hueco ? `2px dashed ${acento}` : undefined, borderRadius: 10, padding: hueco ? '0 8px' : 0, color: hueco ? '#ffd9c4' : 'white'}}>{p}</span>;
+      })}
+    </span>
+  );
+};
+export const ProFormula: React.FC<Base & Look & {n: number; nombre: string; formula: string; malo: string; bueno: string; porque: string; estilo?: Estilo}> = ({n, nombre, formula, malo, bueno, porque, estilo = 'cinetica', acento, duracion, ...look}) => {
+  const f = useCurrentFrame();
+  const entra = t01(f, 0, 12);
+  const m = Math.round(duracion * 0.35);
+  const b = Math.round(duracion * 0.55);
+  const tacha = t01(f, b - 6, b + 2);
+  const c = [CIAN, VIOLETA, NARANJA][(n - 1) % 3];
+  return (
+    <Marco estilo={estilo} acento={acento} sacudon={f > b && f < b + 6 ? 14 : 0}>
+      <div style={{position: 'absolute', left: 80, right: 80, top: 130, display: 'flex', alignItems: 'center', gap: 22, opacity: entra, transform: `translateX(${(1 - entra) * -200}px)`}}>
+        <div style={{width: 120, height: 120, borderRadius: 32, display: 'grid', placeItems: 'center', fontWeight: 900, fontSize: 80, background: `radial-gradient(circle at 35% 30%, #fff, ${c} 55%, #140a26)`, color: '#05040a', boxShadow: `0 0 40px ${c}`}}>{n}</div>
+        <div>
+          <div style={{...mono, fontSize: 24, letterSpacing: 5, color: c}}>FÓRMULA {n} DE 3</div>
+          <div style={{fontWeight: 900, fontSize: 64, lineHeight: 1}}>{nombre}</div>
+        </div>
+      </div>
+      <div style={{position: 'absolute', left: 80, right: 80, top: 310, ...vidrio(c), padding: '28px 32px', fontWeight: 800, fontSize: 50, lineHeight: 1.3, opacity: entra}}>
+        <Plantilla texto={formula} f={f} desde={8} acento={c} />
+      </div>
+      {/* ejemplo malo */}
+      <div style={{position: 'absolute', left: 80, right: 80, top: 600, opacity: t01(f, m, m + 8), transform: `translateY(${(1 - t01(f, m, m + 8)) * 30}px) scale(${1 - tacha * 0.06})`}}>
+        <div style={{...vidrio(ROSA), padding: '18px 26px', position: 'relative', opacity: 1 - tacha * 0.45}}>
+          <div style={{...mono, fontSize: 22, color: ROSA, letterSpacing: 3}}>✕ ASÍ NO</div>
+          <div style={{fontSize: 40, fontWeight: 700, color: '#ffd0dc', marginTop: 4}}>"{malo}"</div>
+          <div style={{position: 'absolute', left: 20, top: '58%', height: 6, width: `${tacha * 92}%`, background: ROSA, borderRadius: 3, boxShadow: `0 0 16px ${ROSA}`}} />
+        </div>
+      </div>
+      {/* ejemplo bueno */}
+      <div style={{position: 'absolute', left: 80, right: 80, top: 800, opacity: t01(f, b, b + 8), transform: `scale(${0.85 + t01(f, b, b + 10, Easing.out(Easing.back(2))) * 0.15})`}}>
+        <div style={{...vidrio('#5aff8a'), padding: '18px 26px', borderColor: '#5aff8a', boxShadow: '0 0 50px #5aff8a55'}}>
+          <div style={{...mono, fontSize: 22, color: '#5aff8a', letterSpacing: 3}}>✓ ASÍ SÍ</div>
+          <div style={{fontSize: 44, fontWeight: 900, marginTop: 4}}>"{bueno}"</div>
+        </div>
+      </div>
+      <div style={{position: 'absolute', left: 80, right: 420, top: 1040, fontSize: 32, fontWeight: 700, color: '#ffffffcc', opacity: t01(f, Math.round(duracion * 0.72), Math.round(duracion * 0.8))}}>💡 {porque}</div>
+      <div style={{position: 'absolute', left: 1080 - 380, top: 1440}}><Persona f={f} size={340} expresion={f > b ? 'feliz' : 'concentrado'} luz={c} mirarX={-0.6} id={`fo${n}`} {...look} /></div>
+    </Marco>
+  );
+};
+
+export const ProMuro: React.FC<Base & Look & {tarea: string; porDia: number; dias?: number; estilo?: Estilo}> = ({tarea, porDia, dias = 30, estilo = 'cinetica', acento, duracion, ...look}) => {
+  const f = useCurrentFrame();
+  const total = Math.round(interpolate(f, [6, duracion - 10], [0, porDia * dias], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.in(Easing.quad)}));
+  const pila = Math.min(40, Math.floor(total / ((porDia * dias) / 40)));
+  return (
+    <Marco estilo={estilo} acento={acento} sacudon={pila > 34 ? 6 : 0}>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 130, textAlign: 'center'}}>
+        <div style={{...mono, fontSize: 28, letterSpacing: 5, color: ROSA}}>AHORA HACELO A MANO</div>
+        <div style={{fontWeight: 900, fontSize: 60, marginTop: 8}}>{tarea}</div>
+      </div>
+      {Array.from({length: pila}, (_, k) => (
+        <div key={k} style={{position: 'absolute', left: 140 + (random(`m${k}`) - 0.5) * 60, top: 1100 - k * 18, width: 480, height: 70, borderRadius: 14, ...vidrio([CIAN, VIOLETA, NARANJA, ROSA][k % 4]), transform: `rotate(${(random(`r${k}`) - 0.5) * 10}deg)`}} />
+      ))}
+      <div style={{position: 'absolute', right: 70, top: 330, ...vidrio(ROSA), padding: '20px 30px', textAlign: 'center'}}>
+        <div style={{...mono, fontSize: 22, color: '#ffffffaa', letterSpacing: 3}}>EN {dias} DÍAS</div>
+        <div style={{fontWeight: 900, fontSize: 110, color: ROSA, textShadow: `0 0 30px ${ROSA}`, lineHeight: 1}}>{total}</div>
+      </div>
+      <div style={{position: 'absolute', left: 1080 - 400, top: 1440}}><Persona f={f} size={380} expresion={pila > 20 ? 'cansado' : 'concentrado'} luz={ROSA} id="muro" {...look} /></div>
     </Marco>
   );
 };
