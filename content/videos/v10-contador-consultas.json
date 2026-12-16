@@ -1,0 +1,110 @@
+{
+ "id": "v10-contador-consultas",
+ "titulo": "#10 Mirá cuántas consultas tiene este local desde que usa esto",
+ "grupo": "A",
+ "palabraClave": "LOCAL",
+ "resaltar": [
+  "Claude",
+  "LOCAL",
+  "consultas",
+  "Uno:",
+  "Dos:",
+  "Tres:"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.4,
+   "vo": "Mirá cuántas consultas tiene este gimnasio de barrio desde que usa Claude. Y no para.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "contador-local",
+    "titulo": "Mirá cuántas consultas tiene este local desde que usa esto",
+    "resaltar": [
+     "consultas",
+     "esto"
+    ],
+    "hasta": 37
+   }
+  },
+  {
+   "id": "p0",
+   "beat": "como",
+   "segundos": 4.2,
+   "vo": "Uno: Claude le completó el perfil de Google. Fotos, horarios y el botón de WhatsApp.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "palanca-consultas",
+    "n": 0,
+    "titulo": "Perfil de Google completo",
+    "detalle": "fotos, horarios y WhatsApp",
+    "desde": 0,
+    "hasta": 12
+   }
+  },
+  {
+   "id": "p1",
+   "beat": "como",
+   "segundos": 4.2,
+   "vo": "Dos: posteos que terminan con una invitación: comentá PRUEBA y te regalo una clase.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "palanca-consultas",
+    "n": 1,
+    "titulo": "Posteos con invitación",
+    "detalle": "cada uno pide una acción",
+    "desde": 12,
+    "hasta": 25
+   }
+  },
+  {
+   "id": "p2",
+   "beat": "como",
+   "segundos": 4.2,
+   "vo": "Tres: respuestas listas, que siempre ofrecen la clase de prueba.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "palanca-consultas",
+    "n": 2,
+    "titulo": "Respuestas que invitan",
+    "detalle": "nadie queda sin contestar",
+    "desde": 25,
+    "hasta": 37
+   }
+  },
+  {
+   "id": "sigue",
+   "beat": "lo más loco",
+   "segundos": 3.8,
+   "vo": "Y lo más loco: Coco entrena, y el contador sigue sumando.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "sigue-sumando",
+    "desde": 37,
+    "hasta": 44,
+    "sello": "SIGUE SUMANDO"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.2,
+   "vo": "Las tres palancas están en el Kit Negocio en Marcha. Comentá LOCAL y te las paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "LOCAL",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "3 palancas para que te consulten"
+   }
+  }
+ ]
+}
