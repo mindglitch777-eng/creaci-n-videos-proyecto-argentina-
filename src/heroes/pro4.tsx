@@ -96,8 +96,8 @@ export const ProRing: React.FC<Base & {estilo?: Estilo}> = ({estilo = 'neon', ac
   const paso = (duracion - 20) / 5;
   const round = Math.min(4, Math.floor(Math.max(0, f - 6) / paso));
   const t = (f - 6 - round * paso) / paso;
-  const golpe = t > 0.45 && t < 0.6;
-  const vuela = t01(t * paso, paso * 0.5, paso * 0.85);
+  const golpe = t > 0.6 && t < 0.72;
+  const vuela = t01(t * paso, paso * 0.66, paso * 0.95);
   const r = RIVALES[round];
   return (
     <Marco estilo={estilo} acento={acento} sacudon={golpe ? 26 : 0}>
@@ -121,7 +121,7 @@ export const ProRing: React.FC<Base & {estilo?: Estilo}> = ({estilo = 'neon', ac
         <div style={{width: 220, height: 220, borderRadius: 50, ...vidrio(CIAN), display: 'grid', placeItems: 'center', fontSize: 110}}>{r.i}</div>
       </div>
       <div style={{position: 'absolute', left: 560, width: 460, top: 900, textAlign: 'center', fontWeight: 800, fontSize: 34, opacity: 1 - vuela}}>{r.n}</div>
-      {golpe && <div style={{position: 'absolute', left: 430, top: 600, fontWeight: 900, fontSize: 120, color: AMARILLO, transform: `rotate(-10deg) scale(${1 + (t - 0.45) * 4})`, textShadow: `0 0 30px ${AMARILLO}`}}>¡PUM!</div>}
+      {golpe && <div style={{position: 'absolute', left: 430, top: 600, fontWeight: 900, fontSize: 120, color: AMARILLO, transform: `rotate(-10deg) scale(${1 + (t - 0.6) * 4})`, textShadow: `0 0 30px ${AMARILLO}`}}>¡PUM!</div>}
       <div style={{position: 'absolute', left: 0, right: 0, top: 1040, textAlign: 'center', fontWeight: 900, fontSize: 46}}>
         <span style={{color: acento}}>Claude + Kit</span>: todo en un solo lugar
       </div>
