@@ -1,0 +1,103 @@
+{
+ "id": "n08-entrevista",
+ "titulo": "N8 Le hice una entrevista de trabajo a Claude (estudio contable)",
+ "grupo": "A",
+ "palabraClave": "ENTREVISTA",
+ "resaltar": [
+  "Claude",
+  "ENTREVISTA",
+  "Contratado",
+  "defecto",
+  "vencimientos",
+  "decide"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.5,
+   "vo": "Le hice una entrevista de trabajo a Claude, para el estudio contable de Marcela. Preguntas difíciles.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "entrevista-hook",
+    "titulo": "Le hice una entrevista de trabajo a Claude",
+    "resaltar": [
+     "entrevista",
+     "Claude"
+    ]
+   }
+  },
+  {
+   "id": "q1",
+   "beat": "pregunta",
+   "segundos": 7.0,
+   "vo": "¿Podés contestar a todos los que preguntan lo mismo en época de vencimientos? Claude: armo las respuestas a las preguntas de siempre, y las raras te las paso a vos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pregunta-entrevista",
+    "n": 1,
+    "pregunta": "¿Podés contestar a todos los que preguntan lo mismo?",
+    "respuesta": "Armo las respuestas de siempre. Las raras te las paso a vos.",
+    "demo": "respuestas"
+   }
+  },
+  {
+   "id": "q2",
+   "beat": "pregunta",
+   "segundos": 5.5,
+   "vo": "¿Y acordarte de los vencimientos de cada cliente? Claude: aviso tres días antes, con lo que tienen que traer.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pregunta-entrevista",
+    "n": 2,
+    "pregunta": "¿Te acordás de los vencimientos de cada cliente?",
+    "respuesta": "Aviso 3 días antes, con lo que tienen que traer.",
+    "demo": "vencimientos"
+   }
+  },
+  {
+   "id": "q3",
+   "beat": "pregunta",
+   "segundos": 4.5,
+   "vo": "¿Tu mayor defecto? Claude: no firmo nada. La que decide sos vos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pregunta-entrevista",
+    "n": 3,
+    "pregunta": "¿Tu mayor defecto?",
+    "respuesta": "No firmo nada. La que decide sos vos.",
+    "demo": "firma"
+   }
+  },
+  {
+   "id": "final",
+   "beat": "remate",
+   "segundos": 4.0,
+   "vo": "Contratado. Y Marcela, por primera vez en un vencimiento, toma mate tranquila.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "contratado"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "El asistente para estudios está en el Kit Negocio en Marcha. Comentá ENTREVISTA y te lo paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "ENTREVISTA",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "el asistente para tu estudio"
+   }
+  }
+ ]
+}
