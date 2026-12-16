@@ -176,7 +176,7 @@ export const ProRevelaPersona: React.FC<Base & PersonaProps & {destaca?: number;
 };
 
 // ---------- cierre con la persona y el teléfono con el resultado ----------
-export const ProCierrePersona: React.FC<Base & PersonaProps & {palabra: string; promesa?: string; estilo?: Estilo; pantallaTexto?: string}> = ({palabra, promesa = 'te paso el flujo', estilo = 'vidrio', pantallaTexto = 'Listo para publicar', acento, duracion, ...p}) => {
+export const ProCierrePersona: React.FC<Base & PersonaProps & {palabra: string; promesa?: string; estilo?: Estilo; pantallaTexto?: string; extra?: string}> = ({palabra, extra, promesa = 'te paso el flujo', estilo = 'vidrio', pantallaTexto = 'Listo para publicar', acento, duracion, ...p}) => {
   const f = useCurrentFrame();
   const meta = t01(f, 0, 12);
   const cta = t01(f, Math.round(duracion * 0.4), Math.round(duracion * 0.55));
@@ -202,6 +202,7 @@ export const ProCierrePersona: React.FC<Base & PersonaProps & {palabra: string; 
           <div style={{fontWeight: 900, fontSize: 70, color: acento, textShadow: `0 0 30px ${acento}`, letterSpacing: 2}}>{pal.slice(0, esc).join('')}<span style={{opacity: f % 14 < 7 ? 1 : 0}}>|</span></div>
           <div style={{marginLeft: 'auto', fontSize: 26, fontWeight: 700, color: '#ffffffcc', maxWidth: 260, textAlign: 'right'}}>y {promesa}</div>
         </div>
+        {extra && <div style={{marginTop: 14, textAlign: 'center', fontSize: 30, fontWeight: 800, color: '#ffd9c4', opacity: t01(f, Math.round(duracion * 0.65), Math.round(duracion * 0.75))}}>🎁 {extra}</div>}
       </div>
     </Fondo>
   );

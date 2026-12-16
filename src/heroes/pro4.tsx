@@ -169,7 +169,7 @@ const Plantilla: React.FC<{texto: string; f: number; desde: number; acento: stri
     </span>
   );
 };
-export const ProFormula: React.FC<Base & Look & {n: number; nombre: string; formula: string; malo: string; bueno: string; porque: string; estilo?: Estilo}> = ({n, nombre, formula, malo, bueno, porque, estilo = 'cinetica', acento, duracion, ...look}) => {
+export const ProFormula: React.FC<Base & Look & {n: number; nombre: string; formula: string; malo: string; bueno: string; porque: string; estilo?: Estilo; etiqueta?: string; de?: number}> = ({n, nombre, formula, malo, bueno, porque, etiqueta = 'FÓRMULA', de = 3, estilo = 'cinetica', acento, duracion, ...look}) => {
   const f = useCurrentFrame();
   const entra = t01(f, 0, 12);
   const m = Math.round(duracion * 0.35);
@@ -181,7 +181,7 @@ export const ProFormula: React.FC<Base & Look & {n: number; nombre: string; form
       <div style={{position: 'absolute', left: 80, right: 80, top: 130, display: 'flex', alignItems: 'center', gap: 22, opacity: entra, transform: `translateX(${(1 - entra) * -200}px)`}}>
         <div style={{width: 120, height: 120, borderRadius: 32, display: 'grid', placeItems: 'center', fontWeight: 900, fontSize: 80, background: `radial-gradient(circle at 35% 30%, #fff, ${c} 55%, #140a26)`, color: '#05040a', boxShadow: `0 0 40px ${c}`}}>{n}</div>
         <div>
-          <div style={{...mono, fontSize: 24, letterSpacing: 5, color: c}}>FÓRMULA {n} DE 3</div>
+          <div style={{...mono, fontSize: 24, letterSpacing: 5, color: c}}>{etiqueta} {n} DE {de}</div>
           <div style={{fontWeight: 900, fontSize: 64, lineHeight: 1}}>{nombre}</div>
         </div>
       </div>
