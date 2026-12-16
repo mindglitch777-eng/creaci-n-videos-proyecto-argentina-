@@ -6,6 +6,7 @@ import {Disparo, EscaneoVision, Estallido, Palta, Pedidos, PiezasCelular, Vidrie
 import {Fusion, KitAbre, MataAgenda, ResultadoAgenda, TarjetaModulo} from './agenda';
 import {Compuerta, FotoEntra, MapaCompuertas, MaquinaFinal, Palanca} from './maquina';
 import {CajaSplit} from './caja';
+import {Avalancha, Cartero, Detective, Fotografo, Montania, Remate} from './dialogo';
 import {AgendaHolo, AntesDespues, CierreCTA, Embudo, Fabrica, GiroSello, GolpeNucleo, PasosOrbita, Radar, RedMensajes, Versus} from './futuro';
 
 // Escenas héroe a medida. En el JSON: {"tipo": "heroe", "heroe": "reloj-24h", ...props}
@@ -61,4 +62,11 @@ export const heroes: Record<string, React.FC<any>> = {
   'maquina-final': MaquinaFinal,
   // meme pantalla dividida (heroes/caja.tsx)
   'caja-split': CajaSplit,
+  // diálogo Marta ↔ Claudio (heroes/dialogo.tsx)
+  avalancha: Avalancha,
+  cartero: Cartero,
+  detective: Detective,
+  fotografo: Fotografo,
+  montania: Montania,
+  remate: Remate,
 };

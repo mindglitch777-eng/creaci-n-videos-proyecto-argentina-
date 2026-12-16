@@ -228,7 +228,7 @@ type Salida =
   | {tipo: 'campania'; mensaje: string; destinatarios: number}
   | {tipo: 'planilla'; filas: {producto: string; valor: string; malo?: boolean}[]; sello: string};
 
-const Grafico: React.FC<{nota: string; t: number; f: number}> = ({nota, t, f}) => {
+export const Grafico: React.FC<{nota: string; t: number; f: number}> = ({nota, t, f}) => {
   const horas = [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20];
   const ventas = [70, 95, 88, 72, 60, 55, 40, 22, 14, 10, 9, 12, 16, 8];
   return (
@@ -264,7 +264,7 @@ const Oferta: React.FC<{oferta: string; horario: string; f: number; desde: numbe
   );
 };
 
-const CalendarioMes: React.FC<{cantidad: number; f: number; dur: number}> = ({cantidad, f, dur}) => {
+export const CalendarioMes: React.FC<{cantidad: number; f: number; dur: number}> = ({cantidad, f, dur}) => {
   const colores = ['#FF7A3D', '#FFC857', '#C86BFA', '#5B8CFF', '#2ED47A', '#F5A3C7'];
   return (
     <div style={{background: '#15131b', border: '3px solid #C86BFA', borderRadius: 30, padding: 22, width: 860}}>
@@ -282,7 +282,7 @@ const CalendarioMes: React.FC<{cantidad: number; f: number; dur: number}> = ({ca
   );
 };
 
-const Campania: React.FC<{mensaje: string; destinatarios: number; f: number; fps: number}> = ({mensaje, destinatarios, f, fps}) => {
+export const Campania: React.FC<{mensaje: string; destinatarios: number; f: number; fps: number}> = ({mensaje, destinatarios, f, fps}) => {
   const vuela = Math.min(1, f / 26);
   const x = interpolate(vuela, [0, 1], [-420, 0]);
   const y = Math.sin(vuela * Math.PI * 2) * -120;
@@ -305,7 +305,7 @@ const Campania: React.FC<{mensaje: string; destinatarios: number; f: number; fps
   );
 };
 
-const Planilla: React.FC<{filas: {producto: string; valor: string; malo?: boolean}[]; sello: string; f: number; fps: number; dur: number}> = ({filas, sello, f, fps, dur}) => {
+export const Planilla: React.FC<{filas: {producto: string; valor: string; malo?: boolean}[]; sello: string; f: number; fps: number; dur: number}> = ({filas, sello, f, fps, dur}) => {
   const selloEn = Math.round(dur * 0.55);
   const s = pop(f, fps, selloEn, 260);
   return (

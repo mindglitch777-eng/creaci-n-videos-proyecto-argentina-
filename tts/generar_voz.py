@@ -144,7 +144,8 @@ class Gemini:
 
     URL = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 
-    def __init__(self, voz: str, modelo: str, estilo: str):
+    def __init__(self, voz: str, modelo: str, estilo: str, voces: dict[str, str] | None = None):
+        self.voces = voces or {}
         self.key = os.environ.get("GEMINI_API_KEY")
         if not self.key:
             raise SystemExit("Falta GEMINI_API_KEY (creala gratis en https://aistudio.google.com/apikey).")
@@ -154,9 +155,13 @@ class Gemini:
         import io
         import time
 
+        if self.voces:  # diálogo: cada línea "Nombre: texto" sale con la voz de ese personaje
+            speech = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [{"speaker": n, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}} for n, v in self.voces.items()]}}
+        else:
+            speech = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": self.voz}}}
         cuerpo = {
             "contents": [{"parts": [{"text": f"{self.estilo} {texto}".strip()}]}],
-            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": self.voz}}}},
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": speech},
         }
         for intento in range(6):
             req = urllib.request.Request(self.URL.format(m=self.modelo), data=json.dumps(cuerpo).encode(), method="POST")
@@ -266,6 +271,7 @@ def main() -> None:
     ap.add_argument("--semilla", type=int, help="fija la toma para que salga igual cada vez")
     ap.add_argument("--solo", help="regenerar solo estos tramos (ids separados por coma); el resto se reutiliza")
     ap.add_argument("--una-llamada", action="store_true", help="Gemini: genera todo el guion en 1 sola llamada y lo corta por silencios (ahorra cupo diario gratis)")
+    ap.add_argument("--voces", help='Gemini, diálogo: "Marta=Kore,Claudio=Charon". En el guion cada línea va "Marta: texto"')
     ap.add_argument("--listar-voces", action="store_true", help="muestra las voces de VoiceStudio y sale")
     args = ap.parse_args()
 
@@ -289,7 +295,8 @@ def main() -> None:
     if args.motor == "gemini":
         voz = args.voz if args.voz != "default" else "Charon"
         modelo = args.modelo if args.modelo != "voxcpm2" else "gemini-3.8-flash-tts"
-        gemini = Gemini(voz, modelo, args.estilo)
+        voces = dict(x.split("=", 1) for x in args.voces.split(",")) if args.voces else None
+        gemini = Gemini(voz, modelo, args.estilo, voces)
         args.voz, args.modelo = voz, modelo
     prueba = Prueba()
     textos: dict[str, str] = {}
@@ -299,6 +306,9 @@ def main() -> None:
             textos[t["id"]] = texto_hablado(t["vo"])
         print(f"  · todo el guion en 1 llamada ({args.modelo})…")
         completo = gemini.decir("\n\n".join(textos[t["id"]] for t in data["tramos"]))
+        if gemini.voces:  # para los subtítulos y el reparto no cuentan los nombres de los personajes
+            patron = r"(^|\n)\s*(" + "|".join(map(re.escape, gemini.voces)) + r")\s*:\s*"
+            textos = {k: re.sub(patron, r"\1", v).replace("\n", " ").strip() for k, v in textos.items()}
         partes_audio = cortar_por_silencios(completo, [len(textos[t["id"]]) for t in data["tramos"]])
         for t, a in zip(data["tramos"], partes_audio):
             a = recortar_silencio(a)
