@@ -1,0 +1,116 @@
+{
+ "id": "n10-dueno",
+ "titulo": "N10 Claude fue dueño de la verdulería por un día",
+ "grupo": "A",
+ "palabraClave": "DUEÑO",
+ "resaltar": [
+  "Claude",
+  "DUEÑO",
+  "dueño",
+  "Siete",
+  "Once",
+  "Cinco",
+  "Ocho",
+  "decide"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.5,
+   "vo": "Claude fue dueño de la verdulería de Rosa por un día. Ella lo miraba desde la silla, con cara de a ver.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "dueno-hook",
+    "titulo": "Claude fue dueño de la verdulería por un día",
+    "resaltar": [
+     "Claude",
+     "dueño"
+    ]
+   }
+  },
+  {
+   "id": "h1",
+   "beat": "hora",
+   "segundos": 5.0,
+   "vo": "Siete de la mañana: ve los tomates de ayer, bien maduros. Cartel nuevo: ideales para salsa. Se van volando.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "hora-dueno",
+    "hora": 7,
+    "modo": "tomate",
+    "titulo": "Los tomates maduros de ayer",
+    "pizarra": "🍅 Tomates para SALSA. Maduros, listos para la olla."
+   }
+  },
+  {
+   "id": "h2",
+   "beat": "hora",
+   "segundos": 5.0,
+   "vo": "Once: arma el combo sopa de la abuela, con zapallo, puerro y zanahoria. Y lo manda por WhatsApp.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "hora-dueno",
+    "hora": 11,
+    "modo": "combo",
+    "titulo": "Combo con lo que hay",
+    "pizarra": "🥣 COMBO SOPA DE LA ABUELA: zapallo + puerro + zanahoria"
+   }
+  },
+  {
+   "id": "h3",
+   "beat": "hora",
+   "segundos": 5.0,
+   "vo": "Cinco de la tarde: la lista para el mercado. Lo que se vendió hoy, no lo que te parece.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "hora-dueno",
+    "hora": 17,
+    "modo": "pedido",
+    "titulo": "La lista para el mercado",
+    "pizarra": "MERCADO MAÑANA:",
+    "lista": [
+     "Tomate: más",
+     "Lechuga: igual",
+     "Zapallo: menos"
+    ]
+   }
+  },
+  {
+   "id": "h4",
+   "beat": "llaves",
+   "segundos": 5.0,
+   "vo": "Ocho de la noche: le devuelve las llaves a Rosa, con un plan para mañana. La que decide es ella.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "devuelve-llaves",
+    "plan": [
+     "Cartel de salsa a las 7",
+     "Combo sopa por WhatsApp",
+     "Comprar según lo vendido"
+    ],
+    "sello": "LA DUEÑA SOS VOS"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "El plan del día está en el Kit Negocio en Marcha. Comentá DUEÑO y te lo paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "DUEÑO",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "el plan del día para tu negocio"
+   }
+  }
+ ]
+}
