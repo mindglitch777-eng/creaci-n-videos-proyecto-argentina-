@@ -5,6 +5,7 @@ import {theme} from '../theme';
 import {KineticText} from '../components/text/KineticText';
 import {Typewriter} from '../components/ui/Typewriter';
 import {Nucleo} from '../fx/Nucleo';
+import {LogoClaude} from '../fx/LogoClaude';
 import {Explosion, Onda, Warp} from '../fx/Particulas';
 import type {Base} from '../scenes/basicas';
 
@@ -125,7 +126,7 @@ export const Versus: React.FC<Base & {izq: string; izqSub?: string; der?: string
       <div style={{position: 'absolute', left: 0, top: 160, width: 1080, height: 760, clipPath: 'polygon(100% 0, 100% 100%, 0 100%)', background: `linear-gradient(315deg, ${acento}66, #1a0f08)`, transform: `translateX(${(1 - b) * 1100}px)`}}>
         <div style={{position: 'absolute', right: 70, bottom: 90, display: 'flex', flexDirection: 'column', alignItems: 'flex-end'}}>
           <Nucleo size={250} color={acento} etiqueta={null} />
-          <div style={{fontWeight: 900, fontSize: 100, marginTop: 20, textShadow: `0 0 30px ${acento}`}}>{der}</div>
+          <div style={{display: 'flex', alignItems: 'center', gap: 18, fontWeight: 900, fontSize: 100, marginTop: 20, textShadow: `0 0 30px ${acento}`}}><LogoClaude size={86} color="#D97757" />{der}</div>
           {derSub && <div style={{fontSize: 40, color: theme.color.textoSuave}}>{derSub}</div>}
         </div>
       </div>

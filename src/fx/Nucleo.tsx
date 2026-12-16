@@ -1,9 +1,10 @@
 import React from 'react';
 import {useCurrentFrame} from 'remotion';
 import {theme} from '../theme';
+import {LogoClaude} from './LogoClaude';
 
 // "Núcleo Claude": la IA representada como un reactor de energía. Es el personaje que aparece en todos los videos.
-export const Nucleo: React.FC<{size?: number; color?: string; intensidad?: number; etiqueta?: string | null}> = ({size = 420, color = theme.color.acento, intensidad = 1, etiqueta = 'CLAUDE'}) => {
+export const Nucleo: React.FC<{size?: number; color?: string; intensidad?: number; etiqueta?: string | null; logo?: boolean}> = ({size = 420, color = theme.color.acento, intensidad = 1, etiqueta = 'CLAUDE', logo = true}) => {
   const frame = useCurrentFrame();
   const pulso = 1 + Math.sin(frame / 6) * 0.04 * intensidad;
   const r = size / 2;
@@ -35,6 +36,11 @@ export const Nucleo: React.FC<{size?: number; color?: string; intensidad?: numbe
           boxShadow: `0 0 ${60 * intensidad}px ${color}, 0 0 ${140 * intensidad}px ${color}99`,
         }}
       />
+      {logo && (
+        <div style={{position: 'absolute', left: r - r * 0.38, top: r - r * 0.38, width: r * 0.76, height: r * 0.76, transform: `rotate(${frame * 0.8}deg)`, filter: 'drop-shadow(0 0 12px rgba(255,255,255,0.8))'}}>
+          <LogoClaude size={r * 0.76} color="white" />
+        </div>
+      )}
       {etiqueta && (
         <div style={{position: 'absolute', top: size + 20, left: '50%', transform: 'translateX(-50%)', fontFamily: theme.fuenteMono, fontWeight: 700, fontSize: size * 0.09, color: 'white', letterSpacing: size * 0.025, textShadow: `0 0 20px ${color}`}}>{etiqueta}</div>
       )}
