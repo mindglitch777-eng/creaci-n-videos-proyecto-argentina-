@@ -1,0 +1,24 @@
+{
+  "id": "catalogo-estilos",
+  "titulo": "Catálogo de estilos de animación (no se publica)",
+  "palabraClave": "CATÁLOGO",
+  "resaltar": ["escena"],
+  "tramos": [
+    {"id": "t-pop", "segundos": 2.5, "vo": "Titular estilo pop.", "escena": {"tipo": "titular", "texto": "Tipografía que rebota", "estilo": "pop", "resaltar": ["rebota"], "antetitulo": "titular · pop"}},
+    {"id": "t-golpe", "segundos": 2.5, "vo": "Titular estilo golpe.", "escena": {"tipo": "titular", "texto": "Golpe de impacto", "estilo": "golpe", "resaltar": ["impacto"], "antetitulo": "titular · golpe", "entrada": "latigazo"}},
+    {"id": "t-subir", "segundos": 2.5, "vo": "Titular estilo subir.", "escena": {"tipo": "titular", "texto": "Palabras que suben", "estilo": "subir", "antetitulo": "titular · subir", "entrada": "blur"}},
+    {"id": "t-estirar", "segundos": 2.5, "vo": "Titular estilo estirar.", "escena": {"tipo": "titular", "texto": "Estirar y soltar", "estilo": "estirar", "antetitulo": "titular · estirar"}},
+    {"id": "c-suave", "segundos": 3, "vo": "Contador suave.", "escena": {"tipo": "contador", "hasta": 1250, "prefijo": "$", "etiqueta": "contador suave"}},
+    {"id": "c-slot", "segundos": 3.5, "vo": "Contador tragamonedas.", "escena": {"tipo": "contador", "hasta": 487, "estilo": "tragamonedas", "etiqueta": "tragamonedas"}},
+    {"id": "check", "segundos": 4, "vo": "Lista con tildes que se dibujan solas.", "escena": {"tipo": "checklist", "titulo": "Checklist", "items": ["Tilde animada", "Entra escalonado", "Se adapta al tiempo"]}},
+    {"id": "switch", "segundos": 4, "vo": "Interruptores que se prenden.", "escena": {"tipo": "interruptores", "titulo": "Automatizaciones", "items": ["Responder consultas", "Recordar turnos", "Pedir reseña"]}},
+    {"id": "chat", "segundos": 5, "vo": "Chat dentro de un teléfono.", "escena": {"tipo": "chat", "enTelefono": true, "mensajes": [{"de": "cliente", "texto": "¿Tienen el martes a las 16?"}, {"de": "claude", "texto": "Sí, quedan 16:00 y 17:30. ¿Te reservo?"}, {"de": "cliente", "texto": "16 dale"}]}},
+    {"id": "notis", "segundos": 4, "vo": "Notificaciones apiladas.", "escena": {"tipo": "notificaciones", "items": [{"app": "Agenda", "titulo": "Nuevo turno", "texto": "Martes 16:00"}, {"app": "WhatsApp", "titulo": "Consulta nueva", "texto": "¿Hacen color?"}, {"app": "Agenda", "titulo": "Nuevo turno", "texto": "Miércoles 12:00"}]}},
+    {"id": "sello", "segundos": 3, "vo": "Sello.", "escena": {"tipo": "sello", "texto": "NO", "debajo": "SELLO"}},
+    {"id": "pasos", "segundos": 4, "vo": "Mapa de pasos.", "escena": {"tipo": "pasos", "pasos": ["Buscar", "Crear", "Ofrecer", "Medir"]}},
+    {"id": "barras", "segundos": 4, "vo": "Gráfico de barras.", "escena": {"tipo": "barras", "titulo": "Barras", "barras": [{"label": "Antes", "valor": 40}, {"label": "Después", "valor": 75, "destacada": true}], "sufijo": "%"}},
+    {"id": "agenda", "segundos": 4, "vo": "Agenda que se llena.", "escena": {"tipo": "agenda", "dias": ["L", "M", "X", "J", "V"], "horas": ["10", "12", "14", "16"], "huecos": [[1,1],[2,2],[3,0],[1,3]]}},
+    {"id": "heroe", "segundos": 4, "vo": "Escena héroe a medida.", "escena": {"tipo": "heroe", "heroe": "reloj-24h", "titulo": "ESCENA HÉROE"}},
+    {"id": "cta", "segundos": 4, "vo": "Cierre con palabra clave.", "escena": {"tipo": "comentario", "palabra": "CATÁLOGO"}}
+  ]
+}

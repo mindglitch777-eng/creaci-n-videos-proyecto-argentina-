@@ -1,0 +1,33 @@
+{
+  "id": "a3-peluqueria-24h",
+  "titulo": "24 horas para conseguirle clientes a una peluquería",
+  "grupo": "A",
+  "palabraClave": "PELUQUERÍA",
+  "resaltar": ["Claude", "24", "turnos"],
+  "tramos": [
+    {"id": "golpe", "beat": "golpe", "segundos": 3, "vo": "Le di 24 horas a Claude para conseguirle clientes a una peluquería de barrio.",
+     "escena": {"tipo": "heroe", "heroe": "reloj-24h", "titulo": "24 HORAS PARA LLENAR LA AGENDA", "entrada": "latigazo"}},
+    {"id": "giro", "beat": "giro", "segundos": 4, "vo": "Spoiler: no la llenó. Pero en una semana entraron [X] turnos nuevos.",
+     "escena": {"tipo": "sello", "texto": "NO", "debajo": "AGENDA LLENA"}},
+    {"id": "promesa", "beat": "promesa", "segundos": 7, "vo": "La dueña, [nombre], tiene el local hace [N] años y la agenda tiene huecos martes y miércoles. Le dimos una sola orden a Claude: llená esos huecos.",
+     "escena": {"tipo": "agenda", "titulo": "Agenda de la semana", "dias": ["LUN", "MAR", "MIÉ", "JUE", "VIE"], "horas": ["10", "12", "14", "16", "18"], "huecos": [[1,1],[1,3],[2,0],[2,2],[2,4],[1,4]], "llenar": false}},
+    {"id": "mapa", "beat": "mapa", "segundos": 3, "vo": "Lo hizo en 4 pasos.",
+     "escena": {"tipo": "pasos", "pasos": ["Buscar", "Crear", "Ofrecer", "Medir"]}},
+    {"id": "rafaga-1", "beat": "ráfaga", "segundos": 6, "vo": "Buscar: revisó los [N] clientes que no volvían hace más de 2 meses.",
+     "escena": {"tipo": "interruptores", "titulo": "Filtro de clientes", "items": ["Última visita > 60 días", "Tiene WhatsApp", "Cliente propio"]}},
+    {"id": "rafaga-2", "beat": "ráfaga", "segundos": 6, "vo": "Crear: armó una promo de martes y miércoles y un mensaje distinto para cada tipo de cliente.",
+     "escena": {"tipo": "chat", "enTelefono": true, "titulo": "Claude", "mensajes": [
+       {"de": "usuario", "texto": "Llená los huecos de martes y miércoles"},
+       {"de": "claude", "texto": "Armé la promo \"Martes de corte + lavado\" y 3 mensajes, uno por tipo de cliente."}]}},
+    {"id": "rafaga-3", "beat": "ráfaga", "segundos": 5, "vo": "Ofrecer: la dueña los mandó desde su WhatsApp, a gente que ya era clienta. Nada de spam.",
+     "escena": {"tipo": "sello", "texto": "OK", "debajo": "SOLO CLIENTES PROPIOS", "color": "#2ED47A"}},
+    {"id": "loco", "beat": "lo más loco", "segundos": 8, "vo": "Pero lo más loco: respondió las consultas con los horarios libres y los turnos se cargaban solos en la agenda.",
+     "escena": {"tipo": "agenda", "titulo": "Turnos cargándose solos", "dias": ["LUN", "MAR", "MIÉ", "JUE", "VIE"], "horas": ["10", "12", "14", "16", "18"], "huecos": [[1,1],[1,3],[2,0],[2,2],[2,4],[1,4]], "llenar": true}},
+    {"id": "prueba", "beat": "prueba", "segundos": 10, "vo": "De [N] mensajes, respondieron [R]. [T] sacaron turno. Costo: la cuenta de Claude y una tarde.",
+     "escena": {"tipo": "checklist", "titulo": "Resultado real", "items": ["[N] mensajes enviados", "[R] respondieron", "[T] sacaron turno", "Costo: Claude + una tarde"]}},
+    {"id": "cierre", "beat": "cierre", "segundos": 3, "vo": "Claude no hace magia. Pero esto lo puede hacer cualquier local.",
+     "escena": {"tipo": "titular", "texto": "No es magia. Es método.", "estilo": "golpe", "resaltar": ["método"]}},
+    {"id": "cta", "beat": "palabra clave", "segundos": 5, "vo": "Si querés el paso a paso para tu negocio, comentá PELUQUERÍA y te lo mando.",
+     "escena": {"tipo": "comentario", "palabra": "PELUQUERÍA"}}
+  ]
+}
