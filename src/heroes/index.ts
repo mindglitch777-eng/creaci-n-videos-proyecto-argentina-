@@ -4,6 +4,7 @@ import {Agentes, Cerebro, CierreKit, Escaner, GiroRobot, GolpeRobot} from './rob
 import {Calendario, FeedDesierto, FeedLleno, HookOrbita, Meta, Pava, Piezas, Tendencias} from './contenido';
 import {Disparo, EscaneoVision, Estallido, Palta, Pedidos, PiezasCelular, VidrieraTriste} from './vidriera';
 import {Fusion, KitAbre, MataAgenda, ResultadoAgenda, TarjetaModulo} from './agenda';
+import {Compuerta, FotoEntra, MapaCompuertas, MaquinaFinal, Palanca} from './maquina';
 import {AgendaHolo, AntesDespues, CierreCTA, Embudo, Fabrica, GiroSello, GolpeNucleo, PasosOrbita, Radar, RedMensajes, Versus} from './futuro';
 
 // Escenas héroe a medida. En el JSON: {"tipo": "heroe", "heroe": "reloj-24h", ...props}
@@ -51,4 +52,10 @@ export const heroes: Record<string, React.FC<any>> = {
   'kit-abre': KitAbre,
   'tarjeta-modulo': TarjetaModulo,
   fusion: Fusion,
+  // la Máquina del Kit (heroes/maquina.tsx), pieza de la serie
+  'foto-entra': FotoEntra,
+  palanca: Palanca,
+  'mapa-compuertas': MapaCompuertas,
+  compuerta: Compuerta,
+  'maquina-final': MaquinaFinal,
 };
