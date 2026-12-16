@@ -1,0 +1,146 @@
+{
+ "id": "v08-cinco-cartas",
+ "titulo": "#8 5 cosas que Claude hace por tu local y casi nadie usa",
+ "grupo": "C",
+ "palabraClave": "CINCO",
+ "resaltar": [
+  "Claude",
+  "CINCO",
+  "Uno:",
+  "Dos:",
+  "Tres:",
+  "Cuatro:",
+  "Cinco:",
+  "espadas"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.0,
+   "vo": "Cinco cosas que Claude hace por tu local y casi nadie en Argentina usa. Rulo, el peluquero, no lo podía creer.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "abanico-cartas",
+    "titulo": "5 cosas que Claude hace por tu local y casi nadie usa",
+    "resaltar": [
+     "5",
+     "Claude"
+    ]
+   }
+  },
+  {
+   "id": "c0",
+   "beat": "carta",
+   "segundos": 4.0,
+   "vo": "Uno: le sacás foto al cuaderno de turnos y te lo pasa a una planilla.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "naipe-vuelta",
+    "n": 0,
+    "palo": "oro",
+    "numero": 7,
+    "titulo": "Foto del cuaderno → planilla",
+    "antes": "Turnos en un cuaderno con birome y tachones",
+    "despues": "Planilla ordenada por día y hora"
+   }
+  },
+  {
+   "id": "c1",
+   "beat": "carta",
+   "segundos": 4.0,
+   "vo": "Dos: le mandás la foto de la factura y te dice qué te aumentaron.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "naipe-vuelta",
+    "n": 1,
+    "palo": "copa",
+    "numero": 3,
+    "titulo": "Foto de la factura → aumentos",
+    "antes": "Pagabas sin mirar qué subió",
+    "despues": "Te marca cada producto que aumentó"
+   }
+  },
+  {
+   "id": "c2",
+   "beat": "carta",
+   "segundos": 3.8,
+   "vo": "Tres: responde las reseñas de Google con tu forma de hablar.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "naipe-vuelta",
+    "n": 2,
+    "palo": "basto",
+    "numero": 5,
+    "titulo": "Reseñas con tu voz",
+    "antes": "Reseñas sin contestar hace meses",
+    "despues": "Cada una respondida con tu tono"
+   }
+  },
+  {
+   "id": "c3",
+   "beat": "carta",
+   "segundos": 3.6,
+   "vo": "Cuatro: te arma el cartel de la vidriera con los precios.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "naipe-vuelta",
+    "n": 3,
+    "palo": "espada",
+    "numero": 4,
+    "titulo": "Cartel de vidriera",
+    "antes": "Precios escritos a mano en una cartulina",
+    "despues": "Cartel claro con servicios y precios"
+   }
+  },
+  {
+   "id": "c4",
+   "beat": "carta",
+   "segundos": 3.8,
+   "vo": "Cinco: traduce tus servicios para los turistas, en inglés y portugués.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "naipe-vuelta",
+    "n": 4,
+    "palo": "oro",
+    "numero": 12,
+    "titulo": "Servicios para turistas",
+    "antes": "Turistas que preguntan y se van",
+    "despues": "Lista en inglés y portugués lista para mandar"
+   }
+  },
+  {
+   "id": "ancho",
+   "beat": "lo más loco",
+   "segundos": 4.2,
+   "vo": "Y el ancho de espadas: el Kit Negocio en Marcha, con las cinco ya armadas.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "ancho-espadas",
+    "texto": "El ancho de espadas:"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 3.6,
+   "vo": "Comentá CINCO y te paso las cinco.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "CINCO",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "las 5 cartas que casi nadie usa"
+   }
+  }
+ ]
+}
