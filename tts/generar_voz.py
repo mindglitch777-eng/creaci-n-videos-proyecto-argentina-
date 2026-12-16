@@ -9,6 +9,8 @@ Salida en public/voz/<id>/:
 Motores (--motor):
   voicestudio  (por defecto) la app VoiceStudio abierta en esta PC. Usa su API local compatible con
                ElevenLabs (http://127.0.0.1:3900/elevenlabs) y trae el tiempo de cada palabra.
+  gemini       Voz de Google Gemini (API gratuita de AI Studio). Necesita GEMINI_API_KEY en el entorno.
+               Voz por defecto "Charon" con indicación de acento argentino. Sin tiempos por palabra (se estiman).
   archivos     No genera nada: usa los WAV/MP3 que pongas en public/voz/<id>/tramos/<tramo>.wav
                (exportados a mano de VoiceStudio, una grabación tuya, etc.).
   prueba       Silencio con la duración estimada. Solo para probar el pipeline.
@@ -137,6 +139,50 @@ def palabras_desde_caracteres(al: dict | None) -> list[dict]:
     return out
 
 
+class Gemini:
+    """Gemini TTS por la API de AI Studio. Devuelve WAV 24 kHz mono."""
+
+    URL = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
+
+    def __init__(self, voz: str, modelo: str, estilo: str):
+        self.key = os.environ.get("GEMINI_API_KEY")
+        if not self.key:
+            raise SystemExit("Falta GEMINI_API_KEY (creala gratis en https://aistudio.google.com/apikey).")
+        self.voz, self.modelo, self.estilo = voz, modelo, estilo
+
+    def decir(self, texto: str) -> np.ndarray:
+        import io
+        import time
+
+        cuerpo = {
+            "contents": [{"parts": [{"text": f"{self.estilo} {texto}".strip()}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": self.voz}}}},
+        }
+        for intento in range(6):
+            req = urllib.request.Request(self.URL.format(m=self.modelo), data=json.dumps(cuerpo).encode(), method="POST")
+            req.add_header("Content-Type", "application/json")
+            req.add_header("x-goog-api-key", self.key)
+            try:
+                with urllib.request.urlopen(req, timeout=300) as r:
+                    d = json.loads(r.read())
+                break
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 500, 503) and intento < 5:
+                    espera = 15 * (intento + 1)
+                    print(f"  … Gemini respondió {e.code}, reintento en {espera} s", file=sys.stderr)
+                    time.sleep(espera)
+                    continue
+                raise SystemExit(f"Gemini respondió {e.code}: {e.read().decode(errors='ignore')[:400]}")
+        datos = base64.b64decode(d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+        if datos[:4] == b"RIFF":
+            with wave.open(io.BytesIO(datos)) as w:
+                sr = w.getframerate()
+                pcm = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2")
+        else:  # PCM crudo 24 kHz
+            sr, pcm = 24000, np.frombuffer(datos, dtype="<i2")
+        return a_mono_sr(pcm.astype(np.float32) / 32768, sr)
+
+
 class Archivos:
     def __init__(self, carpeta: Path):
         self.carpeta = carpeta
@@ -175,10 +221,11 @@ def palabras_aproximadas(tramos: list[dict], textos: dict[str, str]) -> list[dic
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("guion", type=Path, nargs="?")
-    ap.add_argument("--motor", choices=["voicestudio", "archivos", "prueba"], default="voicestudio")
+    ap.add_argument("--motor", choices=["voicestudio", "gemini", "archivos", "prueba"], default=os.environ.get("VOZ_MOTOR", "voicestudio"))
     ap.add_argument("--url", default=os.environ.get("VOICESTUDIO_URL", "http://127.0.0.1:3900"), help="dirección de VoiceStudio")
     ap.add_argument("--voz", default=os.environ.get("VOICESTUDIO_VOZ", "default"), help="voice_id del perfil de voz (ver --listar-voces)")
     ap.add_argument("--modelo", default=os.environ.get("VOICESTUDIO_MODELO", "voxcpm2"), help="motor de VoiceStudio (voxcpm2 = Apache-2.0, uso comercial)")
+    ap.add_argument("--estilo", default="[acento argentino rioplatense, serio, seguro, enérgico]", help="Gemini: indicación de cómo leer (entre corchetes no se lee en voz alta)")
     ap.add_argument("--velocidad", type=float, default=1.08, help="1.0 normal; 1.05-1.12 ritmo de video corto")
     ap.add_argument("--semilla", type=int, help="fija la toma para que salga igual cada vez")
     ap.add_argument("--solo", help="regenerar solo estos tramos (ids separados por coma); el resto se reutiliza")
@@ -202,6 +249,11 @@ def main() -> None:
     palabras_tramo: dict[str, list[dict]] = json.loads(cache_palabras.read_text(encoding="utf-8")) if cache_palabras.exists() else {}
 
     archivos = Archivos(carpeta_tramos)
+    if args.motor == "gemini":
+        voz = args.voz if args.voz != "default" else "Charon"
+        modelo = args.modelo if args.modelo != "voxcpm2" else "gemini-3.8-flash-tts"
+        gemini = Gemini(voz, modelo, args.estilo)
+        args.voz, args.modelo = voz, modelo
     prueba = Prueba()
     textos: dict[str, str] = {}
     audios: list[np.ndarray] = []
@@ -218,6 +270,8 @@ def main() -> None:
             print(f"  · {t['id']}: {texto[:60]}…")
             if args.motor == "prueba":
                 audio, pals = prueba.decir(texto), []
+            elif args.motor == "gemini":
+                audio, pals = recortar_silencio(gemini.decir(texto)), []
             else:
                 audio, pals = vs.decir(texto)
                 # recorta silencio inicial y corre las palabras en consecuencia
