@@ -3,6 +3,7 @@ import {RelojCuentaRegresiva} from './RelojCuentaRegresiva';
 import {Agentes, Cerebro, CierreKit, Escaner, GiroRobot, GolpeRobot} from './robot';
 import {Calendario, FeedDesierto, FeedLleno, HookOrbita, Meta, Pava, Piezas, Tendencias} from './contenido';
 import {Disparo, EscaneoVision, Estallido, Palta, Pedidos, PiezasCelular, VidrieraTriste} from './vidriera';
+import {Fusion, KitAbre, MataAgenda, ResultadoAgenda, TarjetaModulo} from './agenda';
 import {AgendaHolo, AntesDespues, CierreCTA, Embudo, Fabrica, GiroSello, GolpeNucleo, PasosOrbita, Radar, RedMensajes, Versus} from './futuro';
 
 // Escenas héroe a medida. En el JSON: {"tipo": "heroe", "heroe": "reloj-24h", ...props}
@@ -44,4 +45,10 @@ export const heroes: Record<string, React.FC<any>> = {
   'piezas-celular': PiezasCelular,
   palta: Palta,
   pedidos: Pedidos,
+  // falta de clientes (heroes/agenda.tsx)
+  'mata-agenda': MataAgenda,
+  'resultado-agenda': ResultadoAgenda,
+  'kit-abre': KitAbre,
+  'tarjeta-modulo': TarjetaModulo,
+  fusion: Fusion,
 };
