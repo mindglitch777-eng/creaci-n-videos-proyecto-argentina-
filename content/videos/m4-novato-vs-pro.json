@@ -1,0 +1,133 @@
+{
+ "id": "m4-novato-vs-pro",
+ "titulo": "Comerciante novato vs comerciante pro (carrera)",
+ "grupo": "B",
+ "palabraClave": "PRO",
+ "resaltar": [
+  "Claude",
+  "novato",
+  "pro",
+  "PRO",
+  "Kit",
+  "libreta"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "golpe",
+   "segundos": 4,
+   "vo": "Comerciante novato contra comerciante pro que usa Claude. Mismo local, mismas ganas.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "carrera",
+    "par": "largada",
+    "detalle": {
+     "diagnostico": "Vendés poco de 15 a 19. Arreglalo así →",
+     "oferta": "COMBO MERIENDA 2x1",
+     "ofertaHora": "de 17 a 19 hs"
+    },
+    "entrada": "ninguna"
+   }
+  },
+  {
+   "id": "par1",
+   "beat": "ráfaga",
+   "segundos": 6,
+   "vo": "El novato adivina por qué no vende. El pro le pregunta a Claude.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "carrera",
+    "par": "diagnostico",
+    "detalle": {
+     "diagnostico": "Vendés poco de 15 a 19. Arreglalo así →",
+     "oferta": "COMBO MERIENDA 2x1",
+     "ofertaHora": "de 17 a 19 hs"
+    },
+    "entrada": "ninguna"
+   }
+  },
+  {
+   "id": "par2",
+   "beat": "ráfaga",
+   "segundos": 7,
+   "vo": "El novato escribe oferta con marcador en un cartel. El pro tiene un combo pensado para su peor horario.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "carrera",
+    "par": "oferta",
+    "detalle": {
+     "diagnostico": "Vendés poco de 15 a 19. Arreglalo así →",
+     "oferta": "COMBO MERIENDA 2x1",
+     "ofertaHora": "de 17 a 19 hs"
+    },
+    "entrada": "ninguna"
+   }
+  },
+  {
+   "id": "par3",
+   "beat": "ráfaga",
+   "segundos": 5.5,
+   "vo": "El novato publica cuando se acuerda. El pro tiene el mes listo.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "carrera",
+    "par": "contenido",
+    "detalle": {
+     "diagnostico": "Vendés poco de 15 a 19. Arreglalo así →",
+     "oferta": "COMBO MERIENDA 2x1",
+     "ofertaHora": "de 17 a 19 hs"
+    },
+    "entrada": "ninguna"
+   }
+  },
+  {
+   "id": "par4",
+   "beat": "ráfaga",
+   "segundos": 7.5,
+   "vo": "El novato responde WhatsApp de a uno a la noche. El pro tiene respuestas listas y una campaña enviada.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "carrera",
+    "par": "whatsapp",
+    "detalle": {
+     "diagnostico": "Vendés poco de 15 a 19. Arreglalo así →",
+     "oferta": "COMBO MERIENDA 2x1",
+     "ofertaHora": "de 17 a 19 hs"
+    },
+    "entrada": "ninguna"
+   }
+  },
+  {
+   "id": "loco",
+   "beat": "lo más loco",
+   "segundos": 6.5,
+   "vo": "Y lo más loco: el pro no sabe programar. Solo usó el Kit Negocio en Marcha.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "carrera",
+    "par": "meta",
+    "detalle": {
+     "diagnostico": "Vendés poco de 15 a 19. Arreglalo así →",
+     "oferta": "COMBO MERIENDA 2x1",
+     "ofertaHora": "de 17 a 19 hs"
+    },
+    "entrada": "ninguna"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 6,
+   "vo": "Mandáselo a ese amigo que sigue con la libreta. Y si querés ser el pro, comentá PRO.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "compartir",
+    "contacto": "Amigo de la libreta",
+    "mensaje": "Mirá, sos vos 😂👀",
+    "palabra": "PRO",
+    "entrada": "zoom"
+   }
+  }
+ ]
+}
