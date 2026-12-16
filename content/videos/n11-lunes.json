@@ -1,0 +1,110 @@
+{
+ "id": "n11-lunes",
+ "titulo": "N11 El WhatsApp de un consultorio un lunes, sin y con Claude",
+ "grupo": "A",
+ "palabraClave": "LUNES",
+ "resaltar": [
+  "Claude",
+  "LUNES",
+  "lunes",
+  "agenda",
+  "urgente",
+  "espera"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.5,
+   "vo": "Así es el WhatsApp de un consultorio un lunes a las nueve. Y así es con Claude.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "lunes-hook",
+    "titulo": "El WhatsApp de un consultorio un lunes a las 9",
+    "resaltar": [
+     "WhatsApp",
+     "lunes",
+     "9"
+    ]
+   }
+  },
+  {
+   "id": "caos",
+   "beat": "sin claude",
+   "segundos": 6.0,
+   "vo": "Sin Claude: mensajes por todos lados, la doctora con el torno en una mano y el celular en la otra. Y el paciente, con la boca abierta.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "caos-lunes"
+   }
+  },
+  {
+   "id": "c1",
+   "beat": "agenda",
+   "segundos": 3.5,
+   "vo": "Con Claude: los que piden turno van directo a la agenda.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "clasifica-lunes",
+    "paso": 0,
+    "titulo": "Los que piden turno → a la agenda"
+   }
+  },
+  {
+   "id": "c2",
+   "beat": "respuesta",
+   "segundos": 4.5,
+   "vo": "Los que preguntan precio, o si atienden su obra social, reciben la respuesta al toque.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "clasifica-lunes",
+    "paso": 1,
+    "titulo": "Precios y obras sociales → respuesta al toque"
+   }
+  },
+  {
+   "id": "c3",
+   "beat": "urgente",
+   "segundos": 4.5,
+   "vo": "Y el urgente, el de me duele la muela, le suena a la doctora. Ese no espera.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "clasifica-lunes",
+    "paso": 2,
+    "titulo": "Lo urgente → directo a la doctora"
+   }
+  },
+  {
+   "id": "final",
+   "beat": "resultado",
+   "segundos": 3.0,
+   "vo": "Lunes a las nueve, y la doctora, atendiendo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "lunes-final",
+    "sello": "LUNES EN PAZ"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "El organizador de WhatsApp está en el Kit Negocio en Marcha. Comentá LUNES y te lo paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "LUNES",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "el organizador de WhatsApp"
+   }
+  }
+ ]
+}
