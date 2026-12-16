@@ -1,0 +1,45 @@
+{
+  "id": "c1-semana-contenido",
+  "titulo": "Claude te llena la semana de contenido mientras atendés el local",
+  "grupo": "C",
+  "palabraClave": "SEMANA",
+  "resaltar": ["Claude", "semana", "pava", "SEMANA", "7"],
+  "estilo": "futurista",
+  "tramos": [
+    {"id": "golpe", "beat": "golpe", "segundos": 4.5, "vo": "Cómo hacer que Claude te llene la semana de contenido mientras vos atendés tu local.",
+     "escena": {"tipo": "heroe", "heroe": "hook-orbita", "titulo": "CLAUDE TE LLENA LA SEMANA DE CONTENIDO", "resaltar": ["CLAUDE", "SEMANA"], "entrada": "ninguna"}},
+    {"id": "promesa", "beat": "promesa", "segundos": 6, "vo": "Rubén tiene la panadería La Espiga en Caballito. Su Instagram parece un desierto: último post, hace 47 días.",
+     "escena": {"tipo": "heroe", "heroe": "feed-desierto", "cuenta": "laespiga.caballito", "nombre": "Panadería La Espiga", "lugar": "Caballito", "ultimo": "hace 47 días", "entrada": "deslizar"}},
+    {"id": "mapa", "beat": "mapa", "segundos": 4, "vo": "Claude lo resuelve en 4 pasos: investigar, escribir, diseñar y programar.",
+     "escena": {"tipo": "heroe", "heroe": "agentes", "titulo": "4 PASOS", "agentes": ["Investigar", "Escribir", "Diseñar", "Programar"], "entrada": "ninguna"}},
+    {"id": "investigar", "beat": "ráfaga", "segundos": 5.5, "vo": "Investigar: mira qué están mirando hoy los vecinos de Caballito y qué funciona en las panaderías.",
+     "escena": {"tipo": "heroe", "heroe": "tendencias", "tendencias": [
+       {"texto": "Medialunas recién salidas", "marca": "tiktok", "sube": 240},
+       {"texto": "Pan de masa madre", "marca": "instagram", "sube": 180},
+       {"texto": "Torta para cumpleaños", "marca": "google", "sube": 95}], "entrada": "blur"}},
+    {"id": "escribir", "beat": "ráfaga", "segundos": 5.5, "vo": "Escribir: arma siete posts con la voz de Rubén, uno para cada día.",
+     "escena": {"tipo": "heroe", "heroe": "cerebro", "titulo": "AGENTE 2 · ESCRIBIR", "promo": "7 POSTS · LA VOZ DE RUBÉN", "segmentos": [
+       {"nombre": "LUNES", "mensaje": "Arrancamos la semana con medialunas calentitas desde las 7."},
+       {"nombre": "MIÉRCOLES", "mensaje": "Así nace nuestro pan de masa madre: 24 horas de paciencia."},
+       {"nombre": "SÁBADO", "mensaje": "¿Cumple este finde? Encargá tu torta hasta el jueves."}], "entrada": "zoom"}},
+    {"id": "pava", "beat": "comparación", "segundos": 4.5, "vo": "Y lo termina antes de que hierva la pava del mate.",
+     "escena": {"tipo": "heroe", "heroe": "pava", "titulo": "CLAUDE vs LA PAVA", "posts": 7, "entrada": "latigazo"}},
+    {"id": "disenar", "beat": "ráfaga", "segundos": 5, "vo": "Diseñar: convierte cada idea en reels, carruseles e historias.",
+     "escena": {"tipo": "heroe", "heroe": "piezas", "entrada": "zoom"}},
+    {"id": "programar", "beat": "ráfaga", "segundos": 6, "vo": "Programar: deja toda la semana agendada, en cada red, a la hora en que más gente mira.",
+     "escena": {"tipo": "heroe", "heroe": "calendario", "dias": [
+       {"dia": "LUN", "marca": "instagram", "texto": "Medialunas · 7:30"},
+       {"dia": "MAR", "marca": "tiktok", "texto": "Detrás del horno · 19:00"},
+       {"dia": "MIÉ", "marca": "instagram", "texto": "Masa madre · 12:00"},
+       {"dia": "JUE", "marca": "facebook", "texto": "Promo facturas · 8:00"},
+       {"dia": "VIE", "marca": "tiktok", "texto": "Rubén responde · 20:00"},
+       {"dia": "SÁB", "marca": "instagram", "texto": "Tortas de cumple · 10:00"},
+       {"dia": "DOM", "marca": "whatsapp", "texto": "Estado: pan del día · 9:00"}], "entrada": "deslizar"}},
+    {"id": "loco", "beat": "lo más loco", "segundos": 5.5, "vo": "Y lo más loco: este video que estás mirando también lo hizo Claude.",
+     "escena": {"tipo": "heroe", "heroe": "meta", "entrada": "blur"}},
+    {"id": "prueba", "beat": "prueba", "segundos": 7, "vo": "Rubén pasó de cero a siete posts por semana, y esa semana le entraron 14 consultas por tortas.",
+     "escena": {"tipo": "heroe", "heroe": "feed-lleno", "antes": "0 posts", "despues": "7 por semana", "consultas": 14, "mensajes": ["¿Hacen torta sin TACC para el sábado?", "Quiero encargar 2 docenas de medialunas", "¿La de chocolate para 20 personas?"], "entrada": "zoom"}},
+    {"id": "cta", "beat": "palabra clave", "segundos": 5, "vo": "Comentá SEMANA y te mando el Kit Negocio en Marcha con el paso a paso.",
+     "escena": {"tipo": "heroe", "heroe": "cierre-kit", "palabra": "SEMANA", "kit": "KIT NEGOCIO EN MARCHA", "entrada": "zoom"}}
+  ]
+}

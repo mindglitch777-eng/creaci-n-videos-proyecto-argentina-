@@ -1,6 +1,7 @@
 import type React from 'react';
 import {RelojCuentaRegresiva} from './RelojCuentaRegresiva';
 import {Agentes, Cerebro, CierreKit, Escaner, GiroRobot, GolpeRobot} from './robot';
+import {Calendario, FeedDesierto, FeedLleno, HookOrbita, Meta, Pava, Piezas, Tendencias} from './contenido';
 import {AgendaHolo, AntesDespues, CierreCTA, Embudo, Fabrica, GiroSello, GolpeNucleo, PasosOrbita, Radar, RedMensajes, Versus} from './futuro';
 
 // Escenas héroe a medida. En el JSON: {"tipo": "heroe", "heroe": "reloj-24h", ...props}
@@ -25,4 +26,13 @@ export const heroes: Record<string, React.FC<any>> = {
   escaner: Escaner,
   cerebro: Cerebro,
   'cierre-kit': CierreKit,
+  // contenido semanal (heroes/contenido.tsx)
+  'hook-orbita': HookOrbita,
+  'feed-desierto': FeedDesierto,
+  tendencias: Tendencias,
+  pava: Pava,
+  piezas: Piezas,
+  calendario: Calendario,
+  meta: Meta,
+  'feed-lleno': FeedLleno,
 };
