@@ -1,0 +1,104 @@
+{
+ "id": "n06-contestar",
+ "titulo": "N6 Lo que piensa tu cliente cuando no le contestás (cerrajería)",
+ "grupo": "A",
+ "palabraClave": "CONTESTAR",
+ "resaltar": [
+  "Claude",
+  "CONTESTAR",
+  "Minuto",
+  "otro",
+  "Rebobinemos",
+  "toque"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.5,
+   "vo": "Esto es lo que piensa tu cliente cuando no le contestás. Y cómo Claude lo arregla. Vero se quedó afuera de su casa.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cliente-hook",
+    "titulo": "Lo que piensa tu cliente cuando no le contestás",
+    "resaltar": [
+     "piensa",
+     "no",
+     "contestás"
+    ]
+   }
+  },
+  {
+   "id": "t1",
+   "beat": "pensamiento",
+   "segundos": 2.5,
+   "vo": "Minuto uno: seguro está ocupado.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "piensa-cliente",
+    "nivel": 1,
+    "tiempo": "1 MIN",
+    "pensamiento": "Seguro está ocupado..."
+   }
+  },
+  {
+   "id": "t2",
+   "beat": "pensamiento",
+   "segundos": 3.0,
+   "vo": "Minuto diez: ¿me habrá leído? Ni el visto.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "piensa-cliente",
+    "nivel": 2,
+    "tiempo": "10 MIN",
+    "pensamiento": "¿Me habrá leído? Ni el visto..."
+   }
+  },
+  {
+   "id": "t3",
+   "beat": "pensamiento",
+   "segundos": 5.0,
+   "vo": "Minuto veinte: listo, llamo a otro. Y Rubén, el cerrajero, perdió el trabajo sin enterarse.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "piensa-cliente",
+    "nivel": 3,
+    "tiempo": "20 MIN",
+    "pensamiento": "Listo. Llamo a otro."
+   }
+  },
+  {
+   "id": "rew",
+   "beat": "con claude",
+   "segundos": 7.0,
+   "vo": "Rebobinemos. Con Claude, Vero tiene respuesta al toque: Rubén llega en veinticinco minutos, pasame la dirección. Y a Rubén le queda el trabajo en la agenda.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "rebobina-cliente",
+    "respuesta": "¡Hola Vero! Rubén está terminando un trabajo y llega en 25 min 🔑 ¿Me pasás la dirección?",
+    "agenda": "22:40 · Vero · apertura de puerta",
+    "sello": "NO SE TE VA"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "La respuesta automática está en el Kit Negocio en Marcha. Comentá CONTESTAR y te la paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "CONTESTAR",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "la respuesta automática para tu rubro"
+   }
+  }
+ ]
+}
