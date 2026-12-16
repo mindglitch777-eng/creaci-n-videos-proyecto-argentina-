@@ -9,6 +9,7 @@ import {CajaSplit} from './caja';
 import {Avalancha, Cartero, Detective, Fotografo, Montania, Remate} from './dialogo';
 import {Carrera, Compartir} from './carrera';
 import {ArmaEquipo, CaeClaudio, Carpeta, EmpleadoMuestra, TicketSueldos} from './equipo';
+import {CajaHistoria} from './caja2';
 import {AgendaHolo, AntesDespues, CierreCTA, Embudo, Fabrica, GiroSello, GolpeNucleo, PasosOrbita, Radar, RedMensajes, Versus} from './futuro';
 
 // Escenas héroe a medida. En el JSON: {"tipo": "heroe", "heroe": "reloj-24h", ...props}
@@ -80,4 +81,5 @@ export const heroes: Record<string, React.FC<any>> = {
   'empleado-muestra': EmpleadoMuestra,
   'ticket-sueldos': TicketSueldos,
   carpeta: Carpeta,
+  'caja-historia': CajaHistoria,
 };

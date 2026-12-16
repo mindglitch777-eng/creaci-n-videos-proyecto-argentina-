@@ -4,7 +4,7 @@ import {useCurrentFrame} from 'remotion';
 // Comerciante en estilo cartoon: contorno grueso, sombreado por capas, articulaciones (cadera, rodilla, hombro, codo)
 // y ciclos de animación reales (correr, tropezar, festejar, quieto). Dos vestuarios: "novato" y "pro".
 
-export type Pose = 'corre' | 'quieto' | 'tropieza' | 'festeja' | 'escribe';
+export type Pose = 'corre' | 'quieto' | 'tropieza' | 'festeja' | 'escribe' | 'relax' | 'desesperado';
 export type Cara = 'feliz' | 'cansado' | 'confundido' | 'canchero' | 'asustado';
 
 const LINEA = '#1a1020';
@@ -44,13 +44,26 @@ const Celular: React.FC<{brillo?: boolean}> = ({brillo}) => (
   </g>
 );
 
+const Mate: React.FC<{f: number}> = ({f}) => (
+  <g transform="translate(-4 -30)">
+    <line x1="14" y1="4" x2="30" y2="-30" stroke="#c9ccd6" strokeWidth={5} strokeLinecap="round" />
+    <path d="M -6 4 Q -8 40 14 44 Q 36 40 34 4 Z" fill="#8a5a2c" stroke={LINEA} strokeWidth={3.5} />
+    <path d="M -6 12 Q 14 18 34 12" stroke="#c9a06a" strokeWidth={4} fill="none" />
+    <ellipse cx="14" cy="4" rx="20" ry="6" fill="#4e7a2a" stroke={LINEA} strokeWidth={3} />
+    {[0, 1].map((k) => {
+      const t = ((f + k * 20) % 40) / 40;
+      return <path key={k} d={`M ${6 + k * 12} ${-4 - t * 34} q 5 -8 0 -14`} stroke="white" strokeWidth={3} fill="none" opacity={(1 - t) * 0.7} />;
+    })}
+  </g>
+);
+
 export const Comerciante: React.FC<{
   tipo: 'novato' | 'pro';
   pose?: Pose;
   cara?: Cara;
   velocidad?: number; // ciclos de carrera
   size?: number;
-  objeto?: 'libreta' | 'celular' | 'ninguno';
+  objeto?: 'libreta' | 'celular' | 'mate' | 'ninguno';
   desfase?: number;
 }> = ({tipo, pose = 'corre', cara = 'feliz', velocidad = 1, size = 300, objeto = 'ninguno', desfase = 0}) => {
   const f = useCurrentFrame() + desfase;
@@ -86,6 +99,19 @@ export const Comerciante: React.FC<{
     pierna = [4, -4];
     brazo = [-30, -50 + Math.sin(f * 0.8) * 6];
     codo = [-90, -80];
+  } else if (pose === 'relax') {
+    cuerpoY = Math.sin(f / 14) * 3;
+    inclina = -4;
+    pierna = [-10, 14];
+    brazo = [-40 + Math.sin(f / 20) * 6, 20];
+    codo = [-115, 20];
+  } else if (pose === 'desesperado') {
+    const w = Math.sin(f * 0.9);
+    cuerpoY = Math.abs(w) * 4;
+    inclina = w * 4;
+    pierna = [6, -6];
+    brazo = [-165 + w * 12, 165 - w * 12];
+    codo = [-60, 60];
   } else {
     cuerpoY = Math.sin(f / 12) * 3;
     pierna = [4, -4];
@@ -105,7 +131,7 @@ export const Comerciante: React.FC<{
       <path d="M -14 6 L 28 6" stroke={LINEA} strokeWidth={2.5} />
     </g>
   );
-  const objetoMano = objeto === 'libreta' ? <Libreta /> : objeto === 'celular' ? <Celular brillo={tipo === 'pro'} /> : null;
+  const objetoMano = objeto === 'libreta' ? <Libreta /> : objeto === 'celular' ? <Celular brillo={tipo === 'pro'} /> : objeto === 'mate' ? <Mate f={f} /> : null;
 
   // cara
   const ojos = () => {
