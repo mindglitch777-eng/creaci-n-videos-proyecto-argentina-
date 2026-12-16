@@ -1,0 +1,114 @@
+{
+ "id": "v05-limites",
+ "titulo": "#5 ¿Claude se te queda corto? Hacé esto antes de pagar más",
+ "grupo": "B",
+ "palabraClave": "LÍMITES",
+ "resaltar": [
+  "Claude",
+  "LÍMITES",
+  "Uno:",
+  "Dos:",
+  "Tres:",
+  "Cuatro:",
+  "proyecto",
+  "nuevo",
+  "junto"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.0,
+   "vo": "¿Claude se te queda corto? Hacé esto antes de pagar más. Tito, del taller, se quedaba sin mensajes a la tarde.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "limite-golpe",
+    "titulo": "¿Claude se te queda corto? Hacé esto antes de pagar más",
+    "resaltar": [
+     "Claude",
+     "corto?"
+    ]
+   }
+  },
+  {
+   "id": "t0",
+   "beat": "truco",
+   "segundos": 4.6,
+   "vo": "Uno: armá un proyecto y subí la lista de precios una sola vez, no en cada chat.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "truco-bateria",
+    "n": 0,
+    "titulo": "Armá un Proyecto"
+   }
+  },
+  {
+   "id": "t1",
+   "beat": "truco",
+   "segundos": 4.2,
+   "vo": "Dos: cuando el chat se hace larguísimo, empezá uno nuevo. Lo largo gasta más.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "truco-bateria",
+    "n": 1,
+    "titulo": "Chat largo = chat nuevo"
+   }
+  },
+  {
+   "id": "t2",
+   "beat": "truco",
+   "segundos": 3.8,
+   "vo": "Tres: mandá todas las preguntas juntas, en un solo mensaje.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "truco-bateria",
+    "n": 2,
+    "titulo": "Todo en un mensaje"
+   }
+  },
+  {
+   "id": "t3",
+   "beat": "truco",
+   "segundos": 4.2,
+   "vo": "Cuatro: si te equivocaste, editá el mensaje. No mandes otro corrigiendo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "truco-bateria",
+    "n": 3,
+    "titulo": "Editá, no repitas"
+   }
+  },
+  {
+   "id": "llena",
+   "beat": "lo más loco",
+   "segundos": 3.8,
+   "vo": "Tito ahora llega con batería hasta el cierre del taller.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "bateria-llena",
+    "sello": "HASTA EL CIERRE"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.4,
+   "vo": "Los pedidos ya armados para gastar menos están en el Kit Negocio en Marcha. Comentá LÍMITES.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "LÍMITES",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "pedidos armados que gastan menos"
+   }
+  }
+ ]
+}
