@@ -65,7 +65,7 @@ export const ProGancho: React.FC<Props> = ({modo, frase, resaltar = [], estilo =
           const vib = (random(`v${f}`) - 0.5) * (6 + n / 3);
           return (
             <>
-              <Telefono style={{left: 540 - 220 + vib, top: 330, transform: `rotate(${vib / 4}deg) scale(${f >= golpe ? 1.06 : 1})`}}>
+              <Telefono style={{left: 540 - 220 + vib, top: 400, transform: `rotate(${vib / 4}deg) scale(${f >= golpe ? 1.06 : 1})`}}>
                 <div style={{position: 'absolute', left: 0, right: 0, top: 54, padding: '0 22px', ...mono, fontSize: 24, color: '#9aa', display: 'flex', justifyContent: 'space-between'}}><span>Chats</span><span style={{color: ROSA}}>sin responder</span></div>
                 {Array.from({length: 9}, (_, k) => {
                   const idx = n - 1 - k;
@@ -81,7 +81,7 @@ export const ProGancho: React.FC<Props> = ({modo, frase, resaltar = [], estilo =
                 <Grieta t={t01(f, golpe, golpe + 6)} />
               </Telefono>
               {/* badge gigante */}
-              <div style={{position: 'absolute', left: 540 + 150, top: 290, minWidth: 190, height: 190, padding: '0 20px', borderRadius: 95, background: `radial-gradient(circle at 35% 30%, #ff8fb0, ${ROSA})`, display: 'grid', placeItems: 'center', fontWeight: 900, fontSize: 104, boxShadow: `0 0 80px ${ROSA}`, transform: `scale(${1 + (f % 6 < 3 ? 0.08 : 0)})`}}>{n}</div>
+              <div style={{position: 'absolute', left: 540 + 150, top: 360, minWidth: 190, height: 190, padding: '0 20px', borderRadius: 95, background: `radial-gradient(circle at 35% 30%, #ff8fb0, ${ROSA})`, display: 'grid', placeItems: 'center', fontWeight: 900, fontSize: 104, boxShadow: `0 0 80px ${ROSA}`, transform: `scale(${1 + (f % 6 < 3 ? 0.08 : 0)})`}}>{n}</div>
               {/* burbujas que escapan del teléfono */}
               {f >= golpe && Array.from({length: 16}, (_, k) => {
                 const t = f - golpe;
@@ -215,12 +215,12 @@ export const ProGancho: React.FC<Props> = ({modo, frase, resaltar = [], estilo =
           );
         })()}
         {/* persona reaccionando */}
-        {conPersona && modo !== 'boveda' && modo !== 'grafico' && <div style={{position: 'absolute', left: modo === 'robo' ? -40 : -80, top: modo === 'agenda' ? 1030 : 900, transform: `scale(${modo === 'agenda' ? 0.42 : 0.5})`, transformOrigin: '0 0'}}>
+        {conPersona && modo !== 'boveda' && modo !== 'grafico' && <div style={{position: 'absolute', left: modo === 'robo' ? -40 : 10, top: modo === 'agenda' ? 1030 : 930, transform: `scale(${modo === 'agenda' ? 0.42 : 0.5})`, transformOrigin: '0 0'}}>
           <Persona f={f} size={600} expresion={exp} luz={acento} pantalla={modo === 'explota' ? VERDE : null} {...look} id="pg" />
         </div>}
         {/* frase gigante desde el cuadro 1 */}
         <div style={{position: 'absolute', left: 30, right: 30, top: 110, display: 'flex', justifyContent: 'center', transform: `scale(${punch})`, transformOrigin: '50% 30%'}}>
-          <Cinetica texto={frase} f={f + 40} desde={0} tam={frase.length > 46 ? 80 : 92} resaltar={resaltar} acento={acento} ancho={1020} />
+          <Cinetica texto={frase} f={f + 40} desde={0} tam={frase.length > 40 ? 74 : 88} resaltar={resaltar} acento={acento} ancho={900} />
         </div>
       </AbsoluteFill>
       <AbsoluteFill style={{background: 'white', opacity: flash * 0.5, mixBlendMode: 'overlay'}} />
@@ -231,7 +231,7 @@ export const ProGancho: React.FC<Props> = ({modo, frase, resaltar = [], estilo =
 
 // LISTA DE CÓDIGOS: tarjeta gigante con el código tipeado + para qué sirve, contador N / total.
 type Codigo = {codigo: string; para: string};
-export const ProCodigos: React.FC<Base & {items: Codigo[]; desde: number; total?: number; estilo?: Estilo; etiqueta?: string}> = ({items, desde, total = 10, estilo = 'vidrio', etiqueta = 'CÓDIGO', acento, duracion}) => {
+export const ProCodigos: React.FC<Base & {items: Codigo[]; desde: number; total?: number; estilo?: Estilo; etiqueta?: string; reloj?: number; ritmo?: number}> = ({items, desde, total = 10, estilo = 'vidrio', etiqueta = 'CÓDIGO', reloj, ritmo = 1, acento, duracion}) => {
   const f = useCurrentFrame();
   const paso = duracion / items.length;
   const i = Math.min(items.length - 1, Math.floor(f / paso));
@@ -256,6 +256,10 @@ export const ProCodigos: React.FC<Base & {items: Codigo[]; desde: number; total?
         <div style={{fontSize: 70, color: VERDE, filter: `drop-shadow(0 0 20px ${VERDE})`}}>➜</div>
         <div style={{fontWeight: 800, fontSize: 48, lineHeight: 1.1}}>{it.para}</div>
       </div>
+      {reloj !== undefined && (() => {
+        const q = Math.max(0, reloj - (f / 30) * ritmo);
+        return <div style={{position: 'absolute', left: 40, top: 60, ...mono, fontWeight: 900, fontSize: 64, color: ROSA, padding: '6px 22px', borderRadius: 18, border: `4px solid ${ROSA}`, background: '#2a0a16cc', boxShadow: `0 0 ${q < 5 && f % 10 < 5 ? 50 : 20}px ${ROSA}`}}>⏱ {q.toFixed(1)}</div>;
+      })()}
       <div style={{position: 'absolute', right: 34, top: 520, display: 'flex', flexDirection: 'column', gap: 14}}>
         {Array.from({length: total}, (_, k) => <div key={k} style={{width: 14, height: 30, borderRadius: 7, background: k + 1 <= n ? col : 'rgba(255,255,255,0.15)', boxShadow: k + 1 === n ? `0 0 16px ${col}` : undefined}} />)}
       </div>

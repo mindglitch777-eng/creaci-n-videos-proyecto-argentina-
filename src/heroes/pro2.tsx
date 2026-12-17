@@ -122,7 +122,7 @@ export const ProGolpe: React.FC<Base & {frase: string; resaltar?: string[]; efec
   const impacto = 6;
   const flash = Math.max(0, 1 - Math.abs(f - impacto) / 5);
   const sac = f < impacto + 14 && f >= impacto ? (1 - (f - impacto) / 14) * 46 : 0;
-  const slam = t01(f, 0, impacto, Easing.in(Easing.cubic));
+  const slam = t01(f, -4, impacto, Easing.in(Easing.cubic));
   const zoomCam = interpolate(f, [0, duracion], [1.08, 1], {extrapolateRight: 'clamp'});
   return (
     <Escena estilo={estilo} acento={acento} sacudon={sac}>
