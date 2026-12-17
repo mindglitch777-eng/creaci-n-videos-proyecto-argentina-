@@ -16,6 +16,7 @@ import {RankGancho, RankPuesto, RankPrimero} from './ranking';
 import {SplitIG} from './split';
 import {CodGancho, CodItem} from './codigos';
 import {CelularHero} from './celular';
+import {InstaHero} from './instagram';
 import {ProGancho} from './pro6';
 import {ProTiempo} from './pro5';
 import {ProPromesa, ProFormula, ProMuro} from './pro4';
@@ -66,6 +67,7 @@ export const heroes: Record<string, React.FC<any>> = {
   'cod-gancho': CodGancho,
   'cod-item': CodItem,
   cel: CelularHero,
+  insta: InstaHero,
   'reloj-24h': RelojCuentaRegresiva,
   // estilo futurista (heroes/futuro.tsx)
   'golpe-nucleo': GolpeNucleo,
