@@ -1,6 +1,6 @@
 import React, {useMemo} from 'react';
 import {AbsoluteFill, Audio, staticFile, useCurrentFrame, useVideoConfig, type CalculateMetadataFunction} from 'remotion';
-import {C, F, FiltroMovimiento, Grano, PistaSfx, Subs, inOut, lerp, resorte, t01, temblor, type Palabra, type Sfx} from './base';
+import {C, F, conTramos, FiltroMovimiento, Grano, PistaSfx, Subs, inOut, lerp, resorte, t01, temblor, type Palabra, type Sfx} from './base';
 
 // MOTOR CINE "LISTA DE CÓDIGOS" (formato outlier 343x / 28.500x).
 // Un solo mundo: una libreta con 10 renglones numerados. La cámara baja renglón por renglón;
@@ -14,7 +14,7 @@ export type CodProps = {vozId: string; titulo: string; palabra: string; items: I
 
 export const metadataCodigos: CalculateMetadataFunction<CodProps> = async ({props}) => {
   const res = await fetch(staticFile(`voz/${props.vozId}/timeline.json`));
-  const timeline = (await res.json()) as Timeline;
+  const timeline = conTramos((await res.json()) as Timeline);
   const fin = timeline.tramos[timeline.tramos.length - 1].finMs + 400;
   return {durationInFrames: Math.ceil((fin / 1000) * 30), props: {...props, timeline}};
 };
