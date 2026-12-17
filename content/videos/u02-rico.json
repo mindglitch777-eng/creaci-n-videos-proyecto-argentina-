@@ -1,0 +1,230 @@
+{
+ "id": "u02-rico",
+ "titulo": "¿La gente se está haciendo rica con Claude?",
+ "grupo": "D",
+ "palabraClave": "REAL",
+ "resaltar": [
+  "Claude",
+  "rica",
+  "humo.",
+  "REAL",
+  "Kit",
+  "comunidad"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "¿La gente se está haciendo rica con Claude?",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-gancho",
+    "modo": "grafico",
+    "frase": "¿La gente se está haciendo rica con Claude?",
+    "resaltar": [
+     "rica"
+    ],
+    "estilo": "neon"
+   }
+  },
+  {
+   "id": "humo",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "No. El que te dice eso te está vendiendo humo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "No. Eso es humo.",
+    "resaltar": [
+     "humo."
+    ],
+    "efecto": "sello",
+    "sello": "HUMO",
+    "estilo": "neon"
+   }
+  },
+  {
+   "id": "giro",
+   "beat": "promesa",
+   "segundos": 4,
+   "vo": "Pero hay negocios que sí ganan algo real. Te muestro tres, con la cuenta.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-promesa",
+    "numero": "3",
+    "que": "negocios que ganan tiempo y ventas de verdad",
+    "segundos": 60,
+    "estilo": "neon"
+   }
+  },
+  {
+   "id": "n1",
+   "beat": "leccion",
+   "segundos": 9,
+   "vo": "Uno: una panadería. Sesenta pedidos por WhatsApp por día. Claude le arma cada respuesta con precio, hora de retiro y seña; ella solo aprieta enviar. Una hora menos por día en el celular.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 1,
+    "nombre": "Panadería: pedidos por WhatsApp",
+    "formula": "Respondé este pedido: [mensaje]. Confirmá precio, hora de retiro y seña.",
+    "malo": "60 pedidos contestados a mano",
+    "bueno": "Claude arma la respuesta, ella envía",
+    "porque": "Una hora menos por día en el celular.",
+    "estilo": "vidrio",
+    "etiqueta": "CASO",
+    "de": 3,
+    "piel": "#e3b08e",
+    "pelo": "#3a2416",
+    "peinado": "largo",
+    "ropa": "#3a1f4a"
+   }
+  },
+  {
+   "id": "n2",
+   "beat": "leccion",
+   "segundos": 8,
+   "vo": "Dos: una inmobiliaria. La consulta que contestaba al otro día, ahora sale en cinco minutos con una visita propuesta. El primero que responde se queda con la visita.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 2,
+    "nombre": "Inmobiliaria: consultas",
+    "formula": "Respondé esta consulta en 2 líneas y proponé visita: [consulta]",
+    "malo": "Consulta respondida al otro día",
+    "bueno": "Respuesta en 5 minutos con visita",
+    "porque": "El primero que responde se queda con la visita.",
+    "estilo": "hud",
+    "etiqueta": "CASO",
+    "de": 3,
+    "piel": "#e3b08e",
+    "pelo": "#3a2416",
+    "peinado": "largo",
+    "ropa": "#3a1f4a"
+   }
+  },
+  {
+   "id": "n3",
+   "beat": "leccion",
+   "segundos": 8,
+   "vo": "Tres: un estudio contable. El informe mensual que le llevaba tres horas, Claude se lo deja en borrador en minutos. Él revisa y manda.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 3,
+    "nombre": "Estudio contable: informes",
+    "formula": "Resumí estos movimientos en 5 puntos para mi cliente: [datos]",
+    "malo": "3 horas armando cada informe",
+    "bueno": "Borrador en minutos, él revisa",
+    "porque": "Más clientes con las mismas horas.",
+    "estilo": "particulas",
+    "etiqueta": "CASO",
+    "de": 3,
+    "piel": "#e3b08e",
+    "pelo": "#3a2416",
+    "peinado": "largo",
+    "ropa": "#3a1f4a"
+   }
+  },
+  {
+   "id": "cuenta",
+   "beat": "resultado",
+   "segundos": 8,
+   "vo": "¿Ricos? No. Pero sumá: unas veinte horas por mes la panadería, veinticinco el estudio. Ese es tiempo para vender más.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-resultados",
+    "antes": [
+     [
+      "Pedidos",
+      "1 h por día"
+     ],
+     [
+      "Consultas",
+      "al otro día"
+     ],
+     [
+      "Informes",
+      "3 h cada uno"
+     ]
+    ],
+    "despues": [
+     [
+      "Pedidos",
+      "10 min por día"
+     ],
+     [
+      "Consultas",
+      "5 minutos"
+     ],
+     [
+      "Informes",
+      "30 min cada uno"
+     ]
+    ],
+    "cuenta": [
+     "Panadería: 50 min × 25 días ≈ 20 h",
+     "Estudio: 10 informes × 2,5 h = 25 h"
+    ],
+    "total": "≈ 45 h por mes",
+    "estilo": "vidrio",
+    "piel": "#e3b08e",
+    "pelo": "#3a2416",
+    "peinado": "largo",
+    "ropa": "#3a1f4a"
+   }
+  },
+  {
+   "id": "llave",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Y no tenés que inventar nada: en el Kit Negocio en Marcha ya están estos mensajes armados para tu rubro.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 1,
+    "resultados": [
+     "Pedidos respondidos",
+     "Consultas en 5 minutos",
+     "Informes en borrador"
+    ],
+    "estilo": "vidrio",
+    "piel": "#e3b08e",
+    "pelo": "#3a2416",
+    "peinado": "largo",
+    "ropa": "#3a1f4a"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá REAL y te sumo a la comunidad, donde están los tres flujos. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "REAL",
+    "promesa": "te sumo a la comunidad",
+    "pantallaTexto": "3 flujos reales ✓",
+    "extra": "Primeros 30 de la comunidad: descuento en el Kit",
+    "estilo": "vidrio",
+    "piel": "#e3b08e",
+    "pelo": "#3a2416",
+    "peinado": "largo",
+    "ropa": "#3a1f4a"
+   }
+  }
+ ]
+}

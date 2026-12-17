@@ -1,0 +1,225 @@
+{
+ "id": "u01-codigos",
+ "titulo": "10 códigos secretos de Claude para tu negocio",
+ "grupo": "C",
+ "palabraClave": "CODIGOS",
+ "resaltar": [
+  "Claude",
+  "secretos",
+  "CODIGOS",
+  "Kit",
+  "comunidad",
+  "siete"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 4,
+   "vo": "Diez códigos secretos de Claude para tu negocio. El número siete te cambia cómo cobrás.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-gancho",
+    "modo": "boveda",
+    "frase": "10 códigos secretos de Claude para tu negocio",
+    "resaltar": [
+     "secretos"
+    ],
+    "codigos": [
+     "/preguntame",
+     "/criticá",
+     "/vecino",
+     "/3 versiones",
+     "/objeción",
+     "/3 tonos",
+     "/margen 40%",
+     "/tabla",
+     "/no prometas",
+     "/1 idea x3"
+    ],
+    "estilo": "vidrio"
+   }
+  },
+  {
+   "id": "promesa",
+   "beat": "promesa",
+   "segundos": 3,
+   "vo": "Guardalo, porque los vas a usar hoy.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-promesa",
+    "numero": "10",
+    "que": "códigos para pegar en Claude hoy",
+    "segundos": 60,
+    "estilo": "vidrio"
+   }
+  },
+  {
+   "id": "c1",
+   "beat": "leccion",
+   "segundos": 9,
+   "vo": "Código uno: antes de responder, haceme cinco preguntas. Así te responde a tu medida. Código dos: actuá como mi cliente más exigente y criticá esta oferta. Ves los agujeros antes que tu cliente.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-codigos",
+    "items": [
+     {
+      "codigo": "Antes de responder, haceme 5 preguntas",
+      "para": "Te responde a tu medida, no genérico"
+     },
+     {
+      "codigo": "Actuá como mi cliente más exigente y criticá esta oferta",
+      "para": "Ves los agujeros antes que tu cliente"
+     }
+    ],
+    "desde": 1,
+    "total": 10,
+    "estilo": "vidrio"
+   }
+  },
+  {
+   "id": "c2",
+   "beat": "leccion",
+   "segundos": 9,
+   "vo": "Código tres: escribilo como se lo dirías a un vecino. Chau texto de robot. Código cuatro: dame tres versiones, corta, media y larga. Elegís en vez de reescribir.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-codigos",
+    "items": [
+     {
+      "codigo": "Escribilo como se lo dirías a un vecino",
+      "para": "Textos que no suenan a robot"
+     },
+     {
+      "codigo": "Dame 3 versiones: corta, media y larga",
+      "para": "Elegís en vez de reescribir"
+     }
+    ],
+    "desde": 3,
+    "total": 10,
+    "estilo": "neon"
+   }
+  },
+  {
+   "id": "c3",
+   "beat": "leccion",
+   "segundos": 9,
+   "vo": "Código cinco: ¿qué objeción me va a poner el cliente? Respondémela. Código seis: respondé este WhatsApp en tres tonos, amable, firme y vendedor.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-codigos",
+    "items": [
+     {
+      "codigo": "¿Qué objeción me va a poner el cliente? Respondémela",
+      "para": "Llegás con la respuesta lista"
+     },
+     {
+      "codigo": "Respondé este WhatsApp en 3 tonos: amable, firme y vendedor",
+      "para": "El mensaje justo para cada cliente"
+     }
+    ],
+    "desde": 5,
+    "total": 10,
+    "estilo": "hud"
+   }
+  },
+  {
+   "id": "c4",
+   "beat": "leccion",
+   "segundos": 9,
+   "vo": "Código siete, el que te prometí: calculá mi precio con cuarenta por ciento de margen y decime si estoy perdiendo plata. Código ocho: pasá esto a una tabla con totales.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-codigos",
+    "items": [
+     {
+      "codigo": "Calculá mi precio con 40% de margen y decime si pierdo plata",
+      "para": "Sabés si tu precio te deja ganancia"
+     },
+     {
+      "codigo": "Pasá esto a una tabla con totales",
+      "para": "Pedidos y gastos ordenados en segundos"
+     }
+    ],
+    "desde": 7,
+    "total": 10,
+    "estilo": "particulas"
+   }
+  },
+  {
+   "id": "c5",
+   "beat": "leccion",
+   "segundos": 9,
+   "vo": "Código nueve: revisá que no prometa nada que no pueda cumplir. Y código diez: convertí esta idea en un post, un reel y un WhatsApp.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-codigos",
+    "items": [
+     {
+      "codigo": "Revisá que no prometa nada que no pueda cumplir",
+      "para": "Cero problemas con clientes"
+     },
+     {
+      "codigo": "Convertí esta idea en un post, un reel y un WhatsApp",
+      "para": "Una idea, tres contenidos"
+     }
+    ],
+    "desde": 9,
+    "total": 10,
+    "estilo": "vidrio"
+   }
+  },
+  {
+   "id": "llave",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Ahora, acordarte de los diez cada vez, nadie lo hace. En el Kit Negocio en Marcha ya vienen cargados en cada área: abrís Claude y pedís.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 0,
+    "resultados": [
+     "Los 10 códigos ya cargados",
+     "Uno en cada área",
+     "Abrís y pedís"
+    ],
+    "estilo": "vidrio",
+    "piel": "#c98a64",
+    "pelo": "#1a1a1a",
+    "peinado": "corto",
+    "ropa": "#2b2f45",
+    "barba": true
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá CODIGOS y te sumo a la comunidad, donde está la lista para copiar y pegar. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "CODIGOS",
+    "promesa": "te sumo a la comunidad",
+    "pantallaTexto": "10 códigos ✓",
+    "extra": "Primeros 30 de la comunidad: descuento en el Kit",
+    "estilo": "vidrio",
+    "piel": "#c98a64",
+    "pelo": "#1a1a1a",
+    "peinado": "corto",
+    "ropa": "#2b2f45",
+    "barba": true
+   }
+  }
+ ]
+}

@@ -81,7 +81,7 @@ export const CapaEstilo: React.FC<{estilo: Estilo; f: number}> = ({estilo, f}) =
   return null;
 };
 
-const Escena: React.FC<{estilo?: Estilo; acento?: string; children: React.ReactNode; sacudon?: number; piso?: boolean}> = ({estilo = 'vidrio', acento = NARANJA, children, sacudon = 0, piso}) => {
+export const Escena: React.FC<{estilo?: Estilo; acento?: string; children: React.ReactNode; sacudon?: number; piso?: boolean}> = ({estilo = 'vidrio', acento = NARANJA, children, sacudon = 0, piso}) => {
   const f = useCurrentFrame();
   const sx = sacudon ? (random(`sx${f}`) - 0.5) * sacudon : 0;
   const sy = sacudon ? (random(`sy${f}`) - 0.5) * sacudon : 0;

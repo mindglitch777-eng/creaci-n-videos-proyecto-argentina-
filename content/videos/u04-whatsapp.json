@@ -1,0 +1,187 @@
+{
+ "id": "u04-whatsapp",
+ "titulo": "Claude acaba de hackear las ventas por WhatsApp",
+ "grupo": "A",
+ "palabraClave": "WHATSAPP",
+ "resaltar": [
+  "Claude",
+  "hackear",
+  "WHATSAPP",
+  "Kit",
+  "comunidad",
+  "venta"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 4,
+   "vo": "Claude acaba de hackear las ventas por WhatsApp. Y casi nadie lo usa bien.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-gancho",
+    "modo": "explota",
+    "frase": "Claude acaba de hackear las ventas por WhatsApp",
+    "resaltar": [
+     "hackear"
+    ],
+    "hasta": 63,
+    "estilo": "neon",
+    "piel": "#8d5a3c",
+    "pelo": "#2a1a12",
+    "peinado": "rulos",
+    "ropa": "#3a1f4a"
+   }
+  },
+  {
+   "id": "promesa",
+   "beat": "promesa",
+   "segundos": 3,
+   "vo": "Son tres mensajes. Copialos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-promesa",
+    "numero": "3",
+    "que": "mensajes que convierten un chat en venta",
+    "segundos": 60,
+    "estilo": "neon"
+   }
+  },
+  {
+   "id": "m1",
+   "beat": "leccion",
+   "segundos": 8,
+   "vo": "Mensaje uno, el primero: nunca contestes solo hola. Respondé lo que preguntó y cerrá con una pregunta que avance. Hola Juli, sí, lo tengo en negro, ¿te lo separo para hoy?",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 1,
+    "nombre": "El que responde y avanza",
+    "formula": "Hola [nombre], sí, lo tengo en [opción]. ¿Te lo separo para [cuándo]?",
+    "malo": "Hola! ¿En qué te ayudo?",
+    "bueno": "Hola Juli, sí, en negro. ¿Te lo separo para hoy?",
+    "porque": "Cada mensaje tiene que mover la venta un paso.",
+    "estilo": "neon",
+    "etiqueta": "MENSAJE",
+    "de": 3,
+    "piel": "#8d5a3c",
+    "pelo": "#2a1a12",
+    "peinado": "rulos",
+    "ropa": "#3a1f4a"
+   }
+  },
+  {
+   "id": "m2",
+   "beat": "leccion",
+   "segundos": 8,
+   "vo": "Mensaje dos, cuando pregunta el precio: precio, más lo que incluye, más una opción. Sale veinte mil, incluye envío, y si llevás dos te queda en treinta y cinco.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 2,
+    "nombre": "El del precio",
+    "formula": "Sale [precio], incluye [beneficio]. Si llevás [opción], te queda en [precio 2].",
+    "malo": "$20.000",
+    "bueno": "$20.000 con envío. Si llevás 2, $35.000.",
+    "porque": "El precio solo asusta; con opciones, elige.",
+    "estilo": "hud",
+    "etiqueta": "MENSAJE",
+    "de": 3,
+    "piel": "#8d5a3c",
+    "pelo": "#2a1a12",
+    "peinado": "rulos",
+    "ropa": "#3a1f4a"
+   }
+  },
+  {
+   "id": "m3",
+   "beat": "leccion",
+   "segundos": 8,
+   "vo": "Mensaje tres, el que nadie manda: el seguimiento al día siguiente, con algo nuevo. Juli, me quedan dos en negro, ¿te guardo uno?",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 3,
+    "nombre": "El seguimiento",
+    "formula": "[Nombre], me quedan [cantidad] en [opción]. ¿Te guardo uno?",
+    "malo": "¿Y? ¿Lo vas a llevar?",
+    "bueno": "Juli, me quedan 2 en negro. ¿Te guardo uno?",
+    "porque": "Muchas ventas se cierran recién en el segundo mensaje.",
+    "estilo": "particulas",
+    "etiqueta": "MENSAJE",
+    "de": 3,
+    "piel": "#8d5a3c",
+    "pelo": "#2a1a12",
+    "peinado": "rulos",
+    "ropa": "#3a1f4a"
+   }
+  },
+  {
+   "id": "muro",
+   "beat": "muro",
+   "segundos": 5,
+   "vo": "Ahora, escribir esto bien con sesenta chats por día, a mano, mientras atendés.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-muro",
+    "tarea": "60 chats por día, a mano",
+    "porDia": 6,
+    "dias": 30,
+    "estilo": "neon",
+    "piel": "#8d5a3c",
+    "pelo": "#2a1a12",
+    "peinado": "rulos",
+    "ropa": "#3a1f4a"
+   }
+  },
+  {
+   "id": "llave",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Ahí entra Claude con el Kit Negocio en Marcha: le pegás el chat y te devuelve el mensaje justo, con tu precio y tu tono, en segundos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 0,
+    "resultados": [
+     "Respuesta que avanza",
+     "Precio con opciones",
+     "Seguimiento listo"
+    ],
+    "estilo": "neon",
+    "piel": "#8d5a3c",
+    "pelo": "#2a1a12",
+    "peinado": "rulos",
+    "ropa": "#3a1f4a"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá WHATSAPP y te sumo a la comunidad, donde están los tres mensajes para copiar. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "WHATSAPP",
+    "promesa": "te sumo a la comunidad",
+    "pantallaTexto": "Venta cerrada ✓",
+    "extra": "Primeros 30 de la comunidad: descuento en el Kit",
+    "estilo": "neon",
+    "piel": "#8d5a3c",
+    "pelo": "#2a1a12",
+    "peinado": "rulos",
+    "ropa": "#3a1f4a"
+   }
+  }
+ ]
+}

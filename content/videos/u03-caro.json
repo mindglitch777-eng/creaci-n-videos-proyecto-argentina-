@@ -1,0 +1,244 @@
+{
+ "id": "u03-caro",
+ "titulo": "¿Te parece caro pagar 20 dólares por Claude?",
+ "grupo": "E",
+ "palabraClave": "EQUIPO",
+ "resaltar": [
+  "Claude",
+  "caro",
+  "EQUIPO",
+  "Kit",
+  "comunidad",
+  "borrador"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 4,
+   "vo": "¿Te parece caro pagar veinte dólares por Claude? Mirá esta cuenta.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-gancho",
+    "modo": "sueldos",
+    "frase": "¿Te parece caro pagar 20 dólares por Claude?",
+    "resaltar": [
+     "caro"
+    ],
+    "puestos": [
+     [
+      "Atención al cliente",
+      700000
+     ],
+     [
+      "Vendedor",
+      800000
+     ],
+     [
+      "Community manager",
+      500000
+     ],
+     [
+      "Administración",
+      750000
+     ],
+     [
+      "Ideas y promos",
+      600000
+     ]
+    ],
+    "precio": "USD 20",
+    "estilo": "vidrio"
+   }
+  },
+  {
+   "id": "verdad",
+   "beat": "gancho",
+   "segundos": 4,
+   "vo": "Ojo: Claude no reemplaza a cinco personas. Pero te hace el borrador de cinco trabajos, todos los días.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "No reemplaza a 5 personas. Te hace el borrador de 5 trabajos.",
+    "resaltar": [
+     "borrador"
+    ],
+    "efecto": "sello",
+    "sello": "LA VERDAD",
+    "estilo": "vidrio"
+   }
+  },
+  {
+   "id": "a1",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Área uno, clientes: respondé este mensaje con amabilidad y cerrá con una pregunta. Ningún cliente queda esperando.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 1,
+    "nombre": "Clientes",
+    "formula": "Respondé este mensaje con amabilidad y cerrá con una pregunta: [mensaje]",
+    "malo": "Responder 40 chats a mano",
+    "bueno": "Respuesta lista en segundos",
+    "porque": "Ningún cliente queda esperando.",
+    "estilo": "vidrio",
+    "etiqueta": "ÁREA",
+    "de": 5,
+    "piel": "#f0c8a8",
+    "pelo": "#6a3a1a",
+    "peinado": "rodete",
+    "ropa": "#1f4a5a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "a2",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Área dos, ventas: armá un presupuesto claro con tres opciones. Con opciones, el cliente elige en vez de irse.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 2,
+    "nombre": "Ventas",
+    "formula": "Armá un presupuesto claro con 3 opciones para: [pedido]",
+    "malo": "Presupuesto en Word, 1 hora",
+    "bueno": "3 opciones en 1 minuto",
+    "porque": "Con opciones, el cliente elige en vez de irse.",
+    "estilo": "neon",
+    "etiqueta": "ÁREA",
+    "de": 5,
+    "piel": "#f0c8a8",
+    "pelo": "#6a3a1a",
+    "peinado": "rodete",
+    "ropa": "#1f4a5a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "a3",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Área tres, contenido: dame siete ideas de posts para esta semana. Publicás sin trabarte.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 3,
+    "nombre": "Contenido",
+    "formula": "Dame 7 ideas de posts para esta semana sobre [rubro]",
+    "malo": "Mirar el celular sin ideas",
+    "bueno": "La semana planeada en 2 minutos",
+    "porque": "Publicás todos los días sin trabarte.",
+    "estilo": "hud",
+    "etiqueta": "ÁREA",
+    "de": 5,
+    "piel": "#f0c8a8",
+    "pelo": "#6a3a1a",
+    "peinado": "rodete",
+    "ropa": "#1f4a5a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "a4",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Área cuatro, ideas: dame cinco promos para vender más sin bajar precios. Probás y te quedás con la que vende.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 4,
+    "nombre": "Ideas",
+    "formula": "Dame 5 promos para vender más en [mes] sin bajar precios",
+    "malo": "Repetir la misma promo",
+    "bueno": "5 ideas nuevas para probar",
+    "porque": "Probás rápido y te quedás con la que vende.",
+    "estilo": "particulas",
+    "etiqueta": "ÁREA",
+    "de": 5,
+    "piel": "#f0c8a8",
+    "pelo": "#6a3a1a",
+    "peinado": "rodete",
+    "ropa": "#1f4a5a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "a5",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Área cinco, sistema: pasá mis pedidos de hoy a una tabla con totales. Sabés cuánto vendiste sin calculadora.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 5,
+    "nombre": "Sistema",
+    "formula": "Pasá mis pedidos de hoy a una tabla con totales: [lista]",
+    "malo": "Cuentas en un cuaderno",
+    "bueno": "Tabla con totales al instante",
+    "porque": "Sabés cuánto vendiste sin calculadora.",
+    "estilo": "iso",
+    "etiqueta": "ÁREA",
+    "de": 5,
+    "piel": "#f0c8a8",
+    "pelo": "#6a3a1a",
+    "peinado": "rodete",
+    "ropa": "#1f4a5a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "llave",
+   "beat": "solucion",
+   "segundos": 8,
+   "vo": "Esas cinco áreas son el Kit Negocio en Marcha: cinco proyectos de Claude ya armados. Veinte dólares de Claude más el Kit, y tenés el borrador de cinco trabajos todos los días.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 2,
+    "resultados": [
+     "5 áreas ya armadas",
+     "Borradores en segundos",
+     "Vos solo revisás"
+    ],
+    "estilo": "vidrio",
+    "piel": "#f0c8a8",
+    "pelo": "#6a3a1a",
+    "peinado": "rodete",
+    "ropa": "#1f4a5a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá EQUIPO y te sumo a la comunidad, donde están los cinco prompts. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "EQUIPO",
+    "promesa": "te sumo a la comunidad",
+    "pantallaTexto": "5 áreas listas ✓",
+    "extra": "Primeros 30 de la comunidad: descuento en el Kit",
+    "estilo": "vidrio",
+    "piel": "#f0c8a8",
+    "pelo": "#6a3a1a",
+    "peinado": "rodete",
+    "ropa": "#1f4a5a",
+    "anteojos": true
+   }
+  }
+ ]
+}
