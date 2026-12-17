@@ -1,0 +1,168 @@
+{
+ "id": "k01-mato-la-compu",
+ "titulo": "Claude acaba de matar a la computadora",
+ "grupo": "E",
+ "palabraClave": "CELULAR",
+ "resaltar": [
+  "Claude",
+  "celular",
+  "YouTube",
+  "Kit",
+  "CELULAR",
+  "computadora."
+ ],
+ "estilo": "pro",
+ "subtitulosAbajo": 900,
+ "tramos": [
+  {
+   "id": "gancho",
+   "beat": "gancho",
+   "segundos": 4,
+   "vo": "Claude acaba de matar a la computadora.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "mata"
+   }
+  },
+  {
+   "id": "vistas",
+   "beat": "problema",
+   "segundos": 5,
+   "vo": "Dos millones ochocientas mil vistas en YouTube… hechas solo con el celular.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "contador"
+   }
+  },
+  {
+   "id": "prueba",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Son mis canales. Uno lo hice en menos de dos meses. El otro explotó en una semana.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "polaroids"
+   }
+  },
+  {
+   "id": "sinpc",
+   "beat": "problema",
+   "segundos": 5,
+   "vo": "Todos te dicen que necesitás una computadora para esto. Yo no tengo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "sinpc"
+   }
+  },
+  {
+   "id": "orden",
+   "beat": "solucion",
+   "segundos": 4,
+   "vo": "Desde el celular le doy una orden a Claude.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "flujo",
+    "paso": 0
+   }
+  },
+  {
+   "id": "r1",
+   "beat": "solucion",
+   "segundos": 3,
+   "vo": "Un robot investiga qué se está haciendo viral.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "flujo",
+    "paso": 1
+   }
+  },
+  {
+   "id": "r2",
+   "beat": "solucion",
+   "segundos": 3,
+   "vo": "Otro escribe el guion.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "flujo",
+    "paso": 2
+   }
+  },
+  {
+   "id": "r3",
+   "beat": "solucion",
+   "segundos": 3,
+   "vo": "Otro le pone la voz.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "flujo",
+    "paso": 3
+   }
+  },
+  {
+   "id": "r4",
+   "beat": "solucion",
+   "segundos": 3,
+   "vo": "Y otro anima el video entero.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "flujo",
+    "paso": 4
+   }
+  },
+  {
+   "id": "yt",
+   "beat": "solucion",
+   "segundos": 4,
+   "vo": "Yo solo reviso y lo subo a YouTube.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "flujo",
+    "paso": 5
+   }
+  },
+  {
+   "id": "kit",
+   "beat": "revelacion",
+   "segundos": 6,
+   "vo": "Todo lo que aprendí armando esto lo metí en el Kit Negocio en Marcha, para que lo uses en tu negocio desde el celular.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "kit"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá CELULAR y te sumo a la comunidad. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "CELULAR"
+   }
+  }
+ ]
+}
