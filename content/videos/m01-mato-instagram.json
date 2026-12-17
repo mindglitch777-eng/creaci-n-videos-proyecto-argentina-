@@ -1,0 +1,114 @@
+{
+ "id": "m01-mato-instagram",
+ "titulo": "Claude acaba de matar a Instagram",
+ "grupo": "C",
+ "palabraClave": "IDEAS",
+ "resaltar": [
+  "Claude",
+  "Instagram",
+  "treinta",
+  "Kit",
+  "IDEAS",
+  "mes"
+ ],
+ "estilo": "pro",
+ "subtitulosAbajo": 900,
+ "tramos": [
+  {
+   "id": "gancho",
+   "beat": "gancho",
+   "segundos": 4,
+   "vo": "Claude acaba de matar a Instagram… como lo usabas hasta hoy.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "insta",
+    "modo": "mata"
+   }
+  },
+  {
+   "id": "scroll",
+   "beat": "problema",
+   "segundos": 5,
+   "vo": "Tres horas por día scrolleando para ver qué carajo publicar.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "insta",
+    "modo": "scroll"
+   }
+  },
+  {
+   "id": "rubro",
+   "beat": "solucion",
+   "segundos": 4,
+   "vo": "Ahora le decís a Claude qué negocio tenés…",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "insta",
+    "modo": "rubro"
+   }
+  },
+  {
+   "id": "ideas",
+   "beat": "solucion",
+   "segundos": 4,
+   "vo": "y te tira treinta ideas de reels en diez segundos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "insta",
+    "modo": "ideas"
+   }
+  },
+  {
+   "id": "guion",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Elegís una y te escribe el guion, toma por toma.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "insta",
+    "modo": "guion"
+   }
+  },
+  {
+   "id": "tarde",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Grabás todo en una tarde… y tenés el mes resuelto.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "insta",
+    "modo": "tarde"
+   }
+  },
+  {
+   "id": "kit",
+   "beat": "revelacion",
+   "segundos": 6,
+   "vo": "Y los prompts para hacerlo ya vienen listos en el Kit Negocio en Marcha.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "kit"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá IDEAS y te sumo a la comunidad. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "IDEAS"
+   }
+  }
+ ]
+}
