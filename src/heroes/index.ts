@@ -10,6 +10,7 @@ import {Avalancha, Cartero, Detective, Fotografo, Montania, Remate} from './dial
 import {Carrera, Compartir} from './carrera';
 import {ArmaEquipo, CaeClaudio, Carpeta, EmpleadoMuestra, TicketSueldos} from './equipo';
 import {CajaHistoria} from './caja2';
+import {WAsesinato, WVelorio, WGiro, WMedianoche, WTsunami, WPegar, WArma, WEnviar, WArena, WDormir, WKit, WComunidad} from './funeral';
 import {ProCodigos} from './pro6';
 import {ProGancho} from './pro6';
 import {ProTiempo} from './pro5';
@@ -121,6 +122,18 @@ export const heroes: Record<string, React.FC<any>> = {
   'ticket-sueldos': TicketSueldos,
   carpeta: Carpeta,
   'caja-historia': CajaHistoria,
+  'w-asesinato': WAsesinato,
+  'w-velorio': WVelorio,
+  'w-giro': WGiro,
+  'w-medianoche': WMedianoche,
+  'w-tsunami': WTsunami,
+  'w-pegar': WPegar,
+  'w-arma': WArma,
+  'w-enviar': WEnviar,
+  'w-arena': WArena,
+  'w-dormir': WDormir,
+  'w-kit': WKit,
+  'w-comunidad': WComunidad,
   'pro-codigos': ProCodigos,
   'pro-gancho': ProGancho,
   'pro-tiempo': ProTiempo,
