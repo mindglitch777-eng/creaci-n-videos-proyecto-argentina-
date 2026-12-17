@@ -1,0 +1,26 @@
+# Videos de Claude en Acción — reglas para Claude
+
+## ESTÁNDAR DE ANIMACIÓN: estilo CINE (aprobado por el usuario 17/12/2026, para TODOS los videos de ahora en adelante)
+Referencia: `src/cine/r01v2.tsx` (composición `r01-ranking-ias-v2`) y el kit `src/cine/base.tsx`. Guía completa: `docs/animacion-pro.md`.
+
+Cada video nuevo se arma así (no con `src/heroes/*` ni con el Video.tsx viejo):
+1. **Un mundo continuo + cámara**: una sola escena (tablero, escritorio, chat, mapa…) por la que la cámara viaja; desenfoque de movimiento con `FiltroMovimiento`; temblor (`temblor`) en cada golpe.
+2. **Morph, no fundido**: cada elemento se transforma en el siguiente (fila → tarjeta → fila, ficha → caja → corona). Dejar fantasma (borde punteado) del estado inicial. Escalonar (stagger).
+3. **Literal, frase por frase**: lo que dice la voz pasa en pantalla, sincronizado a la palabra (`W('palabra', 'tramo')` sobre `public/voz/<id>/timeline.json`).
+4. **Tipografía editorial**: `F.pesada` (Archivo Black) + `F.serif` itálica (Instrument Serif) para números y acentos. Gancho = tipografía gigante con máscara.
+5. **Paleta `C`**: negro cálido, tinta crema, naranja de marca; rojo/verde solo para veredictos. `Grano` (grano + viñeta) siempre.
+6. **Sonido en cada golpe**: `PistaSfx` con `public/sfx/*.wav` (whoosh, golpe, pop, tic, riser, flash, ding, tecla, sub; se regeneran con `python3 tts/sfx_cine.py`).
+7. **Subtítulos cinéticos** `Subs` (1-3 palabras, palabra clave en naranja), debajo de la zona de acción (top ≈ 1290).
+8. **PROHIBIDO** (delata IA): glow en todo, degradé violeta-azul, nebulosas/estrellas, personajes SVG de caricatura, tres capas de texto al mismo tiempo, todo entrando a la vez, fundidos de imagen a imagen.
+9. Cada video con su propio mundo y sus propias escenas: copiar la ESTRUCTURA de r01v2, nunca reusar las mismas escenas (no plantilla).
+10. Antes de entregar: render borrador `--scale=0.4`, hoja de contacto de cuadros, revisar que nada se corte ni se tape; recién después render final.
+
+Siguen valiendo: nombrar a Claude desde el seg 1, resultado antes que proceso, Kit Negocio en Marcha como revelación, español argentino, no inventar métricas ni prometer plata.
+
+## Skills incluidas en `.claude/skills` (gratis)
+- `remotion-best-practices` y `remotion-*`: skills oficiales de Remotion.
+- `mg-*`: Motion Graphics Skill Pack de Charlie Hills (MIT, github.com/charlie947/motion-graphics-skills). Usar `mg-motion-effects` (16 recetas: chart morph, masked type, spring stack, glass focus, flowing paths…) como recetario para escenas; adaptarlas a Remotion (todo calculado desde el cuadro, sin HTML aparte).
+
+## Render en la nube
+`npx remotion render src/index.ts <id> out/<id>.mp4 --browser-executable=/opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell --concurrency=4`
+Luego comprimir a `borradores/<id>.mp4` (crf 23) y pasar el link raw de GitHub (el usuario solo tiene celular).
