@@ -1,0 +1,151 @@
+{
+ "id": "r01-ranking-ias",
+ "titulo": "Rankeé las 7 IAs para tu negocio",
+ "grupo": "B",
+ "palabraClave": "RANKING",
+ "resaltar": [
+  "ChatGPT",
+  "quinto.",
+  "Claude",
+  "Kit",
+  "RANKING",
+  "comunidad"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "gancho",
+   "beat": "gancho",
+   "segundos": 4,
+   "vo": "Rankeé las siete IAs para tu negocio… y ChatGPT quedó quinto.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "rank-gancho",
+    "frase": "Rankeé las 7 IAs para tu negocio… y ChatGPT quedó quinto."
+   }
+  },
+  {
+   "id": "p7",
+   "beat": "desarrollo",
+   "segundos": 4,
+   "vo": "Séptimo: Meta IA. Está adentro de tu WhatsApp… pero se queda corta.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "rank-puesto",
+    "puesto": 7,
+    "frase": "7° Meta AI: está en tu WhatsApp… pero se queda corta.",
+    "resaltar": [
+     "corta."
+    ]
+   }
+  },
+  {
+   "id": "p6",
+   "beat": "desarrollo",
+   "segundos": 4,
+   "vo": "Sexto: Copilot. Bárbaro si vivís en Excel. Tu kiosco no vive en Excel.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "rank-puesto",
+    "puesto": 6,
+    "frase": "6° Copilot: bárbaro si vivís en Excel.",
+    "resaltar": [
+     "Excel."
+    ]
+   }
+  },
+  {
+   "id": "p5",
+   "beat": "desarrollo",
+   "segundos": 5,
+   "vo": "Quinto: ChatGPT. Es el más famoso… pero famoso no es lo mismo que el mejor para tu negocio.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "rank-puesto",
+    "puesto": 5,
+    "frase": "5° ChatGPT: famoso no es lo mismo que mejor.",
+    "resaltar": [
+     "famoso",
+     "mejor."
+    ]
+   }
+  },
+  {
+   "id": "p4",
+   "beat": "desarrollo",
+   "segundos": 4,
+   "vo": "Cuarto: Perplexity. Te busca precios de proveedores y te muestra la fuente.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "rank-puesto",
+    "puesto": 4,
+    "frase": "4° Perplexity: precios de proveedores con fuente.",
+    "resaltar": [
+     "fuente."
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "beat": "desarrollo",
+   "segundos": 4,
+   "vo": "Tercero: Gemini. Si tu negocio vive en Google, con Gmail y Maps, anda bien.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "rank-puesto",
+    "puesto": 3,
+    "frase": "3° Gemini: si tu negocio vive en Google.",
+    "resaltar": [
+     "Google."
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "beat": "desarrollo",
+   "segundos": 4,
+   "vo": "Segundo: Claude solo. Escribe como una persona y entiende lo que le pedís.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "rank-puesto",
+    "puesto": 2,
+    "frase": "2° Claude solo: escribe como una persona.",
+    "resaltar": [
+     "Claude",
+     "persona."
+    ]
+   }
+  },
+  {
+   "id": "p1",
+   "beat": "revelacion",
+   "segundos": 6,
+   "vo": "Y primero: Claude con el Kit Negocio en Marcha. Ya viene armado para clientes, ventas y contenido de tu negocio.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "rank-primero",
+    "frase": "1° Claude + Kit Negocio en Marcha"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá RANKING y te sumo a la comunidad. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "RANKING"
+   }
+  }
+ ]
+}

@@ -12,6 +12,7 @@ import {ArmaEquipo, CaeClaudio, Carpeta, EmpleadoMuestra, TicketSueldos} from '.
 import {CajaHistoria} from './caja2';
 import {WAsesinato, WVelorio, WGiro, WMedianoche, WTsunami, WPegar, WArma, WEnviar, WArena, WDormir, WKit, WComunidad} from './funeral';
 import {ProCodigos} from './pro6';
+import {RankGancho, RankPuesto, RankPrimero} from './ranking';
 import {ProGancho} from './pro6';
 import {ProTiempo} from './pro5';
 import {ProPromesa, ProFormula, ProMuro} from './pro4';
@@ -54,6 +55,10 @@ import {AgendaHolo, AntesDespues, CierreCTA, Embudo, Fabrica, GiroSello, GolpeNu
 
 // Escenas héroe a medida. En el JSON: {"tipo": "heroe", "heroe": "reloj-24h", ...props}
 export const heroes: Record<string, React.FC<any>> = {
+  // ranking de IAs (heroes/ranking.tsx)
+  'rank-gancho': RankGancho,
+  'rank-puesto': RankPuesto,
+  'rank-primero': RankPrimero,
   'reloj-24h': RelojCuentaRegresiva,
   // estilo futurista (heroes/futuro.tsx)
   'golpe-nucleo': GolpeNucleo,
