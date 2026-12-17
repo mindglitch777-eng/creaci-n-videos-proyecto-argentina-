@@ -14,6 +14,7 @@ import {WAsesinato, WVelorio, WGiro, WMedianoche, WTsunami, WPegar, WArma, WEnvi
 import {ProCodigos} from './pro6';
 import {RankGancho, RankPuesto, RankPrimero} from './ranking';
 import {SplitIG} from './split';
+import {CodGancho, CodItem} from './codigos';
 import {ProGancho} from './pro6';
 import {ProTiempo} from './pro5';
 import {ProPromesa, ProFormula, ProMuro} from './pro4';
@@ -61,6 +62,8 @@ export const heroes: Record<string, React.FC<any>> = {
   'rank-puesto': RankPuesto,
   'rank-primero': RankPrimero,
   'split-ig': SplitIG,
+  'cod-gancho': CodGancho,
+  'cod-item': CodItem,
   'reloj-24h': RelojCuentaRegresiva,
   // estilo futurista (heroes/futuro.tsx)
   'golpe-nucleo': GolpeNucleo,
