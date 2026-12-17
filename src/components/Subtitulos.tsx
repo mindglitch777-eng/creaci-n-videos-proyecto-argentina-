@@ -7,7 +7,7 @@ import {theme} from '../theme';
 const limpiar = (w: string) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 
 // Subtítulos palabra por palabra (estilo TikTok). La palabra que suena se agranda y las de `resaltar` van en acento.
-export const Subtitulos: React.FC<{captions: Caption[]; resaltar: string[]; acento?: string}> = ({captions, resaltar, acento = theme.color.acento}) => {
+export const Subtitulos: React.FC<{captions: Caption[]; resaltar: string[]; acento?: string; abajo?: number}> = ({captions, resaltar, acento = theme.color.acento, abajo}) => {
   const {fps} = useVideoConfig();
   const {pages} = useMemo(() => createTikTokStyleCaptions({captions, combineTokensWithinMilliseconds: 900}), [captions]);
   const set = useMemo(() => new Set(resaltar.map(limpiar)), [resaltar]);
@@ -21,7 +21,7 @@ export const Subtitulos: React.FC<{captions: Caption[]; resaltar: string[]; acen
         if (hasta <= desde) return null;
         return (
           <Sequence key={i} from={desde} durationInFrames={hasta - desde} layout="none">
-            <Pagina page={page} set={set} acento={acento} />
+            <Pagina page={page} set={set} acento={acento} abajo={abajo} />
           </Sequence>
         );
       })}
@@ -29,13 +29,13 @@ export const Subtitulos: React.FC<{captions: Caption[]; resaltar: string[]; acen
   );
 };
 
-const Pagina: React.FC<{page: ReturnType<typeof createTikTokStyleCaptions>['pages'][number]; set: Set<string>; acento: string}> = ({page, set, acento}) => {
+const Pagina: React.FC<{page: ReturnType<typeof createTikTokStyleCaptions>['pages'][number]; set: Set<string>; acento: string; abajo?: number}> = ({page, set, acento, abajo}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const ahoraMs = page.startMs + (frame / fps) * 1000;
   const entrada = pop(frame, fps, 0, 260);
   return (
-    <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: theme.seguro.abajo + 40}}>
+    <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: abajo ?? theme.seguro.abajo + 40}}>
       <div style={{transform: `scale(${0.85 + 0.15 * entrada})`, fontFamily: theme.fuente, fontWeight: 900, fontSize: 84, textTransform: 'uppercase', textAlign: 'center', maxWidth: 940, lineHeight: 1.1, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', columnGap: 38, letterSpacing: -2, WebkitTextStroke: '10px #000', paintOrder: 'stroke fill'}}>
         {page.tokens.map((t, i) => {
           const activa = t.fromMs <= ahoraMs && t.toMs > ahoraMs;
