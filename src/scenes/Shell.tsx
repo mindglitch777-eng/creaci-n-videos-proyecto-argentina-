@@ -12,7 +12,7 @@ export const Shell: React.FC<{children: React.ReactNode; entrada?: Entrada; enTe
   const {fps} = useVideoConfig();
   const p = entrada === 'ninguna' || entrada === 'fija' ? 1 : pop(frame, fps, 0, 160);
   const salida = entrada === 'fija' ? 0 : interpolate(frame, [duracion - 5, duracion], [0, 1], clamp);
-  const camara = entrada === 'fija' ? 1 : 1 + frame * 0.0006; // zoom lento continuo
+  const camara = entrada === 'fija' ? 1 : 1 + Math.min(frame * 0.0006, 0.06); // zoom lento continuo, con tope
 
   let t = '';
   let filtro = '';
