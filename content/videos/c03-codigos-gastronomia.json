@@ -1,0 +1,252 @@
+{
+ "id": "c03-codigos-gastronomia",
+ "titulo": "10 códigos de claude para tu restaurante",
+ "grupo": "B",
+ "palabraClave": "RESTO",
+ "resaltar": [
+  "Claude",
+  "Kit",
+  "RESTO",
+  "diez"
+ ],
+ "estilo": "pro",
+ "subtitulosAbajo": 900,
+ "tramos": [
+  {
+   "id": "gancho",
+   "beat": "gancho",
+   "segundos": 4,
+   "vo": "Diez códigos de Claude para tu restaurante o cafetería. Guardalo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-gancho",
+    "titulo": "10 CÓDIGOS DE CLAUDE PARA TU RESTAURANTE"
+   }
+  },
+  {
+   "id": "c1",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Uno: barra carta. Te reescribe la carta para que den ganas de pedir.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 1,
+    "codigo": "/carta",
+    "icono": "📜",
+    "titulo": "CARTA QUE VENDE",
+    "resultado": [
+     "Milanesa napolitana → \"La que pide",
+     "  todo el barrio, con papas al horno\"",
+     "✓ Descripciones que dan hambre"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Dos: barra costo. Le pasás la receta y te calcula cuánto te cuesta el plato.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 2,
+    "codigo": "/costo",
+    "icono": "🧮",
+    "titulo": "COSTO DEL PLATO",
+    "resultado": [
+     "Ingredientes + gramos que le pasás",
+     "Costo: $3.900 · Precio: $11.500",
+     "✓ Margen a la vista"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Tres: barra reserva. Te contesta las reservas con tu tono.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 3,
+    "codigo": "/reserva",
+    "icono": "📅",
+    "titulo": "RESPUESTA A RESERVAS",
+    "resultado": [
+     "\"¿Hay lugar para 8 el sábado?\"",
+     "Respuesta + seña + horario",
+     "✓ Con tu tono"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Cuatro: barra reseña. Te contesta las reseñas malas sin pelear.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 4,
+    "codigo": "/reseña",
+    "icono": "⭐",
+    "titulo": "RESPUESTA A RESEÑA",
+    "resultado": [
+     "★★☆☆☆ \"Tardó la comida\"",
+     "Disculpa + qué cambiaste",
+     "✓ Sin pelear"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Cinco: barra promo. Te arma la promo de los días flojos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 5,
+    "codigo": "/promo",
+    "icono": "🎉",
+    "titulo": "PROMO DEL DÍA",
+    "resultado": [
+     "\"Martes de pastas 2x1",
+     "  de 20 a 22\"",
+     "✓ Texto + historia"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Seis: barra proveedor. Con tu stock te arma el pedido al proveedor.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 6,
+    "codigo": "/proveedor",
+    "icono": "📦",
+    "titulo": "PEDIDO AL PROVEEDOR",
+    "resultado": [
+     "Stock que le pasás → lista de compra",
+     "Mensaje listo para mandar",
+     "✓ Nada se te olvida"
+    ]
+   }
+  },
+  {
+   "id": "c7",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Siete: barra turno. Te arma los turnos del equipo y el mensaje al grupo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 7,
+    "codigo": "/turno",
+    "icono": "👨‍🍳",
+    "titulo": "TURNOS DEL EQUIPO",
+    "resultado": [
+     "Lun-Vie: Ana mañana, Leo noche",
+     "Finde: refuerzo de 2",
+     "✓ Mensaje al grupo"
+    ]
+   }
+  },
+  {
+   "id": "c8",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Ocho: barra reel. Te escribe el guion del reel de tu plato estrella.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 8,
+    "codigo": "/reel",
+    "icono": "🎬",
+    "titulo": "REEL DEL PLATO",
+    "resultado": [
+     "Gancho: \"El plato que más sale\"",
+     "Toma de la sartén en cámara lenta",
+     "✓ Guion completo"
+    ]
+   }
+  },
+  {
+   "id": "c9",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Nueve: barra delivery. Te escribe los textos para las apps de delivery.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 9,
+    "codigo": "/delivery",
+    "icono": "🛵",
+    "titulo": "TEXTO PARA APPS",
+    "resultado": [
+     "Nombre + descripción para PedidosYa",
+     "Fotos sugeridas por plato",
+     "✓ Listo para cargar"
+    ]
+   }
+  },
+  {
+   "id": "c10",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Y diez: barra cierre. Le pasás el mes y te dice qué sacar de la carta.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 10,
+    "codigo": "/cierre",
+    "icono": "📊",
+    "titulo": "CIERRE DEL MES",
+    "resultado": [
+     "Ventas que le pasás por día",
+     "Plato estrella y plato que no sale",
+     "✓ Qué sacar de la carta"
+    ]
+   }
+  },
+  {
+   "id": "kit",
+   "beat": "revelacion",
+   "segundos": 5,
+   "vo": "Los diez ya vienen cargados en el Kit Negocio en Marcha.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "kit"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá RESTO y te sumo a la comunidad. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "RESTO"
+   }
+  }
+ ]
+}
