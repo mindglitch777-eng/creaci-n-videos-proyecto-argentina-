@@ -69,7 +69,7 @@ export const Video: React.FC<VideoProps> = ({data, timeline}) => {
           </Sequence>
         );
       })}
-      {data.subtitulos && <Subtitulos captions={captions} resaltar={[data.palabraClave, ...data.resaltar]} acento={acento} />}
+      {data.subtitulos && <Subtitulos captions={captions} resaltar={[data.palabraClave, ...data.resaltar]} acento={acento} abajo={data.subtitulosAbajo} />}
       <BarraProgreso acento={acento} />
       {timeline?.audio && <Audio src={staticFile(timeline.audio)} />}
     </AbsoluteFill>

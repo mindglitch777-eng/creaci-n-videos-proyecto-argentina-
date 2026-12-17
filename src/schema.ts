@@ -25,6 +25,7 @@ export const videoSchema = z.object({
   resaltar: z.array(z.string()).default([]), // palabras que se pintan con el acento en subtítulos
   acento: z.string().optional(),
   subtitulos: z.boolean().default(true),
+  subtitulosAbajo: z.number().optional(), // distancia del subtítulo al borde inferior (px); por defecto la zona segura
   estilo: z.enum(['sobrio', 'futurista', 'pro']).default('sobrio'), // futurista: fondo espacial, HUD, destellos y glitch en cada corte
   tramos: z.array(tramoSchema).min(1),
 });

@@ -37,6 +37,7 @@ import u03 from '../content/videos/u03-caro.json';
 import u04 from '../content/videos/u04-whatsapp.json';
 import u05 from '../content/videos/u05-mes.json';
 import u06 from '../content/videos/u06-siete.json';
+import s01 from '../content/videos/s01-instagram-split.json';
 import r01 from '../content/videos/r01-ranking-ias.json';
 import w01 from '../content/videos/w01-whatsapp-murio.json';
 import n01 from '../content/videos/n01-navidad-mensajes.json';
@@ -69,5 +70,5 @@ import a3v2 from '../content/videos/a3-peluqueria-24h-v2.json';
 import a3v4 from '../content/videos/a3-peluqueria-24h-v4.json';
 
 // Cada guion nuevo: agregá el import y sumalo a la lista. Aparece solo en Remotion Studio.
-export const videos = [r01, w01, u06, u05, u04, u03, u02, u01, t03, t02, t01, q17b, q13b, q10b, q03b, q24, q20, q17, q13, q10, q07, q03, q02, q01, p01, n15, n14, n13, n12, n11, n10, n09, n08, n07, n06, n05, n04, n03, n02, n01, v19, v18, v16, v15, v10, v08, v06, v05, v02, v04, v09, v17, v07, v14, v11, v13, v03, m4, m3, m2, m1, a5, a4, c1, a3v4, a3v2, a3] as unknown as VideoData[];
+export const videos = [s01, r01, w01, u06, u05, u04, u03, u02, u01, t03, t02, t01, q17b, q13b, q10b, q03b, q24, q20, q17, q13, q10, q07, q03, q02, q01, p01, n15, n14, n13, n12, n11, n10, n09, n08, n07, n06, n05, n04, n03, n02, n01, v19, v18, v16, v15, v10, v08, v06, v05, v02, v04, v09, v17, v07, v14, v11, v13, v03, m4, m3, m2, m1, a5, a4, c1, a3v4, a3v2, a3] as unknown as VideoData[];
 export const catalogoEstilos = catalogo as unknown as VideoData;

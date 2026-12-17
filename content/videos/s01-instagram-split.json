@@ -1,0 +1,113 @@
+{
+ "id": "s01-instagram-split",
+ "titulo": "Claude ahora maneja tu Instagram",
+ "grupo": "C",
+ "palabraClave": "INSTAGRAM",
+ "resaltar": [
+  "Claude",
+  "Instagram",
+  "Kit",
+  "INSTAGRAM",
+  "publicar."
+ ],
+ "estilo": "pro",
+ "subtitulosAbajo": 900,
+ "tramos": [
+  {
+   "id": "gancho",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "Claude ahora maneja el Instagram de tu negocio.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "split-ig",
+    "modo": "conecta"
+   }
+  },
+  {
+   "id": "semana",
+   "beat": "solucion",
+   "segundos": 4,
+   "vo": "Le contás qué vendés… y te arma los reels de toda la semana.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "split-ig",
+    "modo": "semana"
+   }
+  },
+  {
+   "id": "texto",
+   "beat": "solucion",
+   "segundos": 4,
+   "vo": "Te escribe el texto de cada posteo, con el gancho arriba.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "split-ig",
+    "modo": "texto"
+   }
+  },
+  {
+   "id": "comentarios",
+   "beat": "solucion",
+   "segundos": 4,
+   "vo": "Te contesta los comentarios con la misma onda que vos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "split-ig",
+    "modo": "comentarios"
+   }
+  },
+  {
+   "id": "hora",
+   "beat": "solucion",
+   "segundos": 3,
+   "vo": "Y te dice a qué hora publicar.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "split-ig",
+    "modo": "hora"
+   }
+  },
+  {
+   "id": "aprobar",
+   "beat": "giro",
+   "segundos": 4,
+   "vo": "Vos solo revisás… y apretás publicar.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "split-ig",
+    "modo": "aprobar"
+   }
+  },
+  {
+   "id": "kit",
+   "beat": "revelacion",
+   "segundos": 5,
+   "vo": "Y todo eso ya viene armado en el Kit Negocio en Marcha.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "split-ig",
+    "modo": "kit"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá INSTAGRAM y te sumo a la comunidad. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "INSTAGRAM"
+   }
+  }
+ ]
+}

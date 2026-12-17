@@ -13,6 +13,7 @@ import {CajaHistoria} from './caja2';
 import {WAsesinato, WVelorio, WGiro, WMedianoche, WTsunami, WPegar, WArma, WEnviar, WArena, WDormir, WKit, WComunidad} from './funeral';
 import {ProCodigos} from './pro6';
 import {RankGancho, RankPuesto, RankPrimero} from './ranking';
+import {SplitIG} from './split';
 import {ProGancho} from './pro6';
 import {ProTiempo} from './pro5';
 import {ProPromesa, ProFormula, ProMuro} from './pro4';
@@ -59,6 +60,7 @@ export const heroes: Record<string, React.FC<any>> = {
   'rank-gancho': RankGancho,
   'rank-puesto': RankPuesto,
   'rank-primero': RankPrimero,
+  'split-ig': SplitIG,
   'reloj-24h': RelojCuentaRegresiva,
   // estilo futurista (heroes/futuro.tsx)
   'golpe-nucleo': GolpeNucleo,
