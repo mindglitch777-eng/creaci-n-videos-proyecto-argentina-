@@ -1,0 +1,264 @@
+{
+ "id": "c01-diez-codigos",
+ "titulo": "10 códigos para que Claude te maneje el negocio",
+ "grupo": "B",
+ "palabraClave": "CODIGOS",
+ "resaltar": [
+  "Claude",
+  "Kit",
+  "CODIGOS",
+  "Diez",
+  "códigos"
+ ],
+ "estilo": "pro",
+ "subtitulosAbajo": 900,
+ "tramos": [
+  {
+   "id": "gancho",
+   "beat": "gancho",
+   "segundos": 4,
+   "vo": "Diez códigos para que Claude te maneje el negocio. Guardalo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-gancho",
+    "titulo": "10 CÓDIGOS PARA QUE CLAUDE TE MANEJE EL NEGOCIO"
+   }
+  },
+  {
+   "id": "c1",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Uno: barra presupuesto. Le pasás el trabajo y te arma el presupuesto listo para mandar.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 1,
+    "codigo": "/presupuesto",
+    "icono": "🧾",
+    "titulo": "PRESUPUESTO EN 10 SEG",
+    "resultado": [
+     "Pintura living 4x5 m",
+     "Mano de obra: $180.000",
+     "Materiales: $95.000",
+     "✓ Listo para mandar por WhatsApp"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Dos: barra respondé. Pegás el mensaje del cliente y te escribe la respuesta con tu tono.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 2,
+    "codigo": "/respondé",
+    "icono": "💬",
+    "titulo": "RESPUESTA A CLIENTE",
+    "resultado": [
+     "Cliente: \"¿hacen envíos?\"",
+     "Claude: \"¡Sí! A todo zona sur,",
+     "  sale hoy si pedís antes de las 14\"",
+     "✓ Con tu tono, sin sonar a robot"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Tres: barra reel. Te da el guion de un reel con gancho, escenas y cierre.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 3,
+    "codigo": "/reel",
+    "icono": "🎬",
+    "titulo": "GUION DE REEL",
+    "resultado": [
+     "Gancho: \"Nadie te dice esto...\"",
+     "Escena 1: mostrás el antes",
+     "Escena 2: el después",
+     "✓ CTA: comentá PRECIO"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Cuatro: barra precio. Le das tus costos y te calcula a cuánto vender.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 4,
+    "codigo": "/precio",
+    "icono": "💲",
+    "titulo": "PRECIO JUSTO",
+    "resultado": [
+     "Costo: $4.200 · Competencia: $7.900",
+     "Margen buscado: 45%",
+     "Precio sugerido: $7.600",
+     "✓ Te explica por qué"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Cinco: barra reseña. Te contesta hasta la reseña más mala sin pelearte.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 5,
+    "codigo": "/reseña",
+    "icono": "⭐",
+    "titulo": "RESPUESTA A RESEÑA",
+    "resultado": [
+     "★☆☆☆☆ \"Tardaron mucho\"",
+     "\"Tenés razón, Laura. Ya cambiamos",
+     "  el horario de entregas...\"",
+     "✓ Sin pelearte, sin perder clientes"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Seis: barra promo. Te arma la promo del finde con el texto y la historia.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 6,
+    "codigo": "/promo",
+    "icono": "🎉",
+    "titulo": "PROMO DEL FINDE",
+    "resultado": [
+     "\"2x1 en medialunas",
+     "  sábado y domingo hasta las 11\"",
+     "Texto + historia + mensaje",
+     "✓ Listo para publicar"
+    ]
+   }
+  },
+  {
+   "id": "c7",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Siete: barra turnos. Le pegás tus turnos y te los ordena con el recordatorio escrito.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 7,
+    "codigo": "/turnos",
+    "icono": "📅",
+    "titulo": "AGENDA ORDENADA",
+    "resultado": [
+     "Lun 10:00 · Ana — corte",
+     "Lun 11:30 · Pedro — barba",
+     "Mar 9:00 · libre",
+     "✓ Recordatorio escrito para cada uno"
+    ]
+   }
+  },
+  {
+   "id": "c8",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Ocho: barra cobrar. Te escribe el mensaje para cobrar sin quedar mal.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 8,
+    "codigo": "/cobrar",
+    "icono": "💸",
+    "titulo": "MENSAJE PARA COBRAR",
+    "resultado": [
+     "\"Hola Marcos, te paso el saldo",
+     "  de la factura 0032: $56.000.",
+     "  Alias: tu.negocio\"",
+     "✓ Firme pero amable"
+    ]
+   }
+  },
+  {
+   "id": "c9",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Nueve: barra proveedor. Le pasás dos listas y te dice cuál te conviene.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 9,
+    "codigo": "/proveedor",
+    "icono": "📦",
+    "titulo": "COMPARAR PROVEEDORES",
+    "resultado": [
+     "Prov. A: $3.100 · entrega 5 días",
+     "Prov. B: $3.400 · entrega 24 h",
+     "Te conviene: B (no frenás ventas)",
+     "✓ Con la cuenta a la vista"
+    ]
+   }
+  },
+  {
+   "id": "c10",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Y diez: barra resumen. Le pasás tus ventas y te dice qué hacer la semana que viene.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 10,
+    "codigo": "/resumen",
+    "icono": "📊",
+    "titulo": "RESUMEN DE LA SEMANA",
+    "resultado": [
+     "Ventas: 142 · Ticket prom.: $8.300",
+     "Lo que más salió: combo desayuno",
+     "Para mejorar: martes flojo",
+     "✓ 1 decisión para la semana"
+    ]
+   }
+  },
+  {
+   "id": "kit",
+   "beat": "revelacion",
+   "segundos": 5,
+   "vo": "Los diez ya vienen cargados en el Kit Negocio en Marcha: los usás en un minuto.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "split-ig",
+    "modo": "kit",
+    "fijo": true
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá CODIGOS y te sumo a la comunidad. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "CODIGOS"
+   }
+  }
+ ]
+}
