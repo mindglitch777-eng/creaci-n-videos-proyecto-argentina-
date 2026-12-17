@@ -1,0 +1,272 @@
+{
+ "id": "t02-autos",
+ "titulo": "El cliente que no volvió le compró a otro",
+ "grupo": "A",
+ "palabraClave": "AUTO",
+ "resaltar": [
+  "Claude",
+  "otro.",
+  "AUTO",
+  "Kit",
+  "comunidad"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "El cliente que no volvió le compró a otro.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "El cliente que no volvió le compró a otro.",
+    "resaltar": [
+     "otro."
+    ],
+    "efecto": "caida",
+    "objeto": "🚗",
+    "estilo": "neon"
+   }
+  },
+  {
+   "id": "promesa",
+   "beat": "promesa",
+   "segundos": 3,
+   "vo": "Te enseño los tres pasos para que la consulta termine en una prueba de manejo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-promesa",
+    "numero": "3",
+    "que": "pasos para que la consulta termine en venta",
+    "segundos": 60,
+    "estilo": "neon"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "Mirá esta agencia de usados: cuarenta y cinco consultas por semana, y casi nadie vuelve.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "timeline": false,
+    "estilo": "neon",
+    "pov": "POV: 45 consultas y nadie vuelve",
+    "contador": "CONSULTAS PERDIDAS",
+    "hasta": 45,
+    "unidad": "",
+    "objeto": "🔑",
+    "expresion": "enojado",
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#4a2a1a",
+    "barba": true
+   }
+  },
+  {
+   "id": "p1",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Paso uno: una ficha que vende con datos. No: impecable, vendo ya. Sí: dos mil diecinueve, sesenta y dos mil kilómetros, service al día, único dueño. Lo concreto da confianza.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 1,
+    "nombre": "La ficha que vende",
+    "formula": "[Año] · [km] · [estado real] · [historial]",
+    "malo": "Impecable, vendo ya",
+    "bueno": "2019 · 62.000 km · service al día · único dueño",
+    "porque": "Lo concreto da confianza.",
+    "estilo": "neon",
+    "etiqueta": "PASO",
+    "de": 3,
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#4a2a1a",
+    "barba": true
+   }
+  },
+  {
+   "id": "p2",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Paso dos: nunca respondas con un no. Si ese auto se vendió, ofrecé tres parecidos en su presupuesto. La consulta sigue viva.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 2,
+    "nombre": "Nunca un no",
+    "formula": "Ese se vendió, pero tengo [A], [B] y [C] en tu presupuesto.",
+    "malo": "Ese ya se vendió",
+    "bueno": "Se vendió, pero tengo 3 parecidos en tu presupuesto",
+    "porque": "La consulta sigue viva.",
+    "estilo": "neon",
+    "etiqueta": "PASO",
+    "de": 3,
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#4a2a1a",
+    "barba": true
+   }
+  },
+  {
+   "id": "p3",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Paso tres: volvé con un motivo. No: ¿seguís interesado? Sí: Juan, al Corolla que viste le hicimos el service, ¿venís a probarlo? Un motivo nuevo reabre la charla.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 3,
+    "nombre": "Volvé con un motivo",
+    "formula": "[Nombre], al [auto] le hicimos [novedad]. ¿Venís a probarlo?",
+    "malo": "¿Seguís interesado?",
+    "bueno": "Juan, al Corolla le hicimos el service. ¿Venís a probarlo?",
+    "porque": "Un motivo nuevo reabre la charla.",
+    "estilo": "neon",
+    "etiqueta": "PASO",
+    "de": 3,
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#4a2a1a",
+    "barba": true
+   }
+  },
+  {
+   "id": "muro",
+   "beat": "muro",
+   "segundos": 5,
+   "vo": "Ahora, escribir fichas, respuestas y seguimientos para cada auto y cada consulta, todos los días.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-muro",
+    "tarea": "Fichas, respuestas y seguimientos",
+    "porDia": 8,
+    "dias": 30,
+    "estilo": "neon",
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#4a2a1a",
+    "barba": true
+   }
+  },
+  {
+   "id": "llave",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Ahí entra Claude con el Kit Negocio en Marcha. Te arma la ficha, la respuesta con opciones y el seguimiento, en segundos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 1,
+    "resultados": [
+     "Fichas que venden",
+     "Respuesta con 3 opciones",
+     "Seguimiento con motivo"
+    ],
+    "estilo": "neon",
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#4a2a1a",
+    "barba": true
+   }
+  },
+  {
+   "id": "tiempo",
+   "beat": "resultado",
+   "segundos": 18,
+   "vo": "Mirá lo que cambia. Día uno: cuarenta y cinco consultas perdidas. Semana dos: vuelven las pruebas de manejo y sale un auto. Mes uno: dos autos más por mes. Mes tres: si cada auto deja un millón y medio, son nueve millones acumulados.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-tiempo",
+    "estilo": "neon",
+    "cuenta": "2 autos más por mes × $1.500.000 de ganancia aprox. × 3 meses",
+    "etapas": [
+     {
+      "t": "DÍA 1",
+      "plata": 0,
+      "chats": 45,
+      "agenda": 0.15,
+      "horas": 0,
+      "nota": "45 consultas, casi nadie vuelve",
+      "expresion": "enojado",
+      "salida": "21:00"
+     },
+     {
+      "t": "SEMANA 2",
+      "plata": 1500000,
+      "chats": 9,
+      "agenda": 0.4,
+      "horas": 3,
+      "nota": "Vuelven las pruebas de manejo: 1 auto vendido",
+      "expresion": "concentrado",
+      "salida": "20:00"
+     },
+     {
+      "t": "MES 1",
+      "plata": 3000000,
+      "chats": 2,
+      "agenda": 0.65,
+      "horas": 6,
+      "nota": "2 autos más por mes",
+      "expresion": "sorpresa",
+      "salida": "19:00"
+     },
+     {
+      "t": "MES 3",
+      "plata": 9000000,
+      "chats": 0,
+      "agenda": 0.85,
+      "horas": 8,
+      "nota": "6 autos extra en 3 meses",
+      "expresion": "feliz",
+      "salida": "18:30"
+     }
+    ],
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#4a2a1a",
+    "barba": true
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá AUTO y te sumo a la comunidad, donde están las fichas y los mensajes. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "AUTO",
+    "promesa": "te sumo a la comunidad",
+    "pantallaTexto": "Prueba de manejo ✓",
+    "extra": "Primeros 30 de la comunidad: descuento en el Kit",
+    "estilo": "neon",
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#4a2a1a",
+    "barba": true
+   }
+  }
+ ]
+}

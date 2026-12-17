@@ -1,0 +1,266 @@
+{
+ "id": "t01-inmobiliaria",
+ "titulo": "Estás perdiendo ventas millonarias por contestar tarde",
+ "grupo": "A",
+ "palabraClave": "CASA",
+ "resaltar": [
+  "Claude",
+  "millonarias",
+  "CASA",
+  "Kit",
+  "comunidad"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "Estás perdiendo ventas millonarias por contestar tarde.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "Estás perdiendo ventas millonarias por contestar tarde.",
+    "resaltar": [
+     "millonarias"
+    ],
+    "efecto": "cronometro",
+    "objeto": "⏱️",
+    "estilo": "vidrio"
+   }
+  },
+  {
+   "id": "promesa",
+   "beat": "promesa",
+   "segundos": 3,
+   "vo": "Te enseño los tres pasos para que no se te escape otra operación.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-promesa",
+    "numero": "3",
+    "que": "pasos para no perder otra operación",
+    "segundos": 60,
+    "estilo": "vidrio"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "Mirá esta inmobiliaria: cuarenta consultas por semana, y la mitad se enfría sin respuesta.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "timeline": false,
+    "estilo": "vidrio",
+    "pov": "POV: 37 consultas sin responder",
+    "contador": "CONSULTAS FRÍAS",
+    "hasta": 37,
+    "unidad": "",
+    "objeto": "🏠",
+    "expresion": "cansado",
+    "piel": "#e3b08e",
+    "pelo": "#3a2416",
+    "peinado": "largo",
+    "ropa": "#2b2f45"
+   }
+  },
+  {
+   "id": "p1",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Paso uno: respondé en cinco minutos, con una pregunta concreta. No: hola, ¿qué necesitás? Sí: hola Laura, está disponible, ¿lo ves el jueves a las seis? El primero que responde se queda con la visita.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 1,
+    "nombre": "Respondé en 5 minutos",
+    "formula": "Hola [nombre], está disponible. ¿Lo ves el [día y hora]?",
+    "malo": "Hola, ¿qué necesitás?",
+    "bueno": "Hola Laura, está disponible. ¿Lo ves el jueves 18 h?",
+    "porque": "El primero que responde se queda con la visita.",
+    "estilo": "vidrio",
+    "etiqueta": "PASO",
+    "de": 3,
+    "piel": "#e3b08e",
+    "pelo": "#3a2416",
+    "peinado": "largo",
+    "ropa": "#2b2f45"
+   }
+  },
+  {
+   "id": "p2",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Paso dos: tres preguntas que filtran. ¿Compra o alquila? ¿Contado o crédito? ¿Para cuándo? En un minuto sabés si es un comprador real.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 2,
+    "nombre": "Filtrá en 1 minuto",
+    "formula": "¿[Compra o alquila]? ¿[Contado o crédito]? ¿[Para cuándo]?",
+    "malo": "Contame qué buscás",
+    "bueno": "¿Contado o crédito? ¿Para cuándo te mudás?",
+    "porque": "Sabés en 1 minuto si es comprador real.",
+    "estilo": "vidrio",
+    "etiqueta": "PASO",
+    "de": 3,
+    "piel": "#e3b08e",
+    "pelo": "#3a2416",
+    "peinado": "largo",
+    "ropa": "#2b2f45"
+   }
+  },
+  {
+   "id": "p3",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Paso tres: seguimiento a los dos días, con algo nuevo. No: ¿y, qué decidiste? Sí: Laura, entró uno parecido en Palermo, ¿te lo mando? Volvés con una novedad, no con presión.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 3,
+    "nombre": "Volvé con algo nuevo",
+    "formula": "[Nombre], entró uno parecido en [zona]. ¿Te lo mando?",
+    "malo": "¿Y? ¿Qué decidiste?",
+    "bueno": "Laura, entró uno parecido en Palermo. ¿Te lo mando?",
+    "porque": "Volvés con una novedad, no con presión.",
+    "estilo": "vidrio",
+    "etiqueta": "PASO",
+    "de": 3,
+    "piel": "#e3b08e",
+    "pelo": "#3a2416",
+    "peinado": "largo",
+    "ropa": "#2b2f45"
+   }
+  },
+  {
+   "id": "muro",
+   "beat": "muro",
+   "segundos": 5,
+   "vo": "Ahora, hacer esto con cuarenta consultas por semana, a mano, entre visita y visita.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-muro",
+    "tarea": "40 consultas por semana, a mano",
+    "porDia": 6,
+    "dias": 30,
+    "estilo": "vidrio",
+    "piel": "#e3b08e",
+    "pelo": "#3a2416",
+    "peinado": "largo",
+    "ropa": "#2b2f45"
+   }
+  },
+  {
+   "id": "llave",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Ahí entra Claude con el Kit Negocio en Marcha. Te escribe cada respuesta, cada filtro y cada seguimiento, en segundos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 1,
+    "resultados": [
+     "Respuesta en 5 minutos",
+     "Filtro de compradores",
+     "Seguimientos listos"
+    ],
+    "estilo": "vidrio",
+    "piel": "#e3b08e",
+    "pelo": "#3a2416",
+    "peinado": "largo",
+    "ropa": "#2b2f45"
+   }
+  },
+  {
+   "id": "tiempo",
+   "beat": "resultado",
+   "segundos": 18,
+   "vo": "Mirá lo que cambia. Día uno: treinta y siete consultas frías. Semana uno: responde en minutos. Mes uno: tres consultas que daba por perdidas vuelven a escribir. Mes tres: una operación extra. Si es un departamento de cien mil dólares, son tres mil dólares de comisión.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-tiempo",
+    "estilo": "vidrio",
+    "moneda": "USD ",
+    "etiquetaPlata": "COMISIÓN EXTRA (LA CUENTA)",
+    "cuenta": "1 operación extra en 3 meses × USD 100.000 × 3 % de comisión",
+    "etapas": [
+     {
+      "t": "DÍA 1",
+      "plata": 0,
+      "chats": 37,
+      "agenda": 0.2,
+      "horas": 0,
+      "nota": "37 consultas sin responder",
+      "expresion": "cansado",
+      "salida": "22:00"
+     },
+     {
+      "t": "SEMANA 1",
+      "plata": 0,
+      "chats": 6,
+      "agenda": 0.45,
+      "horas": 4,
+      "nota": "Responde en 5 minutos, no en 2 días",
+      "expresion": "concentrado",
+      "salida": "20:00"
+     },
+     {
+      "t": "MES 1",
+      "plata": 0,
+      "chats": 1,
+      "agenda": 0.7,
+      "horas": 8,
+      "nota": "3 consultas frías vuelven a escribir",
+      "expresion": "sorpresa",
+      "salida": "19:00"
+     },
+     {
+      "t": "MES 3",
+      "plata": 3000,
+      "chats": 0,
+      "agenda": 0.9,
+      "horas": 10,
+      "nota": "1 operación extra cerrada",
+      "expresion": "feliz",
+      "salida": "18:00"
+     }
+    ],
+    "piel": "#e3b08e",
+    "pelo": "#3a2416",
+    "peinado": "largo",
+    "ropa": "#2b2f45"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá CASA y te sumo a la comunidad, donde están los mensajes y la guía. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "CASA",
+    "promesa": "te sumo a la comunidad",
+    "pantallaTexto": "Visita agendada ✓",
+    "extra": "Primeros 30 de la comunidad: descuento en el Kit",
+    "estilo": "vidrio",
+    "piel": "#e3b08e",
+    "pelo": "#3a2416",
+    "peinado": "largo",
+    "ropa": "#2b2f45"
+   }
+  }
+ ]
+}
