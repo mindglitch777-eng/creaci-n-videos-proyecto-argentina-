@@ -1,0 +1,177 @@
+{
+ "id": "u05-mes",
+ "titulo": "Un mes de contenido en 1 minuto con Claude",
+ "grupo": "C",
+ "palabraClave": "MES",
+ "resaltar": [
+  "Claude",
+  "minuto",
+  "MES",
+  "Kit",
+  "comunidad",
+  "30"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 4,
+   "vo": "Le pedí a Claude un mes de contenido para una pizzería. Tardó un minuto.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "Un mes de contenido. 1 minuto. 💀",
+    "resaltar": [
+     "minuto."
+    ],
+    "efecto": "cronometro",
+    "estilo": "vidrio"
+   }
+  },
+  {
+   "id": "muro",
+   "beat": "resultado",
+   "segundos": 5,
+   "vo": "Treinta posts, con idea, texto y llamada a la acción. Te muestro el pedido exacto.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-gancho",
+    "modo": "boveda",
+    "frase": "30 posts listos para publicar",
+    "resaltar": [
+     "30"
+    ],
+    "codigos": [
+     "Lun · reel masa madre",
+     "Mar · foto promo 2x1",
+     "Mié · detrás de escena",
+     "Jue · encuesta sabores",
+     "Vie · reel horno",
+     "Sáb · cliente feliz",
+     "Dom · combo familiar",
+     "Lun · tip de pizza",
+     "Mar · sorteo",
+     "Mié · el pizzero"
+    ],
+    "estilo": "vidrio"
+   }
+  },
+  {
+   "id": "q1",
+   "beat": "leccion",
+   "segundos": 8,
+   "vo": "Parte uno: decile quién sos. Sos el community manager de una pizzería de barrio en Rosario, que vende por WhatsApp. Sin esto, te da contenido genérico.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 1,
+    "nombre": "Quién sos",
+    "formula": "Sos el community manager de [negocio] en [ciudad], que vende por [canal].",
+    "malo": "Hacé posts para mi pizzería",
+    "bueno": "Pizzería de barrio en Rosario, vende por WhatsApp",
+    "porque": "Sin contexto, te da contenido genérico.",
+    "estilo": "vidrio",
+    "etiqueta": "PARTE",
+    "de": 3,
+    "piel": "#e3b08e",
+    "pelo": "#1a1a1a",
+    "peinado": "largo",
+    "ropa": "#4a2a1a"
+   }
+  },
+  {
+   "id": "q2",
+   "beat": "leccion",
+   "segundos": 8,
+   "vo": "Parte dos: cuánto y en qué formato. Treinta ideas en una tabla: día, tipo de post, idea y texto. Mitad reels, mitad fotos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 2,
+    "nombre": "Cuánto y cómo",
+    "formula": "Dame [30] ideas en una tabla: día, formato, idea y texto. [Mitad reels].",
+    "malo": "Dame ideas",
+    "bueno": "30 ideas en tabla: día, formato, idea, texto",
+    "porque": "La tabla te deja el mes ordenado de una.",
+    "estilo": "hud",
+    "etiqueta": "PARTE",
+    "de": 3,
+    "piel": "#e3b08e",
+    "pelo": "#1a1a1a",
+    "peinado": "largo",
+    "ropa": "#4a2a1a"
+   }
+  },
+  {
+   "id": "q3",
+   "beat": "leccion",
+   "segundos": 8,
+   "vo": "Parte tres: el tono y el final. Hablá como en el barrio, y cerrá cada post con una acción: pedí por WhatsApp, etiquetá a quien invitás.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 3,
+    "nombre": "Tono y final",
+    "formula": "Tono [de barrio]. Cerrá cada post con [pedí por WhatsApp].",
+    "malo": "Que suene profesional",
+    "bueno": "Tono de barrio, cierre: pedí por WhatsApp",
+    "porque": "Un post sin acción es un post que no vende.",
+    "estilo": "particulas",
+    "etiqueta": "PARTE",
+    "de": 3,
+    "piel": "#e3b08e",
+    "pelo": "#1a1a1a",
+    "peinado": "largo",
+    "ropa": "#4a2a1a"
+   }
+  },
+  {
+   "id": "llave",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "En el Kit Negocio en Marcha este pedido ya viene armado en el área de Contenido: cambiás tu rubro y tenés el mes.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 3,
+    "resultados": [
+     "El pedido ya armado",
+     "Cambiás tu rubro",
+     "El mes listo"
+    ],
+    "estilo": "vidrio",
+    "piel": "#e3b08e",
+    "pelo": "#1a1a1a",
+    "peinado": "largo",
+    "ropa": "#4a2a1a"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá MES y te sumo a la comunidad, donde está el pedido completo para copiar. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "MES",
+    "promesa": "te sumo a la comunidad",
+    "pantallaTexto": "30 posts ✓",
+    "extra": "Primeros 30 de la comunidad: descuento en el Kit",
+    "estilo": "vidrio",
+    "piel": "#e3b08e",
+    "pelo": "#1a1a1a",
+    "peinado": "largo",
+    "ropa": "#4a2a1a"
+   }
+  }
+ ]
+}
