@@ -1,0 +1,104 @@
+{
+ "id": "h01-configura-hoy",
+ "titulo": "3 cosas que tenés que configurar en Claude hoy",
+ "grupo": "B",
+ "palabraClave": "CONFIG",
+ "resaltar": [
+  "Claude",
+  "tres",
+  "HOY",
+  "Kit",
+  "CONFIG",
+  "Uno:",
+  "Dos:",
+  "Tres:"
+ ],
+ "estilo": "pro",
+ "subtitulosAbajo": 900,
+ "tramos": [
+  {
+   "id": "gancho",
+   "beat": "gancho",
+   "segundos": 4,
+   "vo": "Si usás Claude para tu negocio, configurá estas tres cosas hoy.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cfg",
+    "modo": "gancho"
+   }
+  },
+  {
+   "id": "uno",
+   "beat": "solucion",
+   "segundos": 6,
+   "vo": "Uno: tus preferencias. Le contás qué negocio tenés y cómo hablás… y deja de contestarte como un robot.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cfg",
+    "modo": "preferencias"
+   }
+  },
+  {
+   "id": "dos",
+   "beat": "solucion",
+   "segundos": 6,
+   "vo": "Dos: un proyecto con tus precios y tu catálogo. Así te responde con tus datos, no inventando.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cfg",
+    "modo": "proyecto"
+   }
+  },
+  {
+   "id": "tres",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Tres: la memoria. Se acuerda de tus clientes y de lo que ya hablaron.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cfg",
+    "modo": "memoria"
+   }
+  },
+  {
+   "id": "resultado",
+   "beat": "revelacion",
+   "segundos": 5,
+   "vo": "Es la diferencia entre un Claude de fábrica… y uno que trabaja para tu negocio.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cfg",
+    "modo": "resultado"
+   }
+  },
+  {
+   "id": "kit",
+   "beat": "revelacion",
+   "segundos": 5,
+   "vo": "En el Kit Negocio en Marcha te lo dejo armado para cinco áreas.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "kit"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá CONFIG y te sumo a la comunidad. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "CONFIG"
+   }
+  }
+ ]
+}
