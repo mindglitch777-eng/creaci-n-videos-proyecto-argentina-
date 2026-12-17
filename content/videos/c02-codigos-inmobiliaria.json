@@ -1,0 +1,252 @@
+{
+ "id": "c02-codigos-inmobiliaria",
+ "titulo": "10 códigos de claude para inmobiliarias",
+ "grupo": "B",
+ "palabraClave": "INMO",
+ "resaltar": [
+  "Claude",
+  "Kit",
+  "INMO",
+  "diez"
+ ],
+ "estilo": "pro",
+ "subtitulosAbajo": 900,
+ "tramos": [
+  {
+   "id": "gancho",
+   "beat": "gancho",
+   "segundos": 4,
+   "vo": "Diez códigos de Claude que toda inmobiliaria tendría que usar. Guardalo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-gancho",
+    "titulo": "10 CÓDIGOS DE CLAUDE PARA INMOBILIARIAS"
+   }
+  },
+  {
+   "id": "c1",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Uno: barra ficha. Le pasás los datos y te escribe la ficha que vende.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 1,
+    "codigo": "/ficha",
+    "icono": "🏠",
+    "titulo": "FICHA DE PROPIEDAD",
+    "resultado": [
+     "3 amb. Palermo · 68 m² · balcón",
+     "Título + descripción vendedora",
+     "Lista para Zonaprop ✓"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Dos: barra consulta. Te contesta la consulta y propone horarios de visita.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 2,
+    "codigo": "/consulta",
+    "icono": "💬",
+    "titulo": "RESPUESTA A CONSULTA",
+    "resultado": [
+     "\"¿Sigue disponible? ¿Acepta mascotas?\"",
+     "Respuesta + 3 horarios de visita",
+     "✓ Sin dejarlo en visto"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Tres: barra filtro. Te da las preguntas para saber si el interesado va en serio.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 3,
+    "codigo": "/filtro",
+    "icono": "🔎",
+    "titulo": "FILTRAR AL INTERESADO",
+    "resultado": [
+     "¿Presupuesto? ¿Crédito? ¿Cuándo se muda?",
+     "3 preguntas antes de la visita",
+     "✓ No perdés tardes"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Cuatro: barra visita. Te ordena las visitas y te escribe los recordatorios.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 4,
+    "codigo": "/visita",
+    "icono": "📅",
+    "titulo": "AGENDA DE VISITAS",
+    "resultado": [
+     "Sáb 10:00 · Martín · Palermo",
+     "Sáb 11:30 · Laura · Belgrano",
+     "✓ Recordatorio escrito"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Cinco: barra tasar. Con los comparables que le pasás, te arma el argumento para el dueño.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 5,
+    "codigo": "/tasar",
+    "icono": "📐",
+    "titulo": "ARGUMENTO DE TASACIÓN",
+    "resultado": [
+     "Comparables de la zona que le pasás",
+     "Rango sugerido explicado",
+     "✓ Para hablar con el dueño"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Seis: barra seguimiento. Te escribe el seguimiento después de la visita.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 6,
+    "codigo": "/seguimiento",
+    "icono": "🔁",
+    "titulo": "SEGUIMIENTO",
+    "resultado": [
+     "Día 2: \"¿Qué te pareció?\"",
+     "Día 7: nueva opción parecida",
+     "✓ Sin sonar pesado"
+    ]
+   }
+  },
+  {
+   "id": "c7",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Siete: barra reel. Te arma el guion del reel de cada propiedad.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 7,
+    "codigo": "/reel",
+    "icono": "🎬",
+    "titulo": "REEL DE LA PROPIEDAD",
+    "resultado": [
+     "Gancho: \"Este balcón no es normal\"",
+     "Recorrido en 5 tomas",
+     "✓ Texto + CTA"
+    ]
+   }
+  },
+  {
+   "id": "c8",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Ocho: barra contrato. Te resume el contrato en lenguaje simple para el cliente.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 8,
+    "codigo": "/contrato",
+    "icono": "📄",
+    "titulo": "RESUMEN DE CONTRATO",
+    "resultado": [
+     "Plazo · ajuste · garantía",
+     "En lenguaje simple para el cliente",
+     "✓ Revisalo con tu abogado"
+    ]
+   }
+  },
+  {
+   "id": "c9",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Nueve: barra dueño. Te escribe el mensaje para captar propiedades.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 9,
+    "codigo": "/dueño",
+    "icono": "🤝",
+    "titulo": "CAPTAR AL DUEÑO",
+    "resultado": [
+     "\"Vi que publicás solo hace 3 meses…\"",
+     "Mensaje con tu propuesta",
+     "✓ Para captar exclusivas"
+    ]
+   }
+  },
+  {
+   "id": "c10",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Y diez: barra semana. Le pasás tu semana y te dice dónde está la plata.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cod-item",
+    "n": 10,
+    "codigo": "/semana",
+    "icono": "📊",
+    "titulo": "RESUMEN DE LA SEMANA",
+    "resultado": [
+     "Consultas: 48 · Visitas: 9",
+     "Lo que más preguntan: cochera",
+     "✓ 1 acción para la semana"
+    ]
+   }
+  },
+  {
+   "id": "kit",
+   "beat": "revelacion",
+   "segundos": 5,
+   "vo": "Los diez ya vienen cargados en el Kit Negocio en Marcha.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "kit"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá INMO y te sumo a la comunidad. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "INMO"
+   }
+  }
+ ]
+}
