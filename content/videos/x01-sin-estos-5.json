@@ -1,0 +1,116 @@
+{
+ "id": "x01-sin-estos-5",
+ "titulo": "No uses Claude sin estos 5 proyectos",
+ "grupo": "B",
+ "palabraClave": "CINCO",
+ "resaltar": [
+  "Claude",
+  "cinco",
+  "Kit",
+  "CINCO",
+  "Clientes.",
+  "Ventas.",
+  "Contenido.",
+  "Números.",
+  "Equipo."
+ ],
+ "estilo": "pro",
+ "subtitulosAbajo": 900,
+ "tramos": [
+  {
+   "id": "gancho",
+   "beat": "gancho",
+   "segundos": 4,
+   "vo": "No uses Claude para tu negocio sin estos cinco proyectos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cart-gancho"
+   }
+  },
+  {
+   "id": "p1",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Uno: Clientes. Le pegás lo que te preguntan y te da la respuesta lista, con tu tono.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cart-item",
+    "n": 1
+   }
+  },
+  {
+   "id": "p2",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Dos: Ventas. Te arma el presupuesto, el seguimiento y el mensaje para cerrar.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cart-item",
+    "n": 2
+   }
+  },
+  {
+   "id": "p3",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Tres: Contenido. Ideas, guiones y textos para toda la semana.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cart-item",
+    "n": 3
+   }
+  },
+  {
+   "id": "p4",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Cuatro: Números. Le pasás tus ventas y te dice qué subir y qué cortar.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cart-item",
+    "n": 4
+   }
+  },
+  {
+   "id": "p5",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "Cinco: Equipo. Manual, tareas y mensajes para tu gente.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cart-item",
+    "n": 5
+   }
+  },
+  {
+   "id": "kit",
+   "beat": "revelacion",
+   "segundos": 5,
+   "vo": "Los cinco ya vienen armados en el Kit Negocio en Marcha.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cel",
+    "modo": "kit"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá CINCO y te sumo a la comunidad. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "CINCO"
+   }
+  }
+ ]
+}
