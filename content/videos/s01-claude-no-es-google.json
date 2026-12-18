@@ -1,0 +1,11 @@
+{"id": "s01-claude-no-es-google", "estilo": "stick-figure", "tramos": [
+ {"id": "gancho", "vo": "Casi todos usan Claude como si fuera Google. Y después dicen que no sirve."},
+ {"id": "tito", "vo": "Mirá a Tito. Tiene un kiosco, y le escribe: dame ideas para vender más."},
+ {"id": "manual", "vo": "Claude le tira diez ideas de manual. Ninguna sirve para su kiosco."},
+ {"id": "pero", "vo": "Pero el problema no es Claude. Es que Claude no sabe nada de Tito."},
+ {"id": "nosabe", "vo": "No sabe qué vende, a qué hora se le llena, ni quiénes son sus clientes."},
+ {"id": "rosa", "vo": "Rosa, la del kiosco de enfrente, le cargó todo eso una sola vez, en un Proyecto de Claude."},
+ {"id": "medida", "vo": "Y ahora cada respuesta sale a medida: el cartel, la promo, y el mensaje de WhatsApp."},
+ {"id": "kit", "vo": "Eso trae el Kit Negocio en Marcha: cinco proyectos ya armados. Vos solo completás tus datos."},
+ {"id": "cta", "vo": "Comentá KIT, y te sumo a la comunidad."}
+]}

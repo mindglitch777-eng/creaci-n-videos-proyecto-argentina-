@@ -1,0 +1,9 @@
+{"id": "g01-mision-kiosco", "estilo": "ps2", "tramos": [
+ {"id": "gancho", "vo": "Doña Rosa tiene cinco estrellas de búsqueda."},
+ {"id": "clientes", "vo": "Y no la busca la policía. La buscan los clientes."},
+ {"id": "antes", "vo": "Hace un mes, su kiosco era un nivel vacío."},
+ {"id": "claude", "vo": "Hasta que desbloqueó un copiloto: Claude."},
+ {"id": "kit", "vo": "Con el Kit Negocio en Marcha, le armó las promos, los carteles y los mensajes en un minuto."},
+ {"id": "mision", "vo": "Misión cumplida."},
+ {"id": "cta", "vo": "Comentá KIT, y desbloqueá el tuyo."}
+]}
