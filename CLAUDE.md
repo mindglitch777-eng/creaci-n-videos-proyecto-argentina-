@@ -25,7 +25,8 @@ Siguen valiendo: nombrar a Claude desde el seg 1, resultado antes que proceso, K
 `npx remotion render src/index.ts <id> out/<id>.mp4 --browser-executable=/opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell --concurrency=4`
 Luego comprimir a `borradores/<id>.mp4` (crf 23) y pasar el link raw de GitHub (el usuario solo tiene celular).
 
-## Estilos en prueba (18/12/2026): stick figure y PS2
+## Estilos aprobados para la matriz (18/12/2026): stick figure y PS2, junto al CINE
+Reparto: **stick** = explicativos (errores, mitos, códigos); **PS2** = historias de negocio (1-2 por semana, render 3D lento); **cine** = datos, rankings, comparaciones. Rotar los tres.
 Skills de terceros (MIT, github.com/artemnovitckii/claude-animation-skills) vendorizadas en `.claude/skills/stick-figure`, `.claude/skills/ps2` y `.claude/kit`. No usan Remotion: renderizan HTML (canvas / three.js) con Playwright o HyperFrames.
 - **Stick figure** (`estilos/s01-stick`): reel = `web/shots.js` (una escena por frase), `web/env2.js` (kiosco, robot Claude propio, Kit), `web/words.js` (tiempos por palabra). Render: `node .claude/skills/stick-figure/engine/tools/render.js segments ...` con `CHROME=/opt/pw-browsers/chromium-*/chrome-linux64/chrome` y `NODE_PATH` global. Sonido: `audio.py`.
 - **PS2** (`estilos/g01-ps2`): escena propia `scene.js` sobre el kit de `ps2/template.html` (HUD propio: estrellas, radar, títulos dorados; sin logos ni nombres de juegos reales). `build_k.py` renderiza con HyperFrames; el video final se arma con ffmpeg (`armar.sh`).
