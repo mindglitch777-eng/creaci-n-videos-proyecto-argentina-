@@ -1,0 +1,34 @@
+{
+ "id": "o04-te-escribe-primero",
+ "estilo": "cine",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Claude ahora te escribe primero. Antes de que te levantes."
+  },
+  {
+   "id": "ideas",
+   "vo": "A las siete de la mañana te manda tres ideas de videos con lo que pegó ayer en tu tema."
+  },
+  {
+   "id": "compe",
+   "vo": "Revisa a tu competencia y te avisa cuando a alguno le explota un video."
+  },
+  {
+   "id": "comentarios",
+   "vo": "Lee tus comentarios y te dice qué te está pidiendo la gente."
+  },
+  {
+   "id": "pregunta",
+   "vo": "Y antes de publicar cualquier cosa, te pregunta."
+  },
+  {
+   "id": "remate",
+   "vo": "No es un chat. Es un empleado que llega antes que vos."
+  },
+  {
+   "id": "cta",
+   "vo": "En la comunidad te paso las tareas listas para copiar. Comentá MAÑANA y te sumo."
+  }
+ ]
+}

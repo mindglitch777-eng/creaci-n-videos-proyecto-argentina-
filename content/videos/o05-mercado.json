@@ -1,0 +1,34 @@
+{
+ "id": "o05-mercado",
+ "estilo": "cine",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Claude ya analiza la bolsa por vos. Pero nadie te cuenta esto."
+  },
+  {
+   "id": "lee",
+   "vo": "Le pasás una empresa, y en un minuto lee los balances, las noticias y lo que dicen los analistas."
+  },
+  {
+   "id": "riesgo",
+   "vo": "Te arma una tabla con los riesgos que vos no ibas a ver."
+  },
+  {
+   "id": "alerta",
+   "vo": "Y te avisa si algo cambia mientras trabajás."
+  },
+  {
+   "id": "pero",
+   "vo": "Lo que no hace: no adivina el futuro. Y la plata la ponés vos."
+  },
+  {
+   "id": "remate",
+   "vo": "La ventaja no es que Claude invierta por vos. Es que decidas con toda la información."
+  },
+  {
+   "id": "cta",
+   "vo": "En la comunidad te paso los prompts de análisis. Comentá MERCADO y te sumo."
+  }
+ ]
+}

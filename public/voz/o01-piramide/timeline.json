@@ -1,0 +1,699 @@
+{
+ "audio": "voz/o01-piramide/voz.wav",
+ "motor": "gemini",
+ "voz": "Charon",
+ "modelo": "gemini-3.8-flash-tts",
+ "tramos": [
+  {
+   "id": "gancho",
+   "inicioMs": 80,
+   "finMs": 4220
+  },
+  {
+   "id": "p1",
+   "inicioMs": 4220,
+   "finMs": 8190
+  },
+  {
+   "id": "p2",
+   "inicioMs": 8190,
+   "finMs": 13070
+  },
+  {
+   "id": "p3",
+   "inicioMs": 13070,
+   "finMs": 17580
+  },
+  {
+   "id": "p4",
+   "inicioMs": 17580,
+   "finMs": 21840
+  },
+  {
+   "id": "p5",
+   "inicioMs": 21840,
+   "finMs": 27020
+  },
+  {
+   "id": "cta",
+   "inicioMs": 27020,
+   "finMs": 33606
+  }
+ ],
+ "palabras": [
+  {
+   "text": "Casi",
+   "startMs": 80,
+   "endMs": 320,
+   "tramo": "gancho"
+  },
+  {
+   "text": "todos",
+   "startMs": 320,
+   "endMs": 620,
+   "tramo": "gancho"
+  },
+  {
+   "text": "usan",
+   "startMs": 620,
+   "endMs": 980,
+   "tramo": "gancho"
+  },
+  {
+   "text": "Claude",
+   "startMs": 980,
+   "endMs": 1330,
+   "tramo": "gancho"
+  },
+  {
+   "text": "en",
+   "startMs": 1330,
+   "endMs": 1360,
+   "tramo": "gancho"
+  },
+  {
+   "text": "el",
+   "startMs": 1360,
+   "endMs": 1480,
+   "tramo": "gancho"
+  },
+  {
+   "text": "piso",
+   "startMs": 1480,
+   "endMs": 1700,
+   "tramo": "gancho"
+  },
+  {
+   "text": "más",
+   "startMs": 1700,
+   "endMs": 1900,
+   "tramo": "gancho"
+  },
+  {
+   "text": "bajo",
+   "startMs": 1900,
+   "endMs": 2100,
+   "tramo": "gancho"
+  },
+  {
+   "text": "de",
+   "startMs": 2100,
+   "endMs": 2180,
+   "tramo": "gancho"
+  },
+  {
+   "text": "esta",
+   "startMs": 2180,
+   "endMs": 2420,
+   "tramo": "gancho"
+  },
+  {
+   "text": "pirámide.",
+   "startMs": 2420,
+   "endMs": 3080,
+   "tramo": "gancho"
+  },
+  {
+   "text": "¿Vos",
+   "startMs": 3080,
+   "endMs": 3120,
+   "tramo": "gancho"
+  },
+  {
+   "text": "en",
+   "startMs": 3120,
+   "endMs": 3240,
+   "tramo": "gancho"
+  },
+  {
+   "text": "cuál",
+   "startMs": 3240,
+   "endMs": 3440,
+   "tramo": "gancho"
+  },
+  {
+   "text": "estás?",
+   "startMs": 3440,
+   "endMs": 4220,
+   "tramo": "gancho"
+  },
+  {
+   "text": "Abajo",
+   "startMs": 4220,
+   "endMs": 4460,
+   "tramo": "p1"
+  },
+  {
+   "text": "de",
+   "startMs": 4460,
+   "endMs": 4600,
+   "tramo": "p1"
+  },
+  {
+   "text": "todo:",
+   "startMs": 4600,
+   "endMs": 5100,
+   "tramo": "p1"
+  },
+  {
+   "text": "le",
+   "startMs": 5100,
+   "endMs": 5160,
+   "tramo": "p1"
+  },
+  {
+   "text": "preguntás",
+   "startMs": 5160,
+   "endMs": 5490,
+   "tramo": "p1"
+  },
+  {
+   "text": "como",
+   "startMs": 5490,
+   "endMs": 5680,
+   "tramo": "p1"
+  },
+  {
+   "text": "a",
+   "startMs": 5680,
+   "endMs": 5760,
+   "tramo": "p1"
+  },
+  {
+   "text": "Google.",
+   "startMs": 5760,
+   "endMs": 6490,
+   "tramo": "p1"
+  },
+  {
+   "text": "Ahí",
+   "startMs": 6490,
+   "endMs": 6640,
+   "tramo": "p1"
+  },
+  {
+   "text": "está",
+   "startMs": 6640,
+   "endMs": 6880,
+   "tramo": "p1"
+  },
+  {
+   "text": "casi",
+   "startMs": 6880,
+   "endMs": 7080,
+   "tramo": "p1"
+  },
+  {
+   "text": "todo",
+   "startMs": 7080,
+   "endMs": 7260,
+   "tramo": "p1"
+  },
+  {
+   "text": "el",
+   "startMs": 7260,
+   "endMs": 7360,
+   "tramo": "p1"
+  },
+  {
+   "text": "mundo.",
+   "startMs": 7360,
+   "endMs": 8190,
+   "tramo": "p1"
+  },
+  {
+   "text": "Un",
+   "startMs": 8190,
+   "endMs": 8250,
+   "tramo": "p2"
+  },
+  {
+   "text": "piso",
+   "startMs": 8250,
+   "endMs": 8380,
+   "tramo": "p2"
+  },
+  {
+   "text": "más",
+   "startMs": 8380,
+   "endMs": 8560,
+   "tramo": "p2"
+  },
+  {
+   "text": "arriba:",
+   "startMs": 8560,
+   "endMs": 9180,
+   "tramo": "p2"
+  },
+  {
+   "text": "le",
+   "startMs": 9180,
+   "endMs": 9480,
+   "tramo": "p2"
+  },
+  {
+   "text": "das",
+   "startMs": 9480,
+   "endMs": 9540,
+   "tramo": "p2"
+  },
+  {
+   "text": "contexto.",
+   "startMs": 9540,
+   "endMs": 10700,
+   "tramo": "p2"
+  },
+  {
+   "text": "Quién",
+   "startMs": 10700,
+   "endMs": 10760,
+   "tramo": "p2"
+  },
+  {
+   "text": "sos,",
+   "startMs": 10760,
+   "endMs": 10980,
+   "tramo": "p2"
+  },
+  {
+   "text": "qué",
+   "startMs": 10980,
+   "endMs": 11160,
+   "tramo": "p2"
+  },
+  {
+   "text": "vendés",
+   "startMs": 11160,
+   "endMs": 11580,
+   "tramo": "p2"
+  },
+  {
+   "text": "y",
+   "startMs": 11580,
+   "endMs": 11680,
+   "tramo": "p2"
+  },
+  {
+   "text": "cómo",
+   "startMs": 11680,
+   "endMs": 11920,
+   "tramo": "p2"
+  },
+  {
+   "text": "hablás.",
+   "startMs": 11920,
+   "endMs": 13070,
+   "tramo": "p2"
+  },
+  {
+   "text": "Más",
+   "startMs": 13070,
+   "endMs": 13260,
+   "tramo": "p3"
+  },
+  {
+   "text": "arriba:",
+   "startMs": 13260,
+   "endMs": 13950,
+   "tramo": "p3"
+  },
+  {
+   "text": "un",
+   "startMs": 13950,
+   "endMs": 14040,
+   "tramo": "p3"
+  },
+  {
+   "text": "Proyecto",
+   "startMs": 14040,
+   "endMs": 14480,
+   "tramo": "p3"
+  },
+  {
+   "text": "con",
+   "startMs": 14480,
+   "endMs": 14620,
+   "tramo": "p3"
+  },
+  {
+   "text": "tus",
+   "startMs": 14620,
+   "endMs": 14780,
+   "tramo": "p3"
+  },
+  {
+   "text": "archivos,",
+   "startMs": 14780,
+   "endMs": 15420,
+   "tramo": "p3"
+  },
+  {
+   "text": "para",
+   "startMs": 15420,
+   "endMs": 15600,
+   "tramo": "p3"
+  },
+  {
+   "text": "no",
+   "startMs": 15600,
+   "endMs": 15740,
+   "tramo": "p3"
+  },
+  {
+   "text": "repetirle",
+   "startMs": 15740,
+   "endMs": 16140,
+   "tramo": "p3"
+  },
+  {
+   "text": "nada",
+   "startMs": 16140,
+   "endMs": 16370,
+   "tramo": "p3"
+  },
+  {
+   "text": "nunca",
+   "startMs": 16370,
+   "endMs": 16660,
+   "tramo": "p3"
+  },
+  {
+   "text": "más.",
+   "startMs": 16660,
+   "endMs": 17580,
+   "tramo": "p3"
+  },
+  {
+   "text": "Después:",
+   "startMs": 17580,
+   "endMs": 18320,
+   "tramo": "p4"
+  },
+  {
+   "text": "conectores.",
+   "startMs": 18320,
+   "endMs": 19240,
+   "tramo": "p4"
+  },
+  {
+   "text": "Lee",
+   "startMs": 19240,
+   "endMs": 19460,
+   "tramo": "p4"
+  },
+  {
+   "text": "tu",
+   "startMs": 19460,
+   "endMs": 19600,
+   "tramo": "p4"
+  },
+  {
+   "text": "mail,",
+   "startMs": 19600,
+   "endMs": 20000,
+   "tramo": "p4"
+  },
+  {
+   "text": "tu",
+   "startMs": 20000,
+   "endMs": 20120,
+   "tramo": "p4"
+  },
+  {
+   "text": "calendario",
+   "startMs": 20120,
+   "endMs": 20660,
+   "tramo": "p4"
+  },
+  {
+   "text": "y",
+   "startMs": 20660,
+   "endMs": 20770,
+   "tramo": "p4"
+  },
+  {
+   "text": "tus",
+   "startMs": 20770,
+   "endMs": 20940,
+   "tramo": "p4"
+  },
+  {
+   "text": "planillas.",
+   "startMs": 20940,
+   "endMs": 21840,
+   "tramo": "p4"
+  },
+  {
+   "text": "Y",
+   "startMs": 21840,
+   "endMs": 21940,
+   "tramo": "p5"
+  },
+  {
+   "text": "en",
+   "startMs": 21940,
+   "endMs": 22020,
+   "tramo": "p5"
+  },
+  {
+   "text": "la",
+   "startMs": 22020,
+   "endMs": 22120,
+   "tramo": "p5"
+  },
+  {
+   "text": "punta,",
+   "startMs": 22120,
+   "endMs": 22580,
+   "tramo": "p5"
+  },
+  {
+   "text": "muy",
+   "startMs": 22580,
+   "endMs": 22840,
+   "tramo": "p5"
+  },
+  {
+   "text": "pocos:",
+   "startMs": 22840,
+   "endMs": 23590,
+   "tramo": "p5"
+  },
+  {
+   "text": "un",
+   "startMs": 23590,
+   "endMs": 23700,
+   "tramo": "p5"
+  },
+  {
+   "text": "equipo",
+   "startMs": 23700,
+   "endMs": 24080,
+   "tramo": "p5"
+  },
+  {
+   "text": "de",
+   "startMs": 24080,
+   "endMs": 24180,
+   "tramo": "p5"
+  },
+  {
+   "text": "robots",
+   "startMs": 24180,
+   "endMs": 24630,
+   "tramo": "p5"
+  },
+  {
+   "text": "de",
+   "startMs": 24630,
+   "endMs": 24750,
+   "tramo": "p5"
+  },
+  {
+   "text": "Claude,",
+   "startMs": 24750,
+   "endMs": 25460,
+   "tramo": "p5"
+  },
+  {
+   "text": "cada",
+   "startMs": 25460,
+   "endMs": 25560,
+   "tramo": "p5"
+  },
+  {
+   "text": "uno",
+   "startMs": 25560,
+   "endMs": 25760,
+   "tramo": "p5"
+  },
+  {
+   "text": "con",
+   "startMs": 25760,
+   "endMs": 25900,
+   "tramo": "p5"
+  },
+  {
+   "text": "su",
+   "startMs": 25900,
+   "endMs": 26040,
+   "tramo": "p5"
+  },
+  {
+   "text": "puesto.",
+   "startMs": 26040,
+   "endMs": 27020,
+   "tramo": "p5"
+  },
+  {
+   "text": "En",
+   "startMs": 27020,
+   "endMs": 27120,
+   "tramo": "cta"
+  },
+  {
+   "text": "la",
+   "startMs": 27120,
+   "endMs": 27240,
+   "tramo": "cta"
+  },
+  {
+   "text": "comunidad",
+   "startMs": 27240,
+   "endMs": 27680,
+   "tramo": "cta"
+  },
+  {
+   "text": "te",
+   "startMs": 27680,
+   "endMs": 27800,
+   "tramo": "cta"
+  },
+  {
+   "text": "paso",
+   "startMs": 27800,
+   "endMs": 28040,
+   "tramo": "cta"
+  },
+  {
+   "text": "cómo",
+   "startMs": 28040,
+   "endMs": 28260,
+   "tramo": "cta"
+  },
+  {
+   "text": "subir",
+   "startMs": 28260,
+   "endMs": 28560,
+   "tramo": "cta"
+  },
+  {
+   "text": "cada",
+   "startMs": 28560,
+   "endMs": 28780,
+   "tramo": "cta"
+  },
+  {
+   "text": "piso,",
+   "startMs": 28780,
+   "endMs": 29360,
+   "tramo": "cta"
+  },
+  {
+   "text": "y",
+   "startMs": 29360,
+   "endMs": 29450,
+   "tramo": "cta"
+  },
+  {
+   "text": "el",
+   "startMs": 29450,
+   "endMs": 29600,
+   "tramo": "cta"
+  },
+  {
+   "text": "Kit",
+   "startMs": 29600,
+   "endMs": 29840,
+   "tramo": "cta"
+  },
+  {
+   "text": "Negocio",
+   "startMs": 29840,
+   "endMs": 30180,
+   "tramo": "cta"
+  },
+  {
+   "text": "en",
+   "startMs": 30180,
+   "endMs": 30330,
+   "tramo": "cta"
+  },
+  {
+   "text": "Marcha",
+   "startMs": 30330,
+   "endMs": 30680,
+   "tramo": "cta"
+  },
+  {
+   "text": "te",
+   "startMs": 30680,
+   "endMs": 30780,
+   "tramo": "cta"
+  },
+  {
+   "text": "deja",
+   "startMs": 30780,
+   "endMs": 31060,
+   "tramo": "cta"
+  },
+  {
+   "text": "los",
+   "startMs": 31060,
+   "endMs": 31180,
+   "tramo": "cta"
+  },
+  {
+   "text": "primeros",
+   "startMs": 31180,
+   "endMs": 31540,
+   "tramo": "cta"
+  },
+  {
+   "text": "armados.",
+   "startMs": 31540,
+   "endMs": 32440,
+   "tramo": "cta"
+  },
+  {
+   "text": "Comentá",
+   "startMs": 32440,
+   "endMs": 32800,
+   "tramo": "cta"
+  },
+  {
+   "text": "PIRÁMIDE",
+   "startMs": 32800,
+   "endMs": 33320,
+   "tramo": "cta"
+  },
+  {
+   "text": "y",
+   "startMs": 33320,
+   "endMs": 33400,
+   "tramo": "cta"
+  },
+  {
+   "text": "te",
+   "startMs": 33400,
+   "endMs": 33600,
+   "tramo": "cta"
+  },
+  {
+   "text": "sumo.",
+   "startMs": 33600,
+   "endMs": 33606,
+   "tramo": "cta"
+  }
+ ]
+}
