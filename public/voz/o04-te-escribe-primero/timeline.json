@@ -1,0 +1,591 @@
+{
+ "audio": "voz/o04-te-escribe-primero/voz.wav",
+ "motor": "gemini",
+ "voz": "Charon",
+ "modelo": "gemini-3.8-flash-tts",
+ "tramos": [
+  {
+   "id": "gancho",
+   "inicioMs": 0,
+   "finMs": 4930
+  },
+  {
+   "id": "ideas",
+   "inicioMs": 4930,
+   "finMs": 11240
+  },
+  {
+   "id": "compe",
+   "inicioMs": 11240,
+   "finMs": 16400
+  },
+  {
+   "id": "comentarios",
+   "inicioMs": 16400,
+   "finMs": 19670
+  },
+  {
+   "id": "pregunta",
+   "inicioMs": 19670,
+   "finMs": 22650
+  },
+  {
+   "id": "remate",
+   "inicioMs": 22650,
+   "finMs": 25580
+  },
+  {
+   "id": "cta",
+   "inicioMs": 25580,
+   "finMs": 29704
+  }
+ ],
+ "palabras": [
+  {
+   "text": "Claude",
+   "startMs": 0,
+   "endMs": 450,
+   "tramo": "gancho"
+  },
+  {
+   "text": "ahora",
+   "startMs": 450,
+   "endMs": 930,
+   "tramo": "gancho"
+  },
+  {
+   "text": "te",
+   "startMs": 930,
+   "endMs": 1130,
+   "tramo": "gancho"
+  },
+  {
+   "text": "escribe",
+   "startMs": 1130,
+   "endMs": 1870,
+   "tramo": "gancho"
+  },
+  {
+   "text": "primero.",
+   "startMs": 1870,
+   "endMs": 2650,
+   "tramo": "gancho"
+  },
+  {
+   "text": "Antes",
+   "startMs": 2650,
+   "endMs": 3130,
+   "tramo": "gancho"
+  },
+  {
+   "text": "de",
+   "startMs": 3130,
+   "endMs": 3270,
+   "tramo": "gancho"
+  },
+  {
+   "text": "que",
+   "startMs": 3270,
+   "endMs": 3410,
+   "tramo": "gancho"
+  },
+  {
+   "text": "te",
+   "startMs": 3410,
+   "endMs": 3610,
+   "tramo": "gancho"
+  },
+  {
+   "text": "levantes.",
+   "startMs": 3610,
+   "endMs": 4930,
+   "tramo": "gancho"
+  },
+  {
+   "text": "A",
+   "startMs": 4930,
+   "endMs": 5040,
+   "tramo": "ideas"
+  },
+  {
+   "text": "las",
+   "startMs": 5040,
+   "endMs": 5270,
+   "tramo": "ideas"
+  },
+  {
+   "text": "siete",
+   "startMs": 5270,
+   "endMs": 5800,
+   "tramo": "ideas"
+  },
+  {
+   "text": "de",
+   "startMs": 5800,
+   "endMs": 5860,
+   "tramo": "ideas"
+  },
+  {
+   "text": "la",
+   "startMs": 5860,
+   "endMs": 6000,
+   "tramo": "ideas"
+  },
+  {
+   "text": "mañana",
+   "startMs": 6000,
+   "endMs": 6570,
+   "tramo": "ideas"
+  },
+  {
+   "text": "te",
+   "startMs": 6570,
+   "endMs": 6950,
+   "tramo": "ideas"
+  },
+  {
+   "text": "manda",
+   "startMs": 6950,
+   "endMs": 7190,
+   "tramo": "ideas"
+  },
+  {
+   "text": "tres",
+   "startMs": 7190,
+   "endMs": 7690,
+   "tramo": "ideas"
+  },
+  {
+   "text": "ideas",
+   "startMs": 7690,
+   "endMs": 8230,
+   "tramo": "ideas"
+  },
+  {
+   "text": "de",
+   "startMs": 8230,
+   "endMs": 8340,
+   "tramo": "ideas"
+  },
+  {
+   "text": "videos",
+   "startMs": 8340,
+   "endMs": 8990,
+   "tramo": "ideas"
+  },
+  {
+   "text": "con",
+   "startMs": 8990,
+   "endMs": 9130,
+   "tramo": "ideas"
+  },
+  {
+   "text": "lo",
+   "startMs": 9130,
+   "endMs": 9240,
+   "tramo": "ideas"
+  },
+  {
+   "text": "que",
+   "startMs": 9240,
+   "endMs": 9380,
+   "tramo": "ideas"
+  },
+  {
+   "text": "pegó",
+   "startMs": 9380,
+   "endMs": 9890,
+   "tramo": "ideas"
+  },
+  {
+   "text": "ayer",
+   "startMs": 9890,
+   "endMs": 10290,
+   "tramo": "ideas"
+  },
+  {
+   "text": "en",
+   "startMs": 10290,
+   "endMs": 10400,
+   "tramo": "ideas"
+  },
+  {
+   "text": "tu",
+   "startMs": 10400,
+   "endMs": 10540,
+   "tramo": "ideas"
+  },
+  {
+   "text": "tema.",
+   "startMs": 10540,
+   "endMs": 11240,
+   "tramo": "ideas"
+  },
+  {
+   "text": "Revisa",
+   "startMs": 11240,
+   "endMs": 11840,
+   "tramo": "compe"
+  },
+  {
+   "text": "a",
+   "startMs": 11840,
+   "endMs": 11890,
+   "tramo": "compe"
+  },
+  {
+   "text": "tu",
+   "startMs": 11890,
+   "endMs": 12030,
+   "tramo": "compe"
+  },
+  {
+   "text": "competencia",
+   "startMs": 12030,
+   "endMs": 12990,
+   "tramo": "compe"
+  },
+  {
+   "text": "y",
+   "startMs": 12990,
+   "endMs": 13070,
+   "tramo": "compe"
+  },
+  {
+   "text": "te",
+   "startMs": 13070,
+   "endMs": 13240,
+   "tramo": "compe"
+  },
+  {
+   "text": "avisa",
+   "startMs": 13240,
+   "endMs": 13780,
+   "tramo": "compe"
+  },
+  {
+   "text": "cuando",
+   "startMs": 13780,
+   "endMs": 14150,
+   "tramo": "compe"
+  },
+  {
+   "text": "a",
+   "startMs": 14150,
+   "endMs": 14260,
+   "tramo": "compe"
+  },
+  {
+   "text": "alguno",
+   "startMs": 14260,
+   "endMs": 14740,
+   "tramo": "compe"
+  },
+  {
+   "text": "le",
+   "startMs": 14740,
+   "endMs": 14850,
+   "tramo": "compe"
+  },
+  {
+   "text": "explota",
+   "startMs": 14850,
+   "endMs": 15390,
+   "tramo": "compe"
+  },
+  {
+   "text": "un",
+   "startMs": 15390,
+   "endMs": 15530,
+   "tramo": "compe"
+  },
+  {
+   "text": "video.",
+   "startMs": 15530,
+   "endMs": 16400,
+   "tramo": "compe"
+  },
+  {
+   "text": "Lee",
+   "startMs": 16400,
+   "endMs": 16660,
+   "tramo": "comentarios"
+  },
+  {
+   "text": "tus",
+   "startMs": 16660,
+   "endMs": 16820,
+   "tramo": "comentarios"
+  },
+  {
+   "text": "comentarios",
+   "startMs": 16820,
+   "endMs": 17770,
+   "tramo": "comentarios"
+  },
+  {
+   "text": "y",
+   "startMs": 17770,
+   "endMs": 17830,
+   "tramo": "comentarios"
+  },
+  {
+   "text": "te",
+   "startMs": 17830,
+   "endMs": 17890,
+   "tramo": "comentarios"
+  },
+  {
+   "text": "dice",
+   "startMs": 17890,
+   "endMs": 18000,
+   "tramo": "comentarios"
+  },
+  {
+   "text": "qué",
+   "startMs": 18000,
+   "endMs": 18190,
+   "tramo": "comentarios"
+  },
+  {
+   "text": "te",
+   "startMs": 18190,
+   "endMs": 18260,
+   "tramo": "comentarios"
+  },
+  {
+   "text": "está",
+   "startMs": 18260,
+   "endMs": 18440,
+   "tramo": "comentarios"
+  },
+  {
+   "text": "pidiendo",
+   "startMs": 18440,
+   "endMs": 18840,
+   "tramo": "comentarios"
+  },
+  {
+   "text": "la",
+   "startMs": 18840,
+   "endMs": 18940,
+   "tramo": "comentarios"
+  },
+  {
+   "text": "gente.",
+   "startMs": 18940,
+   "endMs": 19670,
+   "tramo": "comentarios"
+  },
+  {
+   "text": "Y",
+   "startMs": 19670,
+   "endMs": 19730,
+   "tramo": "pregunta"
+  },
+  {
+   "text": "antes",
+   "startMs": 19730,
+   "endMs": 19740,
+   "tramo": "pregunta"
+  },
+  {
+   "text": "de",
+   "startMs": 19740,
+   "endMs": 19820,
+   "tramo": "pregunta"
+  },
+  {
+   "text": "publicar",
+   "startMs": 19820,
+   "endMs": 20240,
+   "tramo": "pregunta"
+  },
+  {
+   "text": "cualquier",
+   "startMs": 20240,
+   "endMs": 20680,
+   "tramo": "pregunta"
+  },
+  {
+   "text": "cosa,",
+   "startMs": 20680,
+   "endMs": 21140,
+   "tramo": "pregunta"
+  },
+  {
+   "text": "te",
+   "startMs": 21140,
+   "endMs": 21510,
+   "tramo": "pregunta"
+  },
+  {
+   "text": "pregunta.",
+   "startMs": 21510,
+   "endMs": 22650,
+   "tramo": "pregunta"
+  },
+  {
+   "text": "No",
+   "startMs": 22650,
+   "endMs": 22710,
+   "tramo": "remate"
+  },
+  {
+   "text": "es",
+   "startMs": 22710,
+   "endMs": 22770,
+   "tramo": "remate"
+  },
+  {
+   "text": "un",
+   "startMs": 22770,
+   "endMs": 22780,
+   "tramo": "remate"
+  },
+  {
+   "text": "chat.",
+   "startMs": 22780,
+   "endMs": 23310,
+   "tramo": "remate"
+  },
+  {
+   "text": "Es",
+   "startMs": 23310,
+   "endMs": 23630,
+   "tramo": "remate"
+  },
+  {
+   "text": "un",
+   "startMs": 23630,
+   "endMs": 23690,
+   "tramo": "remate"
+  },
+  {
+   "text": "empleado",
+   "startMs": 23690,
+   "endMs": 23940,
+   "tramo": "remate"
+  },
+  {
+   "text": "que",
+   "startMs": 23940,
+   "endMs": 24040,
+   "tramo": "remate"
+  },
+  {
+   "text": "llega",
+   "startMs": 24040,
+   "endMs": 24320,
+   "tramo": "remate"
+  },
+  {
+   "text": "antes",
+   "startMs": 24320,
+   "endMs": 24620,
+   "tramo": "remate"
+  },
+  {
+   "text": "que",
+   "startMs": 24620,
+   "endMs": 24740,
+   "tramo": "remate"
+  },
+  {
+   "text": "vos.",
+   "startMs": 24740,
+   "endMs": 25580,
+   "tramo": "remate"
+  },
+  {
+   "text": "En",
+   "startMs": 25580,
+   "endMs": 25640,
+   "tramo": "cta"
+  },
+  {
+   "text": "la",
+   "startMs": 25640,
+   "endMs": 25700,
+   "tramo": "cta"
+  },
+  {
+   "text": "comunidad",
+   "startMs": 25700,
+   "endMs": 26160,
+   "tramo": "cta"
+  },
+  {
+   "text": "te",
+   "startMs": 26160,
+   "endMs": 26240,
+   "tramo": "cta"
+  },
+  {
+   "text": "paso",
+   "startMs": 26240,
+   "endMs": 26500,
+   "tramo": "cta"
+  },
+  {
+   "text": "las",
+   "startMs": 26500,
+   "endMs": 26720,
+   "tramo": "cta"
+  },
+  {
+   "text": "tareas",
+   "startMs": 26720,
+   "endMs": 27080,
+   "tramo": "cta"
+  },
+  {
+   "text": "listas",
+   "startMs": 27080,
+   "endMs": 27460,
+   "tramo": "cta"
+  },
+  {
+   "text": "para",
+   "startMs": 27460,
+   "endMs": 27640,
+   "tramo": "cta"
+  },
+  {
+   "text": "copiar.",
+   "startMs": 27640,
+   "endMs": 28280,
+   "tramo": "cta"
+  },
+  {
+   "text": "Comentá",
+   "startMs": 28280,
+   "endMs": 28740,
+   "tramo": "cta"
+  },
+  {
+   "text": "MAÑANA",
+   "startMs": 28740,
+   "endMs": 29240,
+   "tramo": "cta"
+  },
+  {
+   "text": "y",
+   "startMs": 29240,
+   "endMs": 29340,
+   "tramo": "cta"
+  },
+  {
+   "text": "te",
+   "startMs": 29340,
+   "endMs": 29440,
+   "tramo": "cta"
+  },
+  {
+   "text": "sumo.",
+   "startMs": 29440,
+   "endMs": 29704,
+   "tramo": "cta"
+  }
+ ]
+}

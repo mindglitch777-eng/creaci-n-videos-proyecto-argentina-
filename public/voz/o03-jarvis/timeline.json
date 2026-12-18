@@ -1,0 +1,627 @@
+{
+ "audio": "voz/o03-jarvis/voz.wav",
+ "motor": "gemini",
+ "voz": "Charon",
+ "modelo": "gemini-3.8-flash-tts",
+ "tramos": [
+  {
+   "id": "gancho",
+   "inicioMs": 30,
+   "finMs": 3420
+  },
+  {
+   "id": "voz",
+   "inicioMs": 3420,
+   "finMs": 6160
+  },
+  {
+   "id": "agenda",
+   "inicioMs": 6160,
+   "finMs": 8360
+  },
+  {
+   "id": "mail",
+   "inicioMs": 8360,
+   "finMs": 11400
+  },
+  {
+   "id": "memoria",
+   "inicioMs": 11400,
+   "finMs": 15680
+  },
+  {
+   "id": "remate",
+   "inicioMs": 15680,
+   "finMs": 19660
+  },
+  {
+   "id": "cta",
+   "inicioMs": 19660,
+   "finMs": 26626
+  }
+ ],
+ "palabras": [
+  {
+   "text": "Jarvis",
+   "startMs": 30,
+   "endMs": 360,
+   "tramo": "gancho"
+  },
+  {
+   "text": "ya",
+   "startMs": 360,
+   "endMs": 500,
+   "tramo": "gancho"
+  },
+  {
+   "text": "no",
+   "startMs": 500,
+   "endMs": 620,
+   "tramo": "gancho"
+  },
+  {
+   "text": "es",
+   "startMs": 620,
+   "endMs": 720,
+   "tramo": "gancho"
+  },
+  {
+   "text": "de",
+   "startMs": 720,
+   "endMs": 840,
+   "tramo": "gancho"
+  },
+  {
+   "text": "película.",
+   "startMs": 840,
+   "endMs": 1750,
+   "tramo": "gancho"
+  },
+  {
+   "text": "Te",
+   "startMs": 1750,
+   "endMs": 1810,
+   "tramo": "gancho"
+  },
+  {
+   "text": "lo",
+   "startMs": 1810,
+   "endMs": 1870,
+   "tramo": "gancho"
+  },
+  {
+   "text": "armás",
+   "startMs": 1870,
+   "endMs": 1960,
+   "tramo": "gancho"
+  },
+  {
+   "text": "con",
+   "startMs": 1960,
+   "endMs": 2140,
+   "tramo": "gancho"
+  },
+  {
+   "text": "Claude,",
+   "startMs": 2140,
+   "endMs": 2520,
+   "tramo": "gancho"
+  },
+  {
+   "text": "en",
+   "startMs": 2520,
+   "endMs": 2710,
+   "tramo": "gancho"
+  },
+  {
+   "text": "el",
+   "startMs": 2710,
+   "endMs": 2760,
+   "tramo": "gancho"
+  },
+  {
+   "text": "celular.",
+   "startMs": 2760,
+   "endMs": 3420,
+   "tramo": "gancho"
+  },
+  {
+   "text": "Le",
+   "startMs": 3420,
+   "endMs": 3520,
+   "tramo": "voz"
+  },
+  {
+   "text": "hablás,",
+   "startMs": 3520,
+   "endMs": 3960,
+   "tramo": "voz"
+  },
+  {
+   "text": "y",
+   "startMs": 3960,
+   "endMs": 4010,
+   "tramo": "voz"
+  },
+  {
+   "text": "te",
+   "startMs": 4010,
+   "endMs": 4140,
+   "tramo": "voz"
+  },
+  {
+   "text": "contesta",
+   "startMs": 4140,
+   "endMs": 4540,
+   "tramo": "voz"
+  },
+  {
+   "text": "con",
+   "startMs": 4540,
+   "endMs": 4680,
+   "tramo": "voz"
+  },
+  {
+   "text": "voz,",
+   "startMs": 4680,
+   "endMs": 5080,
+   "tramo": "voz"
+  },
+  {
+   "text": "como",
+   "startMs": 5080,
+   "endMs": 5530,
+   "tramo": "voz"
+  },
+  {
+   "text": "una",
+   "startMs": 5530,
+   "endMs": 5590,
+   "tramo": "voz"
+  },
+  {
+   "text": "persona.",
+   "startMs": 5590,
+   "endMs": 6160,
+   "tramo": "voz"
+  },
+  {
+   "text": "Le",
+   "startMs": 6160,
+   "endMs": 6260,
+   "tramo": "agenda"
+  },
+  {
+   "text": "conectás",
+   "startMs": 6260,
+   "endMs": 6640,
+   "tramo": "agenda"
+  },
+  {
+   "text": "el",
+   "startMs": 6640,
+   "endMs": 6740,
+   "tramo": "agenda"
+  },
+  {
+   "text": "calendario,",
+   "startMs": 6740,
+   "endMs": 7340,
+   "tramo": "agenda"
+  },
+  {
+   "text": "y",
+   "startMs": 7340,
+   "endMs": 7420,
+   "tramo": "agenda"
+  },
+  {
+   "text": "te",
+   "startMs": 7420,
+   "endMs": 7520,
+   "tramo": "agenda"
+  },
+  {
+   "text": "ordena",
+   "startMs": 7520,
+   "endMs": 7830,
+   "tramo": "agenda"
+  },
+  {
+   "text": "el",
+   "startMs": 7830,
+   "endMs": 7920,
+   "tramo": "agenda"
+  },
+  {
+   "text": "día.",
+   "startMs": 7920,
+   "endMs": 8360,
+   "tramo": "agenda"
+  },
+  {
+   "text": "Le",
+   "startMs": 8360,
+   "endMs": 8440,
+   "tramo": "mail"
+  },
+  {
+   "text": "conectás",
+   "startMs": 8440,
+   "endMs": 9010,
+   "tramo": "mail"
+  },
+  {
+   "text": "el",
+   "startMs": 9010,
+   "endMs": 9070,
+   "tramo": "mail"
+  },
+  {
+   "text": "mail,",
+   "startMs": 9070,
+   "endMs": 9320,
+   "tramo": "mail"
+  },
+  {
+   "text": "y",
+   "startMs": 9320,
+   "endMs": 9390,
+   "tramo": "mail"
+  },
+  {
+   "text": "te",
+   "startMs": 9390,
+   "endMs": 9480,
+   "tramo": "mail"
+  },
+  {
+   "text": "dice",
+   "startMs": 9480,
+   "endMs": 9700,
+   "tramo": "mail"
+  },
+  {
+   "text": "qué",
+   "startMs": 9700,
+   "endMs": 9800,
+   "tramo": "mail"
+  },
+  {
+   "text": "es",
+   "startMs": 9800,
+   "endMs": 10030,
+   "tramo": "mail"
+  },
+  {
+   "text": "urgente",
+   "startMs": 10030,
+   "endMs": 10360,
+   "tramo": "mail"
+  },
+  {
+   "text": "y",
+   "startMs": 10360,
+   "endMs": 10420,
+   "tramo": "mail"
+  },
+  {
+   "text": "qué",
+   "startMs": 10420,
+   "endMs": 10560,
+   "tramo": "mail"
+  },
+  {
+   "text": "puede",
+   "startMs": 10560,
+   "endMs": 10740,
+   "tramo": "mail"
+  },
+  {
+   "text": "esperar.",
+   "startMs": 10740,
+   "endMs": 11400,
+   "tramo": "mail"
+  },
+  {
+   "text": "Y",
+   "startMs": 11400,
+   "endMs": 11560,
+   "tramo": "memoria"
+  },
+  {
+   "text": "con",
+   "startMs": 11560,
+   "endMs": 11600,
+   "tramo": "memoria"
+  },
+  {
+   "text": "un",
+   "startMs": 11600,
+   "endMs": 12070,
+   "tramo": "memoria"
+  },
+  {
+   "text": "Proyecto",
+   "startMs": 12070,
+   "endMs": 12380,
+   "tramo": "memoria"
+  },
+  {
+   "text": "se",
+   "startMs": 12380,
+   "endMs": 12500,
+   "tramo": "memoria"
+  },
+  {
+   "text": "acuerda",
+   "startMs": 12500,
+   "endMs": 12820,
+   "tramo": "memoria"
+  },
+  {
+   "text": "de",
+   "startMs": 12820,
+   "endMs": 12920,
+   "tramo": "memoria"
+  },
+  {
+   "text": "tu",
+   "startMs": 12920,
+   "endMs": 13070,
+   "tramo": "memoria"
+  },
+  {
+   "text": "negocio,",
+   "startMs": 13070,
+   "endMs": 13700,
+   "tramo": "memoria"
+  },
+  {
+   "text": "tus",
+   "startMs": 13700,
+   "endMs": 13880,
+   "tramo": "memoria"
+  },
+  {
+   "text": "clientes",
+   "startMs": 13880,
+   "endMs": 14450,
+   "tramo": "memoria"
+  },
+  {
+   "text": "y",
+   "startMs": 14450,
+   "endMs": 14630,
+   "tramo": "memoria"
+  },
+  {
+   "text": "tus",
+   "startMs": 14630,
+   "endMs": 14720,
+   "tramo": "memoria"
+  },
+  {
+   "text": "precios.",
+   "startMs": 14720,
+   "endMs": 15680,
+   "tramo": "memoria"
+  },
+  {
+   "text": "En",
+   "startMs": 15680,
+   "endMs": 16040,
+   "tramo": "remate"
+  },
+  {
+   "text": "las",
+   "startMs": 16040,
+   "endMs": 16100,
+   "tramo": "remate"
+  },
+  {
+   "text": "películas",
+   "startMs": 16100,
+   "endMs": 16320,
+   "tramo": "remate"
+  },
+  {
+   "text": "costaba",
+   "startMs": 16320,
+   "endMs": 16720,
+   "tramo": "remate"
+  },
+  {
+   "text": "millones.",
+   "startMs": 16720,
+   "endMs": 17580,
+   "tramo": "remate"
+  },
+  {
+   "text": "Vos",
+   "startMs": 17580,
+   "endMs": 18060,
+   "tramo": "remate"
+  },
+  {
+   "text": "lo",
+   "startMs": 18060,
+   "endMs": 18180,
+   "tramo": "remate"
+  },
+  {
+   "text": "tenés",
+   "startMs": 18180,
+   "endMs": 18450,
+   "tramo": "remate"
+  },
+  {
+   "text": "en",
+   "startMs": 18450,
+   "endMs": 18520,
+   "tramo": "remate"
+  },
+  {
+   "text": "el",
+   "startMs": 18520,
+   "endMs": 18660,
+   "tramo": "remate"
+  },
+  {
+   "text": "bolsillo.",
+   "startMs": 18660,
+   "endMs": 19660,
+   "tramo": "remate"
+  },
+  {
+   "text": "En",
+   "startMs": 19660,
+   "endMs": 19720,
+   "tramo": "cta"
+  },
+  {
+   "text": "la",
+   "startMs": 19720,
+   "endMs": 19780,
+   "tramo": "cta"
+  },
+  {
+   "text": "comunidad",
+   "startMs": 19780,
+   "endMs": 20080,
+   "tramo": "cta"
+  },
+  {
+   "text": "te",
+   "startMs": 20080,
+   "endMs": 20180,
+   "tramo": "cta"
+  },
+  {
+   "text": "paso",
+   "startMs": 20180,
+   "endMs": 20480,
+   "tramo": "cta"
+  },
+  {
+   "text": "la",
+   "startMs": 20480,
+   "endMs": 20540,
+   "tramo": "cta"
+  },
+  {
+   "text": "configuración",
+   "startMs": 20540,
+   "endMs": 21060,
+   "tramo": "cta"
+  },
+  {
+   "text": "paso",
+   "startMs": 21060,
+   "endMs": 21280,
+   "tramo": "cta"
+  },
+  {
+   "text": "a",
+   "startMs": 21280,
+   "endMs": 21360,
+   "tramo": "cta"
+  },
+  {
+   "text": "paso,",
+   "startMs": 21360,
+   "endMs": 21900,
+   "tramo": "cta"
+  },
+  {
+   "text": "y",
+   "startMs": 21900,
+   "endMs": 22020,
+   "tramo": "cta"
+  },
+  {
+   "text": "el",
+   "startMs": 22020,
+   "endMs": 22140,
+   "tramo": "cta"
+  },
+  {
+   "text": "Kit",
+   "startMs": 22140,
+   "endMs": 22580,
+   "tramo": "cta"
+  },
+  {
+   "text": "Negocio",
+   "startMs": 22580,
+   "endMs": 22680,
+   "tramo": "cta"
+  },
+  {
+   "text": "en",
+   "startMs": 22680,
+   "endMs": 22800,
+   "tramo": "cta"
+  },
+  {
+   "text": "Marcha",
+   "startMs": 22800,
+   "endMs": 23240,
+   "tramo": "cta"
+  },
+  {
+   "text": "te",
+   "startMs": 23240,
+   "endMs": 23320,
+   "tramo": "cta"
+  },
+  {
+   "text": "lo",
+   "startMs": 23320,
+   "endMs": 23400,
+   "tramo": "cta"
+  },
+  {
+   "text": "deja",
+   "startMs": 23400,
+   "endMs": 23640,
+   "tramo": "cta"
+  },
+  {
+   "text": "armado.",
+   "startMs": 23640,
+   "endMs": 24380,
+   "tramo": "cta"
+  },
+  {
+   "text": "Comentá",
+   "startMs": 24380,
+   "endMs": 25040,
+   "tramo": "cta"
+  },
+  {
+   "text": "JARVIS",
+   "startMs": 25040,
+   "endMs": 25440,
+   "tramo": "cta"
+  },
+  {
+   "text": "y",
+   "startMs": 25440,
+   "endMs": 25500,
+   "tramo": "cta"
+  },
+  {
+   "text": "te",
+   "startMs": 25500,
+   "endMs": 25640,
+   "tramo": "cta"
+  },
+  {
+   "text": "sumo.",
+   "startMs": 25640,
+   "endMs": 26626,
+   "tramo": "cta"
+  }
+ ]
+}

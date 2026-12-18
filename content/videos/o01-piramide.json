@@ -1,0 +1,34 @@
+{
+ "id": "o01-piramide",
+ "estilo": "cine",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Casi todos usan Claude en el piso más bajo de esta pirámide. ¿Vos en cuál estás?"
+  },
+  {
+   "id": "p1",
+   "vo": "Abajo de todo: le preguntás como a Google. Ahí está casi todo el mundo."
+  },
+  {
+   "id": "p2",
+   "vo": "Un piso más arriba: le das contexto. Quién sos, qué vendés y cómo hablás."
+  },
+  {
+   "id": "p3",
+   "vo": "Más arriba: un Proyecto con tus archivos, para no repetirle nada nunca más."
+  },
+  {
+   "id": "p4",
+   "vo": "Después: conectores. Lee tu mail, tu calendario y tus planillas."
+  },
+  {
+   "id": "p5",
+   "vo": "Y en la punta, muy pocos: un equipo de robots de Claude, cada uno con su puesto."
+  },
+  {
+   "id": "cta",
+   "vo": "En la comunidad te paso cómo subir cada piso, y el Kit Negocio en Marcha te deja los primeros armados. Comentá PIRÁMIDE y te sumo."
+  }
+ ]
+}

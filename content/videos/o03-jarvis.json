@@ -1,0 +1,34 @@
+{
+ "id": "o03-jarvis",
+ "estilo": "cine",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Jarvis ya no es de película. Te lo armás con Claude, en el celular."
+  },
+  {
+   "id": "voz",
+   "vo": "Le hablás, y te contesta con voz, como una persona."
+  },
+  {
+   "id": "agenda",
+   "vo": "Le conectás el calendario, y te ordena el día."
+  },
+  {
+   "id": "mail",
+   "vo": "Le conectás el mail, y te dice qué es urgente y qué puede esperar."
+  },
+  {
+   "id": "memoria",
+   "vo": "Y con un Proyecto se acuerda de tu negocio, tus clientes y tus precios."
+  },
+  {
+   "id": "remate",
+   "vo": "En las películas costaba millones. Vos lo tenés en el bolsillo."
+  },
+  {
+   "id": "cta",
+   "vo": "En la comunidad te paso la configuración paso a paso, y el Kit Negocio en Marcha te lo deja armado. Comentá JARVIS y te sumo."
+  }
+ ]
+}

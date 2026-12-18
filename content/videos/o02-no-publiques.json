@@ -1,0 +1,34 @@
+{
+ "id": "o02-no-publiques",
+ "estilo": "cine",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "No publiques ni un video más sin pasarlo por Claude."
+  },
+  {
+   "id": "uno",
+   "vo": "Uno: el gancho. Claude te dice si en el primer segundo la gente se queda o se va."
+  },
+  {
+   "id": "dos",
+   "vo": "Dos: el texto. Si lo tapan los botones, nadie lo lee."
+  },
+  {
+   "id": "tres",
+   "vo": "Tres: la palabra clave. Sin un comentá algo, el video no te trae a nadie."
+  },
+  {
+   "id": "cuatro",
+   "vo": "Cuatro: la descripción. Le explicás a la app de qué trata, y te muestra a la gente correcta."
+  },
+  {
+   "id": "cinco",
+   "vo": "Y cinco: el largo. Si sobra un segundo, Claude te dice cuál cortar."
+  },
+  {
+   "id": "cta",
+   "vo": "En la comunidad te paso el revisor armado, y en el Kit Negocio en Marcha ya viene listo. Comentá REVISAR y te sumo."
+  }
+ ]
+}
