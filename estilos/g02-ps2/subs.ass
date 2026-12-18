@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Lora,84,&H00FFFFFF,&H00FFFFFF,&H00100818,&H80000000,1,0,0,0,100,100,0,0,1,7,4,2,80,80,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.46,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}MIENTRAS VOS DORMÍS
+Dialogue: 0,0:00:01.56,0:00:02.59,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}ALGUIEN CON {\c&H3A8AFF&}CLAUDE{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.59,0:00:03.49,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}TE ESTÁ {\c&H3A8AFF&}ROBANDO{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.49,0:00:04.24,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}LOS {\c&H3A8AFF&}CLIENTES{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.54,0:00:05.11,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}NO ES UN
+Dialogue: 0,0:00:05.11,0:00:05.54,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}{\c&H3A8AFF&}HACKER{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.54,0:00:06.20,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}ES UN {\c&H3A8AFF&}PIBE{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.20,0:00:07.06,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}CON UN CELULAR
+Dialogue: 0,0:00:07.06,0:00:07.72,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}Y UN {\c&H3A8AFF&}PLAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.04,0:00:08.80,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}PASO UNO
+Dialogue: 0,0:00:09.14,0:00:09.79,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}{\c&H3A8AFF&}CLAUDE{\c&HFFFFFF&} ESTUDIA
+Dialogue: 0,0:00:09.79,0:00:10.28,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}A TODA TU
+Dialogue: 0,0:00:10.28,0:00:10.93,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}{\c&H3A8AFF&}COMPETENCIA{\c&HFFFFFF&} EN
+Dialogue: 0,0:00:10.93,0:00:11.54,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}{\c&H3A8AFF&}DIEZ{\c&HFFFFFF&} {\c&H3A8AFF&}MINUTOS{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.86,0:00:12.54,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}PASO DOS
+Dialogue: 0,0:00:12.74,0:00:13.42,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}LE ESCRIBE A
+Dialogue: 0,0:00:13.42,0:00:14.35,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}CADA {\c&H3A8AFF&}CLIENTE{\c&HFFFFFF&} ANTES
+Dialogue: 0,0:00:14.35,0:00:14.82,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}QUE VOS
+Dialogue: 0,0:00:15.14,0:00:15.80,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}PASO TRES
+Dialogue: 0,0:00:16.00,0:00:16.83,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}CIERRA LA {\c&H3A8AFF&}VENTA{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.83,0:00:17.84,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}MIENTRAS VOS PENSÁS
+Dialogue: 0,0:00:17.84,0:00:18.54,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}QUÉ PUBLICAR
+Dialogue: 0,0:00:19.34,0:00:20.10,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}ESTO YA ESTÁ
+Dialogue: 0,0:00:20.10,0:00:20.58,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}PASANDO
+Dialogue: 0,0:00:20.94,0:00:21.62,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}ELEGÍ DE QUÉ
+Dialogue: 0,0:00:21.62,0:00:22.22,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}LADO JUGÁS
+Dialogue: 0,0:00:22.54,0:00:23.31,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}EN LA {\c&H3A8AFF&}COMUNIDAD{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.31,0:00:23.93,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}TE DAMOS EL
+Dialogue: 0,0:00:23.93,0:00:24.62,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}{\c&H3A8AFF&}PLAN{\c&HFFFFFF&} COMPLETO
+Dialogue: 0,0:00:24.80,0:00:25.28,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}Y EL {\c&H3A8AFF&}KIT{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.28,0:00:26.12,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}NEGOCIO EN MARCHA
+Dialogue: 0,0:00:26.12,0:00:26.76,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}TE DEJA TODO
+Dialogue: 0,0:00:26.76,0:00:27.12,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}ARMADO
+Dialogue: 0,0:00:27.88,0:00:28.52,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}COMENTÁ {\c&H3A8AFF&}CLAUDE{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.80,0:00:29.30,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}Y TE SUMO
+Dialogue: 0,0:00:29.82,0:00:30.30,Sub,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}{\c&H3A8AFF&}GRATIS{\c&HFFFFFF&}

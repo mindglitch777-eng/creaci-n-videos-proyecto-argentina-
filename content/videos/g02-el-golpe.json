@@ -1,0 +1,10 @@
+{"id": "g02-el-golpe", "estilo": "ps2", "tramos": [
+ {"id": "gancho", "vo": "Mientras vos dormís, alguien con Claude te está robando los clientes."},
+ {"id": "pibe", "vo": "No es un hacker. Es un pibe con un celular y un plan."},
+ {"id": "paso1", "vo": "Paso uno: Claude estudia a toda tu competencia en diez minutos."},
+ {"id": "paso2", "vo": "Paso dos: le escribe a cada cliente antes que vos."},
+ {"id": "paso3", "vo": "Paso tres: cierra la venta mientras vos pensás qué publicar."},
+ {"id": "bando", "vo": "Esto ya está pasando. Elegí de qué lado jugás."},
+ {"id": "kit", "vo": "En la comunidad te damos el plan completo, y el Kit Negocio en Marcha te deja todo armado."},
+ {"id": "cta", "vo": "Comentá CLAUDE, y te sumo. Gratis."}
+]}
