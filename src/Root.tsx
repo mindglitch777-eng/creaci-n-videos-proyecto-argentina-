@@ -12,6 +12,12 @@ import {O03} from './cine/o03';
 import {O04} from './cine/o04';
 import {O05} from './cine/o05';
 import {metaDe, type PropsTL} from './cine/kit2';
+import {E01, metadataE01, type E01Props} from './cine/e01';
+import {K01v2, metadataK01, type K01Props} from './cine/k01v2';
+import {CodigosCine, metadataCodigos, propsDesdeGuion} from './cine/codigos';
+import gc01 from '../content/videos/c01-diez-codigos.json';
+import gc02 from '../content/videos/c02-codigos-inmobiliaria.json';
+import gc03 from '../content/videos/c03-codigos-gastronomia.json';
 
 const comp = (data: VideoProps['data']) => (
   <Composition
@@ -39,6 +45,11 @@ export const Root: React.FC = () => (
       <Composition id="o04-te-escribe-primero" component={O04} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaDe('o04-te-escribe-primero')} />
       <Composition id="o05-mercado" component={O05} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaDe('o05-mercado')} />
       <Composition id="f02-mientras-dormias" component={F02} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaDe('f02-mientras-dormias')} />
+      <Composition id="e01-empleados-robot" component={E01} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as E01Props} calculateMetadata={metadataE01} />
+      <Composition id="k01-mato-la-compu-v2" component={K01v2} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as K01Props} calculateMetadata={metadataK01} />
+      {[gc01, gc02, gc03].map((d) => (
+        <Composition key={d.id} id={`${d.id}-cine`} component={CodigosCine} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={propsDesdeGuion(d as never)} calculateMetadata={metadataCodigos} />
+      ))}
     </Folder>
     <Folder name="herramientas">{comp(catalogoEstilos)}</Folder>
   </>
