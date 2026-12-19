@@ -1,0 +1,12 @@
+{
+ "id": "y01-canal-sin-cara",
+ "estilo": "cine",
+ "tramos": [
+  {"id": "gancho", "vo": "Si tenés un celular, podés tener un canal con millones de vistas. Sin mostrar la cara."},
+  {"id": "prueba", "vo": "Este es mi canal: dos millones ochocientas mil vistas en menos de dos meses. Y nunca mostré la cara."},
+  {"id": "robots", "vo": "El secreto no es editar más. Son robots hechos con Claude: uno busca ideas, otro escribe el guion, otro arma el título, y otro me dice qué subir cada día."},
+  {"id": "espacio", "vo": "Ahora armé Claude en Acción: el primer espacio argentino para crear contenido con inteligencia artificial."},
+  {"id": "filtro", "vo": "Es para vos si querés arrancar un canal y tenés solo el celular. No es para hacerte rico mañana: es un sistema que trabaja con vos todos los días."},
+  {"id": "cta", "vo": "Entrá gratis a la comunidad, con diez prompts de regalo. Comentá CANAL y te sumo."}
+ ]
+}
