@@ -1,0 +1,13 @@
+{
+ "id": "y02-piramide-comunidad",
+ "estilo": "cine",
+ "tramos": [
+  {"id": "gancho", "vo": "El noventa por ciento de los argentinos que usan Claude están en el escalón más bajo. ¿Vos en cuál estás?"},
+  {"id": "e1", "vo": "Escalón uno: nunca lo abriste. Primer paso: le sacás una foto a una factura y te la explica en criollo."},
+  {"id": "e2", "vo": "Escalón dos: lo usás como Google. Le pedís ideas y te devuelve cualquier cosa. Dale un rol y contexto, y te arma el guion entero."},
+  {"id": "e3", "vo": "Escalón tres: creás contenido. Robots que te dan la idea, el guion y el título todos los días. Así hice casi tres millones de vistas."},
+  {"id": "e4", "vo": "Escalón cuatro: tu negocio. Claude contesta consultas, arma presupuestos y te devuelve horas cada semana."},
+  {"id": "cima", "vo": "Y en la cima: Claude en Acción, la primera comunidad argentina de IA. Gratis: un prompt nuevo cada semana, demos reales y el camino para subir cada escalón."},
+  {"id": "cta", "vo": "Comentá COMUNIDAD y te agregamos."}
+ ]
+}
