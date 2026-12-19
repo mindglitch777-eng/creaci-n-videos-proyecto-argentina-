@@ -128,3 +128,9 @@ export const PistaSfx: React.FC<{lista: Sfx[]}> = ({lista}) => (
     ))}
   </>
 );
+
+// Asigna a cada palabra el tramo en el que cae (por tiempo), por si el timeline no lo trae.
+export const conTramos = <T extends {tramos: {id: string; inicioMs: number; finMs: number}[]; palabras: Palabra[]}>(t: T): T => ({
+  ...t,
+  palabras: t.palabras.map((p) => p.tramo ? p : {...p, tramo: (t.tramos.find((x) => p.startMs >= x.inicioMs - 60 && p.startMs < x.finMs + 120) ?? t.tramos[t.tramos.length - 1]).id}),
+});

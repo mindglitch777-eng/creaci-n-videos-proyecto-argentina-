@@ -1,0 +1,134 @@
+{
+ "id": "e01-empleados-robot",
+ "titulo": "Tengo 16 empleados robot",
+ "grupo": "E",
+ "palabraClave": "FABRICA",
+ "resaltar": [
+  "Claude",
+  "Kit",
+  "FABRICA"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "gancho",
+   "beat": "x",
+   "segundos": 4,
+   "vo": "Tengo dieciséis empleados robot… y ninguno cobra sueldo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "FABRICA"
+   }
+  },
+  {
+   "id": "ojos",
+   "beat": "x",
+   "segundos": 4,
+   "vo": "Tres miran el mundo: uno detecta qué está subiendo hoy, otro investiga y otro mide cada video.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "FABRICA"
+   }
+  },
+  {
+   "id": "cerebro",
+   "beat": "x",
+   "segundos": 4,
+   "vo": "El cerebro arma la grilla con estadística. Ya midió doscientos setenta y seis videos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "FABRICA"
+   }
+  },
+  {
+   "id": "fabrica",
+   "beat": "x",
+   "segundos": 4,
+   "vo": "La fábrica hace seis videos por día. Un inspector los revisa y otro se fija que no parezcan plantilla.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "FABRICA"
+   }
+  },
+  {
+   "id": "salida",
+   "beat": "x",
+   "segundos": 4,
+   "vo": "Otro los sube y los programa. Y hay doce videos de reserva por si algo falla.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "FABRICA"
+   }
+  },
+  {
+   "id": "guardianes",
+   "beat": "x",
+   "segundos": 4,
+   "vo": "Y tres guardianes vigilan que nada se rompa.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "FABRICA"
+   }
+  },
+  {
+   "id": "yo",
+   "beat": "x",
+   "segundos": 4,
+   "vo": "¿Y yo? Apruebo lo grande… desde el celular.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "FABRICA"
+   }
+  },
+  {
+   "id": "resultado",
+   "beat": "x",
+   "segundos": 4,
+   "vo": "Hoy el canal hace setenta y cinco mil vistas por día.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "FABRICA"
+   }
+  },
+  {
+   "id": "kit",
+   "beat": "x",
+   "segundos": 4,
+   "vo": "Lo que aprendí armando esta fábrica lo puse en el Kit Negocio en Marcha, para tu negocio.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "FABRICA"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "x",
+   "segundos": 4,
+   "vo": "Comentá FABRICA y te sumo a la comunidad. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "FABRICA"
+   }
+  }
+ ]
+}

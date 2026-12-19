@@ -17,6 +17,13 @@ Cada video nuevo se arma así (no con `src/heroes/*` ni con el Video.tsx viejo):
 
 Siguen valiendo: nombrar a Claude desde el seg 1, resultado antes que proceso, Kit Negocio en Marcha como revelación, español argentino, no inventar métricas ni prometer plata.
 
+## REGLA DE GANCHO (usuario, 18/12/2026, para todos los videos)
+- Abarcativo desde el seg 0: le habla a mucha gente ("Si usás Claude…", "Si todavía usás ChatGPT…"), no a un nicho chico.
+- Entrada REPENTINA e iluminada: cuadro 0 = texto gigante ya en pantalla + flash blanco + golpe de sonido + temblor. Nada de fundidos, logos ni intro.
+- En 0–1 s se ve la imagen literal del gancho; en 1–3 s se dice de qué trata y qué se lleva el espectador.
+- Desarrollo que se entiende visualmente al instante: 1 corte/cambio de plano por segundo, contador visible (1/3, 2/3…), resultado antes que proceso.
+- Ficha completa y desglose de los virales top: doc https://claude.ai/artifact/N25P7gyf1vJ9Jmr2X79CWA (sección "Ficha de gancho").
+
 ## Skills incluidas en `.claude/skills` (gratis)
 - `remotion-best-practices` y `remotion-*`: skills oficiales de Remotion.
 - `mg-*`: Motion Graphics Skill Pack de Charlie Hills (MIT, github.com/charlie947/motion-graphics-skills). Usar `mg-motion-effects` (16 recetas: chart morph, masked type, spring stack, glass focus, flowing paths…) como recetario para escenas; adaptarlas a Remotion (todo calculado desde el cuadro, sin HTML aparte).
