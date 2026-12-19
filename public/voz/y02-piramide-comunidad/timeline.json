@@ -1,0 +1,873 @@
+{
+ "audio": "voz/y02-piramide-comunidad/voz.wav",
+ "motor": "gemini",
+ "voz": "Charon",
+ "modelo": "gemini-3.1-flash-tts-preview",
+ "tramos": [
+  {
+   "id": "gancho",
+   "inicioMs": 0,
+   "finMs": 7100
+  },
+  {
+   "id": "e1",
+   "inicioMs": 7257,
+   "finMs": 12467
+  },
+  {
+   "id": "e2",
+   "inicioMs": 12623,
+   "finMs": 20800
+  },
+  {
+   "id": "e3",
+   "inicioMs": 20957,
+   "finMs": 30715
+  },
+  {
+   "id": "e4",
+   "inicioMs": 30872,
+   "finMs": 37877
+  },
+  {
+   "id": "cima",
+   "inicioMs": 38033,
+   "finMs": 47863
+  },
+  {
+   "id": "cta",
+   "inicioMs": 48020,
+   "finMs": 50130
+  }
+ ],
+ "palabras": [
+  {
+   "text": "El",
+   "startMs": 0,
+   "tramo": "gancho",
+   "endMs": 506
+  },
+  {
+   "text": "noventa",
+   "startMs": 506,
+   "tramo": "gancho",
+   "endMs": 865
+  },
+  {
+   "text": "por",
+   "startMs": 865,
+   "tramo": "gancho",
+   "endMs": 1123
+  },
+  {
+   "text": "ciento",
+   "startMs": 1123,
+   "tramo": "gancho",
+   "endMs": 1236
+  },
+  {
+   "text": "de",
+   "startMs": 1236,
+   "tramo": "gancho",
+   "endMs": 1382
+  },
+  {
+   "text": "los",
+   "startMs": 1382,
+   "tramo": "gancho",
+   "endMs": 1831
+  },
+  {
+   "text": "argentinos",
+   "startMs": 1831,
+   "tramo": "gancho",
+   "endMs": 2123
+  },
+  {
+   "text": "que",
+   "startMs": 2123,
+   "tramo": "gancho",
+   "endMs": 2359
+  },
+  {
+   "text": "usan",
+   "startMs": 2359,
+   "tramo": "gancho",
+   "endMs": 2618
+  },
+  {
+   "text": "Claude",
+   "startMs": 2618,
+   "tramo": "gancho",
+   "endMs": 3044
+  },
+  {
+   "text": "están",
+   "startMs": 3044,
+   "tramo": "gancho",
+   "endMs": 3202
+  },
+  {
+   "text": "en",
+   "startMs": 3202,
+   "tramo": "gancho",
+   "endMs": 3314
+  },
+  {
+   "text": "el",
+   "startMs": 3314,
+   "tramo": "gancho",
+   "endMs": 3719
+  },
+  {
+   "text": "escalón",
+   "startMs": 3719,
+   "tramo": "gancho",
+   "endMs": 3988
+  },
+  {
+   "text": "más",
+   "startMs": 3988,
+   "tramo": "gancho",
+   "endMs": 4303
+  },
+  {
+   "text": "bajo.",
+   "startMs": 4303,
+   "tramo": "gancho",
+   "endMs": 5201
+  },
+  {
+   "text": "¿Vos",
+   "startMs": 5201,
+   "tramo": "gancho",
+   "endMs": 5381
+  },
+  {
+   "text": "en",
+   "startMs": 5381,
+   "tramo": "gancho",
+   "endMs": 5561
+  },
+  {
+   "text": "cuál",
+   "startMs": 5561,
+   "tramo": "gancho",
+   "endMs": 5965
+  },
+  {
+   "text": "estás?",
+   "startMs": 5965,
+   "tramo": "gancho",
+   "endMs": 6865
+  },
+  {
+   "text": "Escalón",
+   "startMs": 7257,
+   "tramo": "e1",
+   "endMs": 7543
+  },
+  {
+   "text": "uno:",
+   "startMs": 7543,
+   "tramo": "e1",
+   "endMs": 7909
+  },
+  {
+   "text": "nunca",
+   "startMs": 7909,
+   "tramo": "e1",
+   "endMs": 8076
+  },
+  {
+   "text": "lo",
+   "startMs": 8076,
+   "tramo": "e1",
+   "endMs": 8386
+  },
+  {
+   "text": "abriste.",
+   "startMs": 8386,
+   "tramo": "e1",
+   "endMs": 9214
+  },
+  {
+   "text": "Primer",
+   "startMs": 9214,
+   "tramo": "e1",
+   "endMs": 9452
+  },
+  {
+   "text": "paso:",
+   "startMs": 9452,
+   "tramo": "e1",
+   "endMs": 9635
+  },
+  {
+   "text": "le",
+   "startMs": 9635,
+   "tramo": "e1",
+   "endMs": 9898
+  },
+  {
+   "text": "sacás",
+   "startMs": 9898,
+   "tramo": "e1",
+   "endMs": 10017
+  },
+  {
+   "text": "una",
+   "startMs": 10017,
+   "tramo": "e1",
+   "endMs": 10200
+  },
+  {
+   "text": "foto",
+   "startMs": 10200,
+   "tramo": "e1",
+   "endMs": 10303
+  },
+  {
+   "text": "a",
+   "startMs": 10303,
+   "tramo": "e1",
+   "endMs": 10407
+  },
+  {
+   "text": "una",
+   "startMs": 10407,
+   "tramo": "e1",
+   "endMs": 10741
+  },
+  {
+   "text": "factura",
+   "startMs": 10741,
+   "tramo": "e1",
+   "endMs": 10852
+  },
+  {
+   "text": "y",
+   "startMs": 10852,
+   "tramo": "e1",
+   "endMs": 10964
+  },
+  {
+   "text": "te",
+   "startMs": 10964,
+   "tramo": "e1",
+   "endMs": 11067
+  },
+  {
+   "text": "la",
+   "startMs": 11067,
+   "tramo": "e1",
+   "endMs": 11306
+  },
+  {
+   "text": "explica",
+   "startMs": 11306,
+   "tramo": "e1",
+   "endMs": 11441
+  },
+  {
+   "text": "en",
+   "startMs": 11441,
+   "tramo": "e1",
+   "endMs": 11783
+  },
+  {
+   "text": "criollo.",
+   "startMs": 11783,
+   "tramo": "e1",
+   "endMs": 12623
+  },
+  {
+   "text": "Escalón",
+   "startMs": 12623,
+   "tramo": "e2",
+   "endMs": 12971
+  },
+  {
+   "text": "dos:",
+   "startMs": 12971,
+   "tramo": "e2",
+   "endMs": 13310
+  },
+  {
+   "text": "lo",
+   "startMs": 13310,
+   "tramo": "e2",
+   "endMs": 13600
+  },
+  {
+   "text": "usás",
+   "startMs": 13600,
+   "tramo": "e2",
+   "endMs": 13823
+  },
+  {
+   "text": "como",
+   "startMs": 13823,
+   "tramo": "e2",
+   "endMs": 14142
+  },
+  {
+   "text": "Google.",
+   "startMs": 14142,
+   "tramo": "e2",
+   "endMs": 14704
+  },
+  {
+   "text": "Le",
+   "startMs": 14704,
+   "tramo": "e2",
+   "endMs": 14868
+  },
+  {
+   "text": "pedís",
+   "startMs": 14868,
+   "tramo": "e2",
+   "endMs": 15149
+  },
+  {
+   "text": "ideas",
+   "startMs": 15149,
+   "tramo": "e2",
+   "endMs": 15391
+  },
+  {
+   "text": "y",
+   "startMs": 15391,
+   "tramo": "e2",
+   "endMs": 15516
+  },
+  {
+   "text": "te",
+   "startMs": 15516,
+   "tramo": "e2",
+   "endMs": 15787
+  },
+  {
+   "text": "devuelve",
+   "startMs": 15787,
+   "tramo": "e2",
+   "endMs": 16145
+  },
+  {
+   "text": "cualquier",
+   "startMs": 16145,
+   "tramo": "e2",
+   "endMs": 16542
+  },
+  {
+   "text": "cosa.",
+   "startMs": 16542,
+   "tramo": "e2",
+   "endMs": 17374
+  },
+  {
+   "text": "Dale",
+   "startMs": 17374,
+   "tramo": "e2",
+   "endMs": 17626
+  },
+  {
+   "text": "un",
+   "startMs": 17626,
+   "tramo": "e2",
+   "endMs": 17810
+  },
+  {
+   "text": "rol",
+   "startMs": 17810,
+   "tramo": "e2",
+   "endMs": 18090
+  },
+  {
+   "text": "y",
+   "startMs": 18090,
+   "tramo": "e2",
+   "endMs": 18565
+  },
+  {
+   "text": "contexto,",
+   "startMs": 18565,
+   "tramo": "e2",
+   "endMs": 18778
+  },
+  {
+   "text": "y",
+   "startMs": 18778,
+   "tramo": "e2",
+   "endMs": 18923
+  },
+  {
+   "text": "te",
+   "startMs": 18923,
+   "tramo": "e2",
+   "endMs": 19126
+  },
+  {
+   "text": "arma",
+   "startMs": 19126,
+   "tramo": "e2",
+   "endMs": 19271
+  },
+  {
+   "text": "el",
+   "startMs": 19271,
+   "tramo": "e2",
+   "endMs": 19532
+  },
+  {
+   "text": "guion",
+   "startMs": 19532,
+   "tramo": "e2",
+   "endMs": 19871
+  },
+  {
+   "text": "entero.",
+   "startMs": 19871,
+   "tramo": "e2",
+   "endMs": 20771
+  },
+  {
+   "text": "Escalón",
+   "startMs": 20957,
+   "tramo": "e3",
+   "endMs": 21370
+  },
+  {
+   "text": "tres:",
+   "startMs": 21370,
+   "tramo": "e3",
+   "endMs": 22023
+  },
+  {
+   "text": "creás",
+   "startMs": 22023,
+   "tramo": "e3",
+   "endMs": 22631
+  },
+  {
+   "text": "contenido.",
+   "startMs": 22631,
+   "tramo": "e3",
+   "endMs": 23193
+  },
+  {
+   "text": "Robots",
+   "startMs": 23193,
+   "tramo": "e3",
+   "endMs": 23422
+  },
+  {
+   "text": "que",
+   "startMs": 23422,
+   "tramo": "e3",
+   "endMs": 23606
+  },
+  {
+   "text": "te",
+   "startMs": 23606,
+   "tramo": "e3",
+   "endMs": 23824
+  },
+  {
+   "text": "dan",
+   "startMs": 23824,
+   "tramo": "e3",
+   "endMs": 23973
+  },
+  {
+   "text": "la",
+   "startMs": 23973,
+   "tramo": "e3",
+   "endMs": 24397
+  },
+  {
+   "text": "idea,",
+   "startMs": 24397,
+   "tramo": "e3",
+   "endMs": 24626
+  },
+  {
+   "text": "el",
+   "startMs": 24626,
+   "tramo": "e3",
+   "endMs": 24936
+  },
+  {
+   "text": "guion",
+   "startMs": 24936,
+   "tramo": "e3",
+   "endMs": 25142
+  },
+  {
+   "text": "y",
+   "startMs": 25142,
+   "tramo": "e3",
+   "endMs": 25257
+  },
+  {
+   "text": "el",
+   "startMs": 25257,
+   "tramo": "e3",
+   "endMs": 25681
+  },
+  {
+   "text": "título",
+   "startMs": 25681,
+   "tramo": "e3",
+   "endMs": 26037
+  },
+  {
+   "text": "todos",
+   "startMs": 26037,
+   "tramo": "e3",
+   "endMs": 26220
+  },
+  {
+   "text": "los",
+   "startMs": 26220,
+   "tramo": "e3",
+   "endMs": 26599
+  },
+  {
+   "text": "días.",
+   "startMs": 26599,
+   "tramo": "e3",
+   "endMs": 27298
+  },
+  {
+   "text": "Así",
+   "startMs": 27298,
+   "tramo": "e3",
+   "endMs": 27539
+  },
+  {
+   "text": "hice",
+   "startMs": 27539,
+   "tramo": "e3",
+   "endMs": 27780
+  },
+  {
+   "text": "casi",
+   "startMs": 27780,
+   "tramo": "e3",
+   "endMs": 28112
+  },
+  {
+   "text": "tres",
+   "startMs": 28112,
+   "tramo": "e3",
+   "endMs": 28536
+  },
+  {
+   "text": "millones",
+   "startMs": 28536,
+   "tramo": "e3",
+   "endMs": 28777
+  },
+  {
+   "text": "de",
+   "startMs": 28777,
+   "tramo": "e3",
+   "endMs": 29167
+  },
+  {
+   "text": "vistas.",
+   "startMs": 29167,
+   "tramo": "e3",
+   "endMs": 30067
+  },
+  {
+   "text": "Escalón",
+   "startMs": 30872,
+   "tramo": "e4",
+   "endMs": 31177
+  },
+  {
+   "text": "cuatro:",
+   "startMs": 31177,
+   "tramo": "e4",
+   "endMs": 31443
+  },
+  {
+   "text": "tu",
+   "startMs": 31443,
+   "tramo": "e4",
+   "endMs": 31919
+  },
+  {
+   "text": "negocio.",
+   "startMs": 31919,
+   "tramo": "e4",
+   "endMs": 32728
+  },
+  {
+   "text": "Claude",
+   "startMs": 32728,
+   "tramo": "e4",
+   "endMs": 33109
+  },
+  {
+   "text": "contesta",
+   "startMs": 33109,
+   "tramo": "e4",
+   "endMs": 33642
+  },
+  {
+   "text": "consultas,",
+   "startMs": 33642,
+   "tramo": "e4",
+   "endMs": 33908
+  },
+  {
+   "text": "arma",
+   "startMs": 33908,
+   "tramo": "e4",
+   "endMs": 34422
+  },
+  {
+   "text": "presupuestos",
+   "startMs": 34422,
+   "tramo": "e4",
+   "endMs": 34651
+  },
+  {
+   "text": "y",
+   "startMs": 34651,
+   "tramo": "e4",
+   "endMs": 34793
+  },
+  {
+   "text": "te",
+   "startMs": 34793,
+   "tramo": "e4",
+   "endMs": 35117
+  },
+  {
+   "text": "devuelve",
+   "startMs": 35117,
+   "tramo": "e4",
+   "endMs": 35393
+  },
+  {
+   "text": "horas",
+   "startMs": 35393,
+   "tramo": "e4",
+   "endMs": 35640
+  },
+  {
+   "text": "cada",
+   "startMs": 35640,
+   "tramo": "e4",
+   "endMs": 36031
+  },
+  {
+   "text": "semana.",
+   "startMs": 36031,
+   "tramo": "e4",
+   "endMs": 36931
+  },
+  {
+   "text": "Y",
+   "startMs": 38033,
+   "tramo": "cima",
+   "endMs": 38204
+  },
+  {
+   "text": "en",
+   "startMs": 38204,
+   "tramo": "cima",
+   "endMs": 38304
+  },
+  {
+   "text": "la",
+   "startMs": 38304,
+   "tramo": "cima",
+   "endMs": 38664
+  },
+  {
+   "text": "cima:",
+   "startMs": 38664,
+   "tramo": "cima",
+   "endMs": 39016
+  },
+  {
+   "text": "Claude",
+   "startMs": 39016,
+   "tramo": "cima",
+   "endMs": 39196
+  },
+  {
+   "text": "en",
+   "startMs": 39196,
+   "tramo": "cima",
+   "endMs": 39602
+  },
+  {
+   "text": "Acción,",
+   "startMs": 39602,
+   "tramo": "cima",
+   "endMs": 39918
+  },
+  {
+   "text": "la",
+   "startMs": 39918,
+   "tramo": "cima",
+   "endMs": 40233
+  },
+  {
+   "text": "primera",
+   "startMs": 40233,
+   "tramo": "cima",
+   "endMs": 40648
+  },
+  {
+   "text": "comunidad",
+   "startMs": 40648,
+   "tramo": "cima",
+   "endMs": 41036
+  },
+  {
+   "text": "argentina",
+   "startMs": 41036,
+   "tramo": "cima",
+   "endMs": 41244
+  },
+  {
+   "text": "de",
+   "startMs": 41244,
+   "tramo": "cima",
+   "endMs": 41586
+  },
+  {
+   "text": "IA.",
+   "startMs": 41586,
+   "tramo": "cima",
+   "endMs": 42486
+  },
+  {
+   "text": "Gratis:",
+   "startMs": 42614,
+   "tramo": "cima",
+   "endMs": 42966
+  },
+  {
+   "text": "un",
+   "startMs": 42966,
+   "tramo": "cima",
+   "endMs": 43255
+  },
+  {
+   "text": "prompt",
+   "startMs": 43255,
+   "tramo": "cima",
+   "endMs": 43579
+  },
+  {
+   "text": "nuevo",
+   "startMs": 43579,
+   "tramo": "cima",
+   "endMs": 43805
+  },
+  {
+   "text": "cada",
+   "startMs": 43805,
+   "tramo": "cima",
+   "endMs": 44129
+  },
+  {
+   "text": "semana,",
+   "startMs": 44129,
+   "tramo": "cima",
+   "endMs": 44472
+  },
+  {
+   "text": "demos",
+   "startMs": 44472,
+   "tramo": "cima",
+   "endMs": 44851
+  },
+  {
+   "text": "reales",
+   "startMs": 44851,
+   "tramo": "cima",
+   "endMs": 45049
+  },
+  {
+   "text": "y",
+   "startMs": 45049,
+   "tramo": "cima",
+   "endMs": 45130
+  },
+  {
+   "text": "el",
+   "startMs": 45130,
+   "tramo": "cima",
+   "endMs": 45500
+  },
+  {
+   "text": "camino",
+   "startMs": 45500,
+   "tramo": "cima",
+   "endMs": 45726
+  },
+  {
+   "text": "para",
+   "startMs": 45726,
+   "tramo": "cima",
+   "endMs": 46014
+  },
+  {
+   "text": "subir",
+   "startMs": 46014,
+   "tramo": "cima",
+   "endMs": 46240
+  },
+  {
+   "text": "cada",
+   "startMs": 46240,
+   "tramo": "cima",
+   "endMs": 46627
+  },
+  {
+   "text": "escalón.",
+   "startMs": 46627,
+   "tramo": "cima",
+   "endMs": 47527
+  },
+  {
+   "text": "Comentá",
+   "startMs": 48020,
+   "tramo": "cta",
+   "endMs": 48654
+  },
+  {
+   "text": "COMUNIDAD",
+   "startMs": 48654,
+   "tramo": "cta",
+   "endMs": 48982
+  },
+  {
+   "text": "y",
+   "startMs": 48982,
+   "tramo": "cta",
+   "endMs": 49135
+  },
+  {
+   "text": "te",
+   "startMs": 49135,
+   "tramo": "cta",
+   "endMs": 49583
+  },
+  {
+   "text": "agregamos.",
+   "startMs": 49583,
+   "tramo": "cta",
+   "endMs": 50183
+  }
+ ]
+}
