@@ -1,0 +1,38 @@
+{
+ "id": "z08-mientras-dormias",
+ "estilo": "cine",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Mientras dormías, Claude hizo tu trabajo de toda la semana."
+  },
+  {
+   "id": "t1",
+   "vo": "Tres de la mañana."
+  },
+  {
+   "id": "t2",
+   "vo": "Idea: lista. Guion: listo. Título: listo. Video: listo."
+  },
+  {
+   "id": "t3",
+   "vo": "¿Cuántas horas perdiste vos haciendo esto a mano?"
+  },
+  {
+   "id": "t4",
+   "vo": "Así hice casi tres millones de vistas."
+  },
+  {
+   "id": "t5",
+   "vo": "No soy programador."
+  },
+  {
+   "id": "t6",
+   "vo": "Armé el sistema una sola vez."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá COMUNIDAD y te agregamos."
+  }
+ ]
+}

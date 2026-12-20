@@ -14,6 +14,17 @@ import {O05} from './cine/o05';
 import {metaDe, type PropsTL} from './cine/kit2';
 import {Y02, metadataY02} from './cine/y02';
 import {Y03, metadataY03} from './cine/y03';
+import {Z01} from './cine/z01';
+import {metaZ} from './cine/zcomun';
+import {Z10} from './cine/z10';
+import {Z09} from './cine/z09';
+import {Z08} from './cine/z08';
+import {Z07} from './cine/z07';
+import {Z06} from './cine/z06';
+import {Z05} from './cine/z05';
+import {Z04} from './cine/z04';
+import {Z03} from './cine/z03';
+import {Z02} from './cine/z02';
 import {E01, metadataE01, type E01Props} from './cine/e01';
 import {K01v2, metadataK01, type K01Props} from './cine/k01v2';
 import {CodigosCine, metadataCodigos, propsDesdeGuion} from './cine/codigos';
@@ -49,6 +60,16 @@ export const Root: React.FC = () => (
       <Composition id="f02-mientras-dormias" component={F02} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaDe('f02-mientras-dormias')} />
       <Composition id="y02-piramide-comunidad" component={Y02} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metadataY02} />
       <Composition id="y03-piramide-v2" component={Y03} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metadataY03} />
+      <Composition id="z01-curso-estafa" component={Z01} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("z01-curso-estafa")} />
+      <Composition id="z10-prompt-prohibido" component={Z10} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("z10-prompt-prohibido")} />
+      <Composition id="z09-sobrino" component={Z09} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("z09-sobrino")} />
+      <Composition id="z08-mientras-dormias" component={Z08} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("z08-mientras-dormias")} />
+      <Composition id="z07-limite" component={Z07} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("z07-limite")} />
+      <Composition id="z06-quedarse-atras" component={Z06} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("z06-quedarse-atras")} />
+      <Composition id="z05-nadie-te-dice" component={Z05} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("z05-nadie-te-dice")} />
+      <Composition id="z04-deja-chatgpt" component={Z04} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("z04-deja-chatgpt")} />
+      <Composition id="z03-mato-computadora" component={Z03} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("z03-mato-computadora")} />
+      <Composition id="z02-noventa-y-siete" component={Z02} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("z02-noventa-y-siete")} />
       <Composition id="e01-empleados-robot" component={E01} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as E01Props} calculateMetadata={metadataE01} />
       <Composition id="k01-mato-la-compu-v2" component={K01v2} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as K01Props} calculateMetadata={metadataK01} />
       {[gc01, gc02, gc03].map((d) => (

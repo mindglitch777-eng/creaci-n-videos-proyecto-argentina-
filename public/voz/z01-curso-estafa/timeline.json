@@ -1,0 +1,504 @@
+{
+ "audio": "voz/z01-curso-estafa/voz.wav",
+ "motor": "gemini",
+ "voz": "Charon",
+ "modelo": "gemini-3.8-flash-tts",
+ "tramos": [
+  {
+   "id": "gancho",
+   "inicioMs": 0,
+   "finMs": 2220
+  },
+  {
+   "id": "t1",
+   "inicioMs": 2220,
+   "finMs": 3220
+  },
+  {
+   "id": "t2",
+   "inicioMs": 3220,
+   "finMs": 5480
+  },
+  {
+   "id": "t3",
+   "inicioMs": 5480,
+   "finMs": 7980
+  },
+  {
+   "id": "t4",
+   "inicioMs": 8088,
+   "finMs": 9680
+  },
+  {
+   "id": "t5",
+   "inicioMs": 9680,
+   "finMs": 11580
+  },
+  {
+   "id": "t6",
+   "inicioMs": 11580,
+   "finMs": 14800
+  },
+  {
+   "id": "t7",
+   "inicioMs": 14800,
+   "finMs": 18481
+  },
+  {
+   "id": "t8",
+   "inicioMs": 18481,
+   "finMs": 20680
+  },
+  {
+   "id": "cta",
+   "inicioMs": 20680,
+   "finMs": 22160
+  }
+ ],
+ "palabras": [
+  {
+   "text": "Si",
+   "startMs": 0,
+   "endMs": 160,
+   "tramo": "gancho"
+  },
+  {
+   "text": "pagaste",
+   "startMs": 160,
+   "endMs": 520,
+   "tramo": "gancho"
+  },
+  {
+   "text": "un",
+   "startMs": 520,
+   "endMs": 640,
+   "tramo": "gancho"
+  },
+  {
+   "text": "curso",
+   "startMs": 640,
+   "endMs": 880,
+   "tramo": "gancho"
+  },
+  {
+   "text": "de",
+   "startMs": 880,
+   "endMs": 1000,
+   "tramo": "gancho"
+  },
+  {
+   "text": "IA,",
+   "startMs": 1000,
+   "endMs": 1696,
+   "tramo": "gancho"
+  },
+  {
+   "text": "te",
+   "startMs": 1696,
+   "endMs": 1756,
+   "tramo": "gancho"
+  },
+  {
+   "text": "estafaron.",
+   "startMs": 1756,
+   "endMs": 2220,
+   "tramo": "gancho"
+  },
+  {
+   "text": "Y",
+   "startMs": 2220,
+   "endMs": 2636,
+   "tramo": "t1"
+  },
+  {
+   "text": "no",
+   "startMs": 2636,
+   "endMs": 2696,
+   "tramo": "t1"
+  },
+  {
+   "text": "es",
+   "startMs": 2696,
+   "endMs": 2756,
+   "tramo": "t1"
+  },
+  {
+   "text": "culpa",
+   "startMs": 2756,
+   "endMs": 2816,
+   "tramo": "t1"
+  },
+  {
+   "text": "tuya.",
+   "startMs": 2816,
+   "endMs": 3220,
+   "tramo": "t1"
+  },
+  {
+   "text": "Te",
+   "startMs": 3220,
+   "endMs": 3320,
+   "tramo": "t2"
+  },
+  {
+   "text": "vendieron",
+   "startMs": 3320,
+   "endMs": 3710,
+   "tramo": "t2"
+  },
+  {
+   "text": "cien",
+   "startMs": 3710,
+   "endMs": 3900,
+   "tramo": "t2"
+  },
+  {
+   "text": "tips",
+   "startMs": 3900,
+   "endMs": 4200,
+   "tramo": "t2"
+  },
+  {
+   "text": "sueltos",
+   "startMs": 4200,
+   "endMs": 4540,
+   "tramo": "t2"
+  },
+  {
+   "text": "y",
+   "startMs": 4540,
+   "endMs": 4620,
+   "tramo": "t2"
+  },
+  {
+   "text": "un",
+   "startMs": 4620,
+   "endMs": 4740,
+   "tramo": "t2"
+  },
+  {
+   "text": "PDF.",
+   "startMs": 4740,
+   "endMs": 5480,
+   "tramo": "t2"
+  },
+  {
+   "text": "¿Cuántos",
+   "startMs": 5480,
+   "endMs": 5860,
+   "tramo": "t3"
+  },
+  {
+   "text": "usaste?",
+   "startMs": 5860,
+   "endMs": 6780,
+   "tramo": "t3"
+  },
+  {
+   "text": "Cero.",
+   "startMs": 6780,
+   "endMs": 7980,
+   "tramo": "t3"
+  },
+  {
+   "text": "Porque",
+   "startMs": 8088,
+   "endMs": 8148,
+   "tramo": "t4"
+  },
+  {
+   "text": "el",
+   "startMs": 8148,
+   "endMs": 8208,
+   "tramo": "t4"
+  },
+  {
+   "text": "secreto",
+   "startMs": 8208,
+   "endMs": 8440,
+   "tramo": "t4"
+  },
+  {
+   "text": "no",
+   "startMs": 8440,
+   "endMs": 8600,
+   "tramo": "t4"
+  },
+  {
+   "text": "son",
+   "startMs": 8600,
+   "endMs": 8780,
+   "tramo": "t4"
+  },
+  {
+   "text": "los",
+   "startMs": 8780,
+   "endMs": 8920,
+   "tramo": "t4"
+  },
+  {
+   "text": "prompts.",
+   "startMs": 8920,
+   "endMs": 9680,
+   "tramo": "t4"
+  },
+  {
+   "text": "Es",
+   "startMs": 9680,
+   "endMs": 9860,
+   "tramo": "t5"
+  },
+  {
+   "text": "tener",
+   "startMs": 9860,
+   "endMs": 10226,
+   "tramo": "t5"
+  },
+  {
+   "text": "el",
+   "startMs": 10226,
+   "endMs": 10286,
+   "tramo": "t5"
+  },
+  {
+   "text": "sistema",
+   "startMs": 10286,
+   "endMs": 10580,
+   "tramo": "t5"
+  },
+  {
+   "text": "armado.",
+   "startMs": 10580,
+   "endMs": 11580,
+   "tramo": "t5"
+  },
+  {
+   "text": "Robots",
+   "startMs": 11580,
+   "endMs": 12402,
+   "tramo": "t6"
+  },
+  {
+   "text": "de",
+   "startMs": 12402,
+   "endMs": 12462,
+   "tramo": "t6"
+  },
+  {
+   "text": "Claude",
+   "startMs": 12462,
+   "endMs": 12522,
+   "tramo": "t6"
+  },
+  {
+   "text": "que",
+   "startMs": 12522,
+   "endMs": 12582,
+   "tramo": "t6"
+  },
+  {
+   "text": "te",
+   "startMs": 12582,
+   "endMs": 12642,
+   "tramo": "t6"
+  },
+  {
+   "text": "dan",
+   "startMs": 12642,
+   "endMs": 12780,
+   "tramo": "t6"
+  },
+  {
+   "text": "la",
+   "startMs": 12780,
+   "endMs": 12860,
+   "tramo": "t6"
+  },
+  {
+   "text": "idea,",
+   "startMs": 12860,
+   "endMs": 13240,
+   "tramo": "t6"
+  },
+  {
+   "text": "el",
+   "startMs": 13240,
+   "endMs": 13360,
+   "tramo": "t6"
+  },
+  {
+   "text": "guion",
+   "startMs": 13360,
+   "endMs": 13620,
+   "tramo": "t6"
+  },
+  {
+   "text": "y",
+   "startMs": 13620,
+   "endMs": 13720,
+   "tramo": "t6"
+  },
+  {
+   "text": "el",
+   "startMs": 13720,
+   "endMs": 13820,
+   "tramo": "t6"
+  },
+  {
+   "text": "título",
+   "startMs": 13820,
+   "endMs": 14160,
+   "tramo": "t6"
+  },
+  {
+   "text": "solos.",
+   "startMs": 14160,
+   "endMs": 14800,
+   "tramo": "t6"
+  },
+  {
+   "text": "Con",
+   "startMs": 14800,
+   "endMs": 14940,
+   "tramo": "t7"
+  },
+  {
+   "text": "eso",
+   "startMs": 14940,
+   "endMs": 15466,
+   "tramo": "t7"
+  },
+  {
+   "text": "hice",
+   "startMs": 15466,
+   "endMs": 15526,
+   "tramo": "t7"
+  },
+  {
+   "text": "casi",
+   "startMs": 15526,
+   "endMs": 15600,
+   "tramo": "t7"
+  },
+  {
+   "text": "tres",
+   "startMs": 15600,
+   "endMs": 15780,
+   "tramo": "t7"
+  },
+  {
+   "text": "millones",
+   "startMs": 15780,
+   "endMs": 16079,
+   "tramo": "t7"
+  },
+  {
+   "text": "de",
+   "startMs": 16079,
+   "endMs": 16180,
+   "tramo": "t7"
+  },
+  {
+   "text": "vistas,",
+   "startMs": 16180,
+   "endMs": 17000,
+   "tramo": "t7"
+  },
+  {
+   "text": "desde",
+   "startMs": 17000,
+   "endMs": 17504,
+   "tramo": "t7"
+  },
+  {
+   "text": "el",
+   "startMs": 17504,
+   "endMs": 17564,
+   "tramo": "t7"
+  },
+  {
+   "text": "celular.",
+   "startMs": 17564,
+   "endMs": 18481,
+   "tramo": "t7"
+  },
+  {
+   "text": "Y",
+   "startMs": 18481,
+   "endMs": 18541,
+   "tramo": "t8"
+  },
+  {
+   "text": "ese",
+   "startMs": 18541,
+   "endMs": 18601,
+   "tramo": "t8"
+  },
+  {
+   "text": "sistema",
+   "startMs": 18601,
+   "endMs": 18900,
+   "tramo": "t8"
+  },
+  {
+   "text": "no",
+   "startMs": 18900,
+   "endMs": 19000,
+   "tramo": "t8"
+  },
+  {
+   "text": "está",
+   "startMs": 19000,
+   "endMs": 19256,
+   "tramo": "t8"
+  },
+  {
+   "text": "en",
+   "startMs": 19256,
+   "endMs": 19316,
+   "tramo": "t8"
+  },
+  {
+   "text": "ningún",
+   "startMs": 19316,
+   "endMs": 19520,
+   "tramo": "t8"
+  },
+  {
+   "text": "curso.",
+   "startMs": 19520,
+   "endMs": 20680,
+   "tramo": "t8"
+  },
+  {
+   "text": "Comentá",
+   "startMs": 20680,
+   "endMs": 20740,
+   "tramo": "cta"
+  },
+  {
+   "text": "COMUNIDAD",
+   "startMs": 20740,
+   "endMs": 21360,
+   "tramo": "cta"
+  },
+  {
+   "text": "y",
+   "startMs": 21360,
+   "endMs": 21488,
+   "tramo": "cta"
+  },
+  {
+   "text": "te",
+   "startMs": 21488,
+   "endMs": 21560,
+   "tramo": "cta"
+  },
+  {
+   "text": "agregamos.",
+   "startMs": 21560,
+   "endMs": 22160,
+   "tramo": "cta"
+  }
+ ]
+}

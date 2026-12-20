@@ -1,0 +1,416 @@
+{
+ "audio": "voz/z04-deja-chatgpt/voz.wav",
+ "motor": "gemini",
+ "voz": "Charon",
+ "modelo": "gemini-3.8-flash-tts",
+ "tramos": [
+  {
+   "id": "gancho",
+   "inicioMs": 0,
+   "finMs": 4409
+  },
+  {
+   "id": "t1",
+   "inicioMs": 4409,
+   "finMs": 6480
+  },
+  {
+   "id": "t2",
+   "inicioMs": 6480,
+   "finMs": 10370
+  },
+  {
+   "id": "t3",
+   "inicioMs": 10370,
+   "finMs": 14510
+  },
+  {
+   "id": "t4",
+   "inicioMs": 14517,
+   "finMs": 18282
+  },
+  {
+   "id": "t5",
+   "inicioMs": 18282,
+   "finMs": 20510
+  },
+  {
+   "id": "t6",
+   "inicioMs": 20510,
+   "finMs": 23110
+  },
+  {
+   "id": "cta",
+   "inicioMs": 23110,
+   "finMs": 25392
+  }
+ ],
+ "palabras": [
+  {
+   "text": "Si",
+   "startMs": 0,
+   "endMs": 300,
+   "tramo": "gancho"
+  },
+  {
+   "text": "todavía",
+   "startMs": 300,
+   "endMs": 620,
+   "tramo": "gancho"
+  },
+  {
+   "text": "usás",
+   "startMs": 620,
+   "endMs": 980,
+   "tramo": "gancho"
+  },
+  {
+   "text": "ChatGPT",
+   "startMs": 980,
+   "endMs": 1420,
+   "tramo": "gancho"
+  },
+  {
+   "text": "para",
+   "startMs": 1420,
+   "endMs": 1640,
+   "tramo": "gancho"
+  },
+  {
+   "text": "esto,",
+   "startMs": 1640,
+   "endMs": 1950,
+   "tramo": "gancho"
+  },
+  {
+   "text": "estás",
+   "startMs": 1950,
+   "endMs": 2383,
+   "tramo": "gancho"
+  },
+  {
+   "text": "tirando",
+   "startMs": 2383,
+   "endMs": 2806,
+   "tramo": "gancho"
+  },
+  {
+   "text": "horas",
+   "startMs": 2806,
+   "endMs": 3030,
+   "tramo": "gancho"
+  },
+  {
+   "text": "a",
+   "startMs": 3030,
+   "endMs": 3150,
+   "tramo": "gancho"
+  },
+  {
+   "text": "la",
+   "startMs": 3150,
+   "endMs": 3410,
+   "tramo": "gancho"
+  },
+  {
+   "text": "basura.",
+   "startMs": 3410,
+   "endMs": 4409,
+   "tramo": "gancho"
+  },
+  {
+   "text": "Claude",
+   "startMs": 4409,
+   "endMs": 4590,
+   "tramo": "t1"
+  },
+  {
+   "text": "contra",
+   "startMs": 4590,
+   "endMs": 4932,
+   "tramo": "t1"
+  },
+  {
+   "text": "ChatGPT.",
+   "startMs": 4932,
+   "endMs": 5470,
+   "tramo": "t1"
+  },
+  {
+   "text": "Tres",
+   "startMs": 5470,
+   "endMs": 5830,
+   "tramo": "t1"
+  },
+  {
+   "text": "rounds.",
+   "startMs": 5830,
+   "endMs": 6480,
+   "tramo": "t1"
+  },
+  {
+   "text": "Round",
+   "startMs": 6480,
+   "endMs": 6690,
+   "tramo": "t2"
+  },
+  {
+   "text": "uno:",
+   "startMs": 6690,
+   "endMs": 7560,
+   "tramo": "t2"
+  },
+  {
+   "text": "escribir",
+   "startMs": 7560,
+   "endMs": 7900,
+   "tramo": "t2"
+  },
+  {
+   "text": "como",
+   "startMs": 7900,
+   "endMs": 8234,
+   "tramo": "t2"
+  },
+  {
+   "text": "humano.",
+   "startMs": 8234,
+   "endMs": 8920,
+   "tramo": "t2"
+  },
+  {
+   "text": "Claude,",
+   "startMs": 8920,
+   "endMs": 9795,
+   "tramo": "t2"
+  },
+  {
+   "text": "por",
+   "startMs": 9795,
+   "endMs": 9855,
+   "tramo": "t2"
+  },
+  {
+   "text": "nocaut.",
+   "startMs": 9855,
+   "endMs": 10370,
+   "tramo": "t2"
+  },
+  {
+   "text": "Round",
+   "startMs": 10370,
+   "endMs": 10660,
+   "tramo": "t3"
+  },
+  {
+   "text": "dos:",
+   "startMs": 10660,
+   "endMs": 11202,
+   "tramo": "t3"
+  },
+  {
+   "text": "entender",
+   "startMs": 11202,
+   "endMs": 11640,
+   "tramo": "t3"
+  },
+  {
+   "text": "un",
+   "startMs": 11640,
+   "endMs": 11830,
+   "tramo": "t3"
+  },
+  {
+   "text": "archivo",
+   "startMs": 11830,
+   "endMs": 12330,
+   "tramo": "t3"
+  },
+  {
+   "text": "larguísimo.",
+   "startMs": 12330,
+   "endMs": 13310,
+   "tramo": "t3"
+  },
+  {
+   "text": "Claude.",
+   "startMs": 13310,
+   "endMs": 14510,
+   "tramo": "t3"
+  },
+  {
+   "text": "Round",
+   "startMs": 14517,
+   "endMs": 14577,
+   "tramo": "t4"
+  },
+  {
+   "text": "tres:",
+   "startMs": 14577,
+   "endMs": 15059,
+   "tramo": "t4"
+  },
+  {
+   "text": "armar",
+   "startMs": 15059,
+   "endMs": 15350,
+   "tramo": "t4"
+  },
+  {
+   "text": "un",
+   "startMs": 15350,
+   "endMs": 15540,
+   "tramo": "t4"
+  },
+  {
+   "text": "sistema",
+   "startMs": 15540,
+   "endMs": 16034,
+   "tramo": "t4"
+  },
+  {
+   "text": "que",
+   "startMs": 16034,
+   "endMs": 16140,
+   "tramo": "t4"
+  },
+  {
+   "text": "trabaje",
+   "startMs": 16140,
+   "endMs": 16530,
+   "tramo": "t4"
+  },
+  {
+   "text": "solo.",
+   "startMs": 16530,
+   "endMs": 17290,
+   "tramo": "t4"
+  },
+  {
+   "text": "Claude.",
+   "startMs": 17290,
+   "endMs": 18282,
+   "tramo": "t4"
+  },
+  {
+   "text": "¿Y",
+   "startMs": 18282,
+   "endMs": 18342,
+   "tramo": "t5"
+  },
+  {
+   "text": "en",
+   "startMs": 18342,
+   "endMs": 18402,
+   "tramo": "t5"
+  },
+  {
+   "text": "qué",
+   "startMs": 18402,
+   "endMs": 18787,
+   "tramo": "t5"
+  },
+  {
+   "text": "gana",
+   "startMs": 18787,
+   "endMs": 18910,
+   "tramo": "t5"
+  },
+  {
+   "text": "ChatGPT?",
+   "startMs": 18910,
+   "endMs": 19460,
+   "tramo": "t5"
+  },
+  {
+   "text": "En",
+   "startMs": 19460,
+   "endMs": 19780,
+   "tramo": "t5"
+  },
+  {
+   "text": "imágenes.",
+   "startMs": 19780,
+   "endMs": 20510,
+   "tramo": "t5"
+  },
+  {
+   "text": "Para",
+   "startMs": 20510,
+   "endMs": 20999,
+   "tramo": "t6"
+  },
+  {
+   "text": "todo",
+   "startMs": 20999,
+   "endMs": 21169,
+   "tramo": "t6"
+  },
+  {
+   "text": "lo",
+   "startMs": 21169,
+   "endMs": 21280,
+   "tramo": "t6"
+  },
+  {
+   "text": "demás,",
+   "startMs": 21280,
+   "endMs": 21710,
+   "tramo": "t6"
+  },
+  {
+   "text": "el",
+   "startMs": 21710,
+   "endMs": 21940,
+   "tramo": "t6"
+  },
+  {
+   "text": "campeón",
+   "startMs": 21940,
+   "endMs": 22502,
+   "tramo": "t6"
+  },
+  {
+   "text": "es",
+   "startMs": 22502,
+   "endMs": 22562,
+   "tramo": "t6"
+  },
+  {
+   "text": "otro.",
+   "startMs": 22562,
+   "endMs": 23110,
+   "tramo": "t6"
+  },
+  {
+   "text": "Comentá",
+   "startMs": 23110,
+   "endMs": 23590,
+   "tramo": "cta"
+  },
+  {
+   "text": "COMUNIDAD",
+   "startMs": 23590,
+   "endMs": 24230,
+   "tramo": "cta"
+  },
+  {
+   "text": "y",
+   "startMs": 24230,
+   "endMs": 24732,
+   "tramo": "cta"
+  },
+  {
+   "text": "te",
+   "startMs": 24732,
+   "endMs": 24792,
+   "tramo": "cta"
+  },
+  {
+   "text": "agregamos.",
+   "startMs": 24792,
+   "endMs": 25392,
+   "tramo": "cta"
+  }
+ ]
+}

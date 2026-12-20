@@ -1,0 +1,34 @@
+{
+ "id": "z09-sobrino",
+ "estilo": "cine",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Tu sobrino de catorce años ya usa la IA mejor que vos."
+  },
+  {
+   "id": "t1",
+   "vo": "Y te está pasando por arriba."
+  },
+  {
+   "id": "t2",
+   "vo": "Él le pide a Claude que le resuma, que le explique, que le haga videos."
+  },
+  {
+   "id": "t3",
+   "vo": "¿Y vos? Seguís haciendo todo a mano."
+  },
+  {
+   "id": "t4",
+   "vo": "No necesitás saber más."
+  },
+  {
+   "id": "t5",
+   "vo": "Necesitás que alguien te muestre el camino corto."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá COMUNIDAD y te agregamos."
+  }
+ ]
+}

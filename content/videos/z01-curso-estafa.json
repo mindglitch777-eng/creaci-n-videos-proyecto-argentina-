@@ -1,0 +1,46 @@
+{
+ "id": "z01-curso-estafa",
+ "estilo": "cine",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Si pagaste un curso de IA, te estafaron."
+  },
+  {
+   "id": "t1",
+   "vo": "Y no es culpa tuya."
+  },
+  {
+   "id": "t2",
+   "vo": "Te vendieron cien tips sueltos y un PDF."
+  },
+  {
+   "id": "t3",
+   "vo": "¿Cuántos usaste? Cero."
+  },
+  {
+   "id": "t4",
+   "vo": "Porque el secreto no son los prompts."
+  },
+  {
+   "id": "t5",
+   "vo": "Es tener el sistema armado."
+  },
+  {
+   "id": "t6",
+   "vo": "Robots de Claude que te dan la idea, el guion y el título solos."
+  },
+  {
+   "id": "t7",
+   "vo": "Con eso hice casi tres millones de vistas, desde el celular."
+  },
+  {
+   "id": "t8",
+   "vo": "Y ese sistema no está en ningún curso."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá COMUNIDAD y te agregamos."
+  }
+ ]
+}

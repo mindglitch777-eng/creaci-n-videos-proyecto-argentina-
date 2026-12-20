@@ -1,0 +1,38 @@
+{
+ "id": "z07-limite",
+ "estilo": "cine",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Si Claude te dice que llegaste al límite, el problema sos vos."
+  },
+  {
+   "id": "t1",
+   "vo": "Estás metiendo todo en una sola conversación eterna."
+  },
+  {
+   "id": "t2",
+   "vo": "Cada mensaje nuevo carga todo lo anterior."
+  },
+  {
+   "id": "t3",
+   "vo": "Por eso se te acaba en un rato."
+  },
+  {
+   "id": "t4",
+   "vo": "Solución: un chat por tarea."
+  },
+  {
+   "id": "t5",
+   "vo": "Y un proyecto con tus datos fijos."
+  },
+  {
+   "id": "t6",
+   "vo": "Mismo plan, te rinde muchísimo más."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá COMUNIDAD y te agregamos."
+  }
+ ]
+}

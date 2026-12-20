@@ -1,0 +1,38 @@
+{
+ "id": "z04-deja-chatgpt",
+ "estilo": "cine",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Si todavía usás ChatGPT para esto, estás tirando horas a la basura."
+  },
+  {
+   "id": "t1",
+   "vo": "Claude contra ChatGPT. Tres rounds."
+  },
+  {
+   "id": "t2",
+   "vo": "Round uno: escribir como humano. Claude, por nocaut."
+  },
+  {
+   "id": "t3",
+   "vo": "Round dos: entender un archivo larguísimo. Claude."
+  },
+  {
+   "id": "t4",
+   "vo": "Round tres: armar un sistema que trabaje solo. Claude."
+  },
+  {
+   "id": "t5",
+   "vo": "¿Y en qué gana ChatGPT? En imágenes."
+  },
+  {
+   "id": "t6",
+   "vo": "Para todo lo demás, el campeón es otro."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá COMUNIDAD y te agregamos."
+  }
+ ]
+}

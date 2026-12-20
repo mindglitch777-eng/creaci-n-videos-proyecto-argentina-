@@ -1,0 +1,46 @@
+{
+ "id": "z02-noventa-y-siete",
+ "estilo": "cine",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "El noventa y siete por ciento usa Claude como si fuera Google."
+  },
+  {
+   "id": "t1",
+   "vo": "¿Vos sos del tres por ciento?"
+  },
+  {
+   "id": "t2",
+   "vo": "Le escribís una pregunta y te devuelve cualquier cosa."
+  },
+  {
+   "id": "t3",
+   "vo": "El tres por ciento hace esto:"
+  },
+  {
+   "id": "t4",
+   "vo": "le da un rol, contexto y un ejemplo."
+  },
+  {
+   "id": "t5",
+   "vo": "Mismo Claude. Resultado opuesto."
+  },
+  {
+   "id": "t6",
+   "vo": "Mirá la diferencia."
+  },
+  {
+   "id": "t7",
+   "vo": "De una lista genérica, a un guion completo listo para grabar."
+  },
+  {
+   "id": "t8",
+   "vo": "Ahora ya sabés el secreto del tres por ciento."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá COMUNIDAD y te agregamos."
+  }
+ ]
+}

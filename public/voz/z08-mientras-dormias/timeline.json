@@ -1,0 +1,356 @@
+{
+ "audio": "voz/z08-mientras-dormias/voz.wav",
+ "motor": "gemini",
+ "voz": "Charon",
+ "modelo": "gemini-3.8-flash-tts",
+ "tramos": [
+  {
+   "id": "gancho",
+   "inicioMs": 60,
+   "finMs": 3330
+  },
+  {
+   "id": "t1",
+   "inicioMs": 3330,
+   "finMs": 4480
+  },
+  {
+   "id": "t2",
+   "inicioMs": 4480,
+   "finMs": 10352
+  },
+  {
+   "id": "t3",
+   "inicioMs": 11540,
+   "finMs": 13940
+  },
+  {
+   "id": "t4",
+   "inicioMs": 13940,
+   "finMs": 16210
+  },
+  {
+   "id": "t5",
+   "inicioMs": 16210,
+   "finMs": 17360
+  },
+  {
+   "id": "t6",
+   "inicioMs": 17360,
+   "finMs": 19400
+  },
+  {
+   "id": "cta",
+   "inicioMs": 19400,
+   "finMs": 21469
+  }
+ ],
+ "palabras": [
+  {
+   "text": "Mientras",
+   "startMs": 60,
+   "endMs": 661,
+   "tramo": "gancho"
+  },
+  {
+   "text": "dormías,",
+   "startMs": 661,
+   "endMs": 1100,
+   "tramo": "gancho"
+  },
+  {
+   "text": "Claude",
+   "startMs": 1100,
+   "endMs": 1400,
+   "tramo": "gancho"
+  },
+  {
+   "text": "hizo",
+   "startMs": 1400,
+   "endMs": 1570,
+   "tramo": "gancho"
+  },
+  {
+   "text": "tu",
+   "startMs": 1570,
+   "endMs": 1800,
+   "tramo": "gancho"
+  },
+  {
+   "text": "trabajo",
+   "startMs": 1800,
+   "endMs": 2155,
+   "tramo": "gancho"
+  },
+  {
+   "text": "de",
+   "startMs": 2155,
+   "endMs": 2270,
+   "tramo": "gancho"
+  },
+  {
+   "text": "toda",
+   "startMs": 2270,
+   "endMs": 2520,
+   "tramo": "gancho"
+  },
+  {
+   "text": "la",
+   "startMs": 2520,
+   "endMs": 3158,
+   "tramo": "gancho"
+  },
+  {
+   "text": "semana.",
+   "startMs": 3158,
+   "endMs": 3330,
+   "tramo": "gancho"
+  },
+  {
+   "text": "Tres",
+   "startMs": 3330,
+   "endMs": 3530,
+   "tramo": "t1"
+  },
+  {
+   "text": "de",
+   "startMs": 3530,
+   "endMs": 3650,
+   "tramo": "t1"
+  },
+  {
+   "text": "la",
+   "startMs": 3650,
+   "endMs": 4194,
+   "tramo": "t1"
+  },
+  {
+   "text": "mañana.",
+   "startMs": 4194,
+   "endMs": 4480,
+   "tramo": "t1"
+  },
+  {
+   "text": "Idea:",
+   "startMs": 4480,
+   "endMs": 4884,
+   "tramo": "t2"
+  },
+  {
+   "text": "lista.",
+   "startMs": 4884,
+   "endMs": 5620,
+   "tramo": "t2"
+  },
+  {
+   "text": "Guion:",
+   "startMs": 5620,
+   "endMs": 6589,
+   "tramo": "t2"
+  },
+  {
+   "text": "listo.",
+   "startMs": 6589,
+   "endMs": 7493,
+   "tramo": "t2"
+  },
+  {
+   "text": "Título:",
+   "startMs": 7493,
+   "endMs": 7553,
+   "tramo": "t2"
+  },
+  {
+   "text": "listo.",
+   "startMs": 7553,
+   "endMs": 8507,
+   "tramo": "t2"
+  },
+  {
+   "text": "Video:",
+   "startMs": 8507,
+   "endMs": 9152,
+   "tramo": "t2"
+  },
+  {
+   "text": "listo.",
+   "startMs": 9152,
+   "endMs": 10352,
+   "tramo": "t2"
+  },
+  {
+   "text": "¿Cuántas",
+   "startMs": 11540,
+   "endMs": 11850,
+   "tramo": "t3"
+  },
+  {
+   "text": "horas",
+   "startMs": 11850,
+   "endMs": 12170,
+   "tramo": "t3"
+  },
+  {
+   "text": "perdiste",
+   "startMs": 12170,
+   "endMs": 12450,
+   "tramo": "t3"
+  },
+  {
+   "text": "vos",
+   "startMs": 12450,
+   "endMs": 12680,
+   "tramo": "t3"
+  },
+  {
+   "text": "haciendo",
+   "startMs": 12680,
+   "endMs": 12970,
+   "tramo": "t3"
+  },
+  {
+   "text": "esto",
+   "startMs": 12970,
+   "endMs": 13170,
+   "tramo": "t3"
+  },
+  {
+   "text": "a",
+   "startMs": 13170,
+   "endMs": 13290,
+   "tramo": "t3"
+  },
+  {
+   "text": "mano?",
+   "startMs": 13290,
+   "endMs": 13940,
+   "tramo": "t3"
+  },
+  {
+   "text": "Así",
+   "startMs": 13940,
+   "endMs": 14170,
+   "tramo": "t4"
+  },
+  {
+   "text": "hice",
+   "startMs": 14170,
+   "endMs": 14433,
+   "tramo": "t4"
+  },
+  {
+   "text": "casi",
+   "startMs": 14433,
+   "endMs": 14720,
+   "tramo": "t4"
+  },
+  {
+   "text": "tres",
+   "startMs": 14720,
+   "endMs": 15000,
+   "tramo": "t4"
+  },
+  {
+   "text": "millones",
+   "startMs": 15000,
+   "endMs": 15320,
+   "tramo": "t4"
+  },
+  {
+   "text": "de",
+   "startMs": 15320,
+   "endMs": 15710,
+   "tramo": "t4"
+  },
+  {
+   "text": "vistas.",
+   "startMs": 15710,
+   "endMs": 16210,
+   "tramo": "t4"
+  },
+  {
+   "text": "No",
+   "startMs": 16210,
+   "endMs": 16430,
+   "tramo": "t5"
+  },
+  {
+   "text": "soy",
+   "startMs": 16430,
+   "endMs": 16993,
+   "tramo": "t5"
+  },
+  {
+   "text": "programador.",
+   "startMs": 16993,
+   "endMs": 17360,
+   "tramo": "t5"
+  },
+  {
+   "text": "Armé",
+   "startMs": 17360,
+   "endMs": 17580,
+   "tramo": "t6"
+  },
+  {
+   "text": "el",
+   "startMs": 17580,
+   "endMs": 17900,
+   "tramo": "t6"
+  },
+  {
+   "text": "sistema",
+   "startMs": 17900,
+   "endMs": 18170,
+   "tramo": "t6"
+  },
+  {
+   "text": "una",
+   "startMs": 18170,
+   "endMs": 18777,
+   "tramo": "t6"
+  },
+  {
+   "text": "sola",
+   "startMs": 18777,
+   "endMs": 18837,
+   "tramo": "t6"
+  },
+  {
+   "text": "vez.",
+   "startMs": 18837,
+   "endMs": 19400,
+   "tramo": "t6"
+  },
+  {
+   "text": "Comentá",
+   "startMs": 19400,
+   "endMs": 20045,
+   "tramo": "cta"
+  },
+  {
+   "text": "COMUNIDAD",
+   "startMs": 20045,
+   "endMs": 20170,
+   "tramo": "cta"
+  },
+  {
+   "text": "y",
+   "startMs": 20170,
+   "endMs": 20310,
+   "tramo": "cta"
+  },
+  {
+   "text": "te",
+   "startMs": 20310,
+   "endMs": 20869,
+   "tramo": "cta"
+  },
+  {
+   "text": "agregamos.",
+   "startMs": 20869,
+   "endMs": 21469,
+   "tramo": "cta"
+  }
+ ]
+}

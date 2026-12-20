@@ -1,0 +1,34 @@
+{
+ "id": "z05-nadie-te-dice",
+ "estilo": "cine",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Tres cosas que Claude hace y nadie te dice."
+  },
+  {
+   "id": "t1",
+   "vo": "La tercera es ilegal que sea gratis."
+  },
+  {
+   "id": "t2",
+   "vo": "Uno: se acuerda de vos si le activás la memoria."
+  },
+  {
+   "id": "t3",
+   "vo": "Dos: le sacás una foto a cualquier papel y te lo explica en criollo."
+  },
+  {
+   "id": "t4",
+   "vo": "Tres: le pasás tus textos y aprende a escribir igual que vos."
+  },
+  {
+   "id": "t5",
+   "vo": "Nadie nota que fue Claude."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá COMUNIDAD y te agregamos."
+  }
+ ]
+}

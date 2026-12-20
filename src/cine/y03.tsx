@@ -44,7 +44,7 @@ const Escalon: React.FC<{i: number; activo: boolean; titulo: string}> = ({i, act
   );
 };
 
-const Bandera: React.FC<{w: number; t: number}> = ({w, t}) => {
+export const Bandera: React.FC<{w: number; t: number}> = ({w, t}) => {
   const h = w * 0.62, n = 24;
   const ola = (x: number) => Math.sin(x * 6 + t * 7) * w * 0.035 * x;
   const franja = (y0: number, y1: number, color: string) => {
@@ -63,13 +63,13 @@ const Bandera: React.FC<{w: number; t: number}> = ({w, t}) => {
   );
 };
 
-const Celu: React.FC<{w: number; children?: React.ReactNode; borde?: string}> = ({w, children, borde = '#2a2724'}) => (
+export const Celu: React.FC<{w: number; children?: React.ReactNode; borde?: string}> = ({w, children, borde = '#2a2724'}) => (
   <div style={{width: w, height: w * 2.05, borderRadius: w * 0.14, background: '#050505', padding: w * 0.04, boxSizing: 'border-box', boxShadow: `0 30px 70px rgba(0,0,0,0.6), inset 0 0 0 3px ${borde}`}}>
     <div style={{width: '100%', height: '100%', borderRadius: w * 0.1, overflow: 'hidden', position: 'relative', background: '#000'}}>{children}</div>
   </div>
 );
 
-const Billete: React.FC<{x: number; y: number; r: number}> = ({x, y, r}) => (
+export const Billete: React.FC<{x: number; y: number; r: number}> = ({x, y, r}) => (
   <div style={{position: 'absolute', left: x, top: y, width: 120, height: 58, borderRadius: 8, background: 'linear-gradient(135deg, #7fe0a8, #2fae6a)', border: '3px solid #1d6b43', transform: `rotate(${r}deg)`, display: 'grid', placeItems: 'center', fontFamily: F.pesada, fontSize: 34, color: '#0d3d24'}}>$</div>
 );
 

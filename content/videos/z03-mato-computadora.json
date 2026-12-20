@@ -1,0 +1,38 @@
+{
+ "id": "z03-mato-computadora",
+ "estilo": "cine",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Claude acaba de matar a la computadora."
+  },
+  {
+   "id": "t1",
+   "vo": "Casi tres millones de vistas, solo con el celular."
+  },
+  {
+   "id": "t2",
+   "vo": "¿Seguís esperando tener una PC para empezar?"
+  },
+  {
+   "id": "t3",
+   "vo": "Yo no tengo."
+  },
+  {
+   "id": "t4",
+   "vo": "Cinco robots de Claude en el celular."
+  },
+  {
+   "id": "t5",
+   "vo": "Uno busca la idea. Otro escribe. Otro titula. Otro edita. Otro publica."
+  },
+  {
+   "id": "t6",
+   "vo": "Mientras vos dormís, ellos trabajan."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá COMUNIDAD y te agregamos."
+  }
+ ]
+}

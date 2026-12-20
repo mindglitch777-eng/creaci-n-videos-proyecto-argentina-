@@ -1,0 +1,42 @@
+{
+ "id": "z06-quedarse-atras",
+ "estilo": "cine",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "En un año vas a odiar no haber empezado hoy."
+  },
+  {
+   "id": "t1",
+   "vo": "El tren de la inteligencia artificial ya salió."
+  },
+  {
+   "id": "t2",
+   "vo": "¿Sabés quién va arriba? Gente común."
+  },
+  {
+   "id": "t3",
+   "vo": "Sin programar. Sin computadora."
+  },
+  {
+   "id": "t4",
+   "vo": "Le pidieron a Claude que trabaje por ellos."
+  },
+  {
+   "id": "t5",
+   "vo": "Contenido todos los días, consultas contestadas, horas libres."
+  },
+  {
+   "id": "t6",
+   "vo": "¿Y vos? Seguís en el andén."
+  },
+  {
+   "id": "t7",
+   "vo": "Todavía estás a tiempo de subir."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá COMUNIDAD y te agregamos."
+  }
+ ]
+}

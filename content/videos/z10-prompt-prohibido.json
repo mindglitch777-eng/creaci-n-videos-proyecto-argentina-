@@ -1,0 +1,42 @@
+{
+ "id": "z10-prompt-prohibido",
+ "estilo": "cine",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Este prompt debería estar prohibido."
+  },
+  {
+   "id": "t1",
+   "vo": "Convierte a Claude en tu empleado."
+  },
+  {
+   "id": "t2",
+   "vo": "Paso uno: decile quién es. Un experto en lo tuyo."
+  },
+  {
+   "id": "t3",
+   "vo": "Paso dos: decile para quién trabaja. Vos y tu objetivo."
+  },
+  {
+   "id": "t4",
+   "vo": "Paso tres: pedile que te haga preguntas antes de responder."
+  },
+  {
+   "id": "t5",
+   "vo": "Ahora no te contesta. Te entrevista."
+  },
+  {
+   "id": "t6",
+   "vo": "Y te arma todo a medida."
+  },
+  {
+   "id": "t7",
+   "vo": "El prompt completo y uno nuevo cada semana:"
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá COMUNIDAD y te agregamos."
+  }
+ ]
+}
