@@ -1,0 +1,16 @@
+{"id":"v3-codigos-trampa","estilo":"cine","tramos":[
+{"id":"gancho","vo":"Diez códigos trampa para Claude."},
+{"id":"intro","vo":"No son comandos secretos: son órdenes cortas, y cambian todo lo que te responde."},
+{"id":"c1","vo":"Uno, verdad: deja de ser amable y te dice qué falla en tu plan. Hasta OpenAI tuvo que retirar una versión que le daba la razón a todo el mundo."},
+{"id":"c2","vo":"Dos, humano: te contesta como una persona, no como un folleto."},
+{"id":"c3","vo":"Tres, sin vueltas: solo lo importante, cero relleno."},
+{"id":"c4","vo":"Cuatro, abogado del diablo: deja de aplaudirte y te ataca la idea por todos lados."},
+{"id":"c5","vo":"Cinco, probabilidad: le preguntás si algo va a funcionar y te da un porcentaje con sus razones."},
+{"id":"c6","vo":"Seis, letra chica: pegás un contrato y te marca la trampa."},
+{"id":"c7","vo":"Siete, simulá: lleva tu decisión a cinco años y te muestra varios futuros."},
+{"id":"c8","vo":"Ocho, paso a paso: piensa antes de contestar, y la respuesta sale mucho más sólida."},
+{"id":"c9","vo":"Nueve, por qué: te repregunta hasta encontrar el problema real."},
+{"id":"c10","vo":"Y diez, entrevistame: te hace preguntas antes de responder, y te arma todo a medida."},
+{"id":"guarda","vo":"Guardalo, y mandáselo a ese amigo que le pregunta todo a la IA."},
+{"id":"meta","vo":"Este video también lo hice con Claude."},
+{"id":"cta","vo":"Comentá CÓDIGOS y te paso los diez para copiar."}]}
