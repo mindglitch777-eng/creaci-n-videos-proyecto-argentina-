@@ -46,7 +46,7 @@ export const CtaV: React.FC<{z: Z; palabra: string; regalo: string; tRegalo: num
   return (
     <>
       <Abs x={540} y={210}><Tipo t={t} t0={c - 0.1} texto="COMENTÁ" size={110} color={C.tinta} /></Abs>
-      <Abs x={540} y={370}><Tipo t={t} t0={p - 0.05} texto={palabra} size={palabra.length > 7 ? 150 : 180} color={color} /></Abs>
+      <Abs x={540} y={370}><Tipo t={t} t0={p - 0.05} texto={palabra} size={palabra === 'RESUMEN' ? 160 : palabra.length > 7 ? 150 : 180} color={color} /></Abs>
       <Abs x={540} y={580}><Comentario t={t} t0={p} palabra={palabra} enviar={p + palabra.length * 0.08 + 0.12} /></Abs>
       <Abs x={540} y={1020} style={{transform: `translate(-50%,-50%) scale(${pop(t, tRegalo, 0.3)})`}}>{children}</Abs>
       <Abs x={540} y={1410}><Chip t={t} t0={tRegalo + 0.25} texto={regalo} color={C.verde} size={48} /></Abs>

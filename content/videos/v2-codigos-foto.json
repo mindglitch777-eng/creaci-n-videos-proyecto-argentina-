@@ -1,0 +1,12 @@
+{"id":"v2-codigos-foto","estilo":"cine","tramos":[
+{"id":"gancho","vo":"Subí una foto a ChatGPT, escribí barra identity lock, y te la arregla sin tocarte la cara."},
+{"id":"intro","vo":"No es un botón secreto: es una palabra que le ordena qué hacer. Y hay cinco."},
+{"id":"c2","vo":"Código dos: barra studio quality. Luz de estudio, detalle nítido, y tu selfie parece de un profesional."},
+{"id":"c3","vo":"Tres: barra upscale. Esa foto vieja y borrosa vuelve a verse nítida."},
+{"id":"re","vo":"Pero la mejor es la última."},
+{"id":"c4","vo":"Cuatro: barra cleanup. Saca todo el lío de atrás y te deja a vos solo."},
+{"id":"c5","vo":"Y la quinta no la conoce casi nadie: barra pose only. Cambia la pose, y tu cara queda igual."},
+{"id":"combo","vo":"Y se pueden sumar: cleanup y studio quality, en la misma foto, en dos renglones."},
+{"id":"ojo","vo":"Eso sí: mirá bien la cara antes de subirla, que a veces se le va la mano."},
+{"id":"guarda","vo":"Cinco códigos, cinco arreglos, y ni un solo prompt largo. Guardalo."},
+{"id":"cta","vo":"Comentá FOTO y te paso los cinco con el texto completo."}]}
