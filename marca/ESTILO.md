@@ -33,5 +33,6 @@ Mezclar los dos estilos en un video, brillo en todo, personas con cara tipo cari
 - `new Kit(ST.toon)` da las piezas: `robot({l, r, look, tilt, happy, cara})`, `phone`, `pc`, `card`, `bed`. `l` y `r` son la posición [x,y,z] de cada mano: animar eso mueve los brazos. `cara`: `'sorpresa'` o `'furia'`.
 - `r3d(estilo, n)` dibuja la escena n (0 gancho, 1 desarrollo, 2 resultado, 3 lista, 4 cierre, 5 caras). Son ejemplos fijos: para animar, armar la escena propia y pasarle el tiempo a posiciones, manos y cámara.
 - Tamaño de salida: `r3d.html?w=1080` da 1080x1920. Se dibuja a 1215x2160 y se achica, por eso los grosores no cambian.
+- Fuentes en `fuente/fuentes` (Bangers, Archivo Black, Inter; todas OFL). `r3d.html` espera `npm install` y un servidor en la raíz de la carpeta.
 - Los títulos y subtítulos van encima, en HTML o Remotion. Ejemplos en `../bocetos/estilos/fuente/titles.js`.
 - Un cuadro tarda entre 1 y 2 s sin placa de video, armando la escena de cero. Para un video: armar la escena una vez, mover solo lo que cambia y repartir los cuadros en 4 procesos. Los fondos de rayos quietos se dibujan una sola vez.
