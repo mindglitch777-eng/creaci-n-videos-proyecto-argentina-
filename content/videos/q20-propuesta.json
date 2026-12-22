@@ -1,0 +1,169 @@
+{
+ "id": "q20-propuesta",
+ "titulo": "No te dicen que no. Directamente no te contestan",
+ "grupo": "A",
+ "palabraClave": "PROPUESTA",
+ "resaltar": [
+  "Claude",
+  "contestan",
+  "PROPUESTA",
+  "Kit"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "No te dicen que no. Directamente no te contestan.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "No te dicen que no. Directamente no te contestan.",
+    "resaltar": [
+     "no",
+     "contestan."
+    ],
+    "efecto": "sello",
+    "objeto": "",
+    "sello": "VISTO",
+    "estilo": "hud"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "Mirá la propuesta de este diseñador freelance. Tres páginas que nadie lee.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "estilo": "hud",
+    "timeline": false,
+    "pov": "POV: mandaste la propuesta y te clavaron el visto",
+    "contador": "DÍAS SIN RESPUESTA",
+    "hasta": 9,
+    "unidad": "",
+    "objeto": "📄",
+    "expresion": "cansado",
+    "piel": "#e8bfa0",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f3a4a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "despertar",
+   "beat": "despertar",
+   "segundos": 7,
+   "vo": "Si no sabías que el problema es la propuesta, ahora sí. Si lo sabías pero no sabés cómo cambiarla, pasa. Y si la armás de cero cada vez, perdés horas.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-tres",
+    "lineas": [
+     "No sabe que el problema es la propuesta.",
+     "Sabe, pero no sabe cómo mejorarla.",
+     "La arma de cero para cada cliente."
+    ],
+    "estilo": "hud"
+   }
+  },
+  {
+   "id": "revelacion",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Claude activa el Kit Negocio en Marcha. En ventas, convierte el brief del cliente en una propuesta clara y con precio.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 1,
+    "resultados": [
+     "Brief → propuesta",
+     "Precio por paquetes",
+     "Seguimiento a los 3 días"
+    ],
+    "estilo": "hud",
+    "piel": "#e8bfa0",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f3a4a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "desarrollo",
+   "beat": "resultado",
+   "segundos": 8,
+   "vo": "Lo que cambia: una página clara, tres opciones de precio y seguimiento automático. La cuenta: si cerrás un cliente más por mes de doscientos mil, son doscientos mil pesos más.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "estilo": "hud",
+    "heroe": "pro-resultados",
+    "antes": [
+     [
+      "Propuesta",
+      "3 páginas de texto"
+     ],
+     [
+      "Precio",
+      "Un solo número"
+     ],
+     [
+      "Seguimiento",
+      "Ninguno"
+     ]
+    ],
+    "despues": [
+     [
+      "Propuesta",
+      "1 página clara"
+     ],
+     [
+      "Precio",
+      "3 paquetes"
+     ],
+     [
+      "Seguimiento",
+      "A los 3 días"
+     ]
+    ],
+    "cuenta": [
+     "1 cliente más por mes",
+     "× $200.000"
+    ],
+    "total": "+$200.000 / mes",
+    "piel": "#e8bfa0",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f3a4a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 5,
+   "vo": "Este video también lo hizo Claude. Comentá PROPUESTA y te paso la plantilla.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "PROPUESTA",
+    "promesa": "te paso la plantilla",
+    "pantallaTexto": "Propuesta aceptada ✓",
+    "estilo": "hud",
+    "piel": "#e8bfa0",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f3a4a",
+    "anteojos": true
+   }
+  }
+ ]
+}

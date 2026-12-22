@@ -1,0 +1,97 @@
+{
+ "id": "v15-mito-realidad",
+ "titulo": "#15 Cómo creés que es usar IA en tu negocio vs la realidad",
+ "grupo": "D",
+ "palabraClave": "REALIDAD",
+ "resaltar": [
+  "Claude",
+  "REALIDAD",
+  "realidad:",
+  "Uno:",
+  "Dos:",
+  "Tres:",
+  "foto",
+  "pregunta",
+  "toques"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "mito1",
+   "beat": "golpe",
+   "segundos": 3.8,
+   "vo": "Cómo creés que es usar Claude en tu negocio: un robot gigante destruyendo la ciudad...",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "mito-gigante",
+    "titulo": "Cómo creés que es usar IA en tu negocio:",
+    "resaltar": [
+     "creés",
+     "IA"
+    ]
+   }
+  },
+  {
+   "id": "mito2",
+   "beat": "exageración",
+   "segundos": 3.2,
+   "vo": "...doce pantallas de código y un ingeniero de la NASA.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "mito-laboratorio"
+   }
+  },
+  {
+   "id": "r1",
+   "beat": "realidad",
+   "segundos": 3.4,
+   "vo": "La realidad: Julio, el del kiosco. Uno: saca una foto.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "realidad-paso",
+    "paso": 1
+   }
+  },
+  {
+   "id": "r2",
+   "beat": "realidad",
+   "segundos": 3.8,
+   "vo": "Dos: hace una pregunta. ¿Qué promo hago para vender más alfajores?",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "realidad-paso",
+    "paso": 2
+   }
+  },
+  {
+   "id": "r3",
+   "beat": "realidad",
+   "segundos": 4.6,
+   "vo": "Tres: tres toques en el Kit. Y ya tiene el cartel: llevá tres, pagá dos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "realidad-paso",
+    "paso": 3
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.4,
+   "vo": "Así de simple es Claude con el Kit Negocio en Marcha. Comentá REALIDAD y te muestro.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "REALIDAD",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "una foto, una pregunta, tres toques"
+   }
+  }
+ ]
+}

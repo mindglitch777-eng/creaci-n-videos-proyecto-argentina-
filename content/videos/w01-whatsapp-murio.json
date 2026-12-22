@@ -1,0 +1,154 @@
+{
+ "id": "w01-whatsapp-murio",
+ "titulo": "Claude mató a WhatsApp",
+ "grupo": "A",
+ "palabraClave": "WHATSAPP",
+ "resaltar": [
+  "Claude",
+  "mató",
+  "WhatsApp.",
+  "velorio.",
+  "WHATSAPP",
+  "Kit",
+  "comunidad",
+  "enviar."
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "Claude mató a WhatsApp.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-asesinato",
+    "frase": "Claude mató a WhatsApp."
+   }
+  },
+  {
+   "id": "velorio",
+   "beat": "gancho",
+   "segundos": 2,
+   "vo": "Y este es su velorio.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-velorio",
+    "frase": "Y este es su velorio."
+   }
+  },
+  {
+   "id": "giro",
+   "beat": "giro",
+   "segundos": 4,
+   "vo": "Bueno… WhatsApp no murió. Lo que murió es contestar a mano.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-giro"
+   }
+  },
+  {
+   "id": "noche",
+   "beat": "problema",
+   "segundos": 4,
+   "vo": "Ese que te tenía hasta las doce de la noche con el celular en la mano,",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-medianoche"
+   }
+  },
+  {
+   "id": "tsunami",
+   "beat": "problema",
+   "segundos": 3,
+   "vo": "respondiendo cada ¿precio? uno por uno.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-tsunami"
+   }
+  },
+  {
+   "id": "pegar",
+   "beat": "solucion",
+   "segundos": 2,
+   "vo": "Ahora le pegás el chat a Claude,",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-pegar"
+   }
+  },
+  {
+   "id": "arma",
+   "beat": "solucion",
+   "segundos": 5,
+   "vo": "y en segundos te devuelve la respuesta: con tu precio, en tu tono y con la pregunta que cierra la venta.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-arma"
+   }
+  },
+  {
+   "id": "enviar",
+   "beat": "solucion",
+   "segundos": 2,
+   "vo": "Vos solo apretás enviar.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-enviar"
+   }
+  },
+  {
+   "id": "arena",
+   "beat": "resultado",
+   "segundos": 3,
+   "vo": "Lo que antes te llevaba una hora, ahora son diez minutos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-arena"
+   }
+  },
+  {
+   "id": "dormir",
+   "beat": "resultado",
+   "segundos": 2,
+   "vo": "Y te vas a dormir temprano.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-dormir"
+   }
+  },
+  {
+   "id": "kit",
+   "beat": "solucion",
+   "segundos": 4,
+   "vo": "Los mensajes ya armados para tu negocio están en el Kit Negocio en Marcha.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-kit"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá WHATSAPP y te sumo a la comunidad. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "w-comunidad",
+    "palabra": "WHATSAPP"
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "p01-muestra-pro",
+ "titulo": "Este video lo hizo Claude",
+ "grupo": "A",
+ "palabraClave": "SKILL",
+ "resaltar": [
+  "Claude",
+  "SKILL"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "gancho",
+   "segundos": 5,
+   "vo": "Este video lo hizo Claude. Sin editor, sin After Effects: con código.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-hook",
+    "titulo": "Este video lo hizo Claude",
+    "resaltar": [
+     "Claude"
+    ]
+   }
+  },
+  {
+   "id": "capas",
+   "beat": "desarrollo",
+   "segundos": 6,
+   "vo": "Le escribís una línea y Claude arma el guion, la voz, la animación y los subtítulos, capa por capa.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-capas",
+    "comando": "claude \"hacé un reel sobre mi tema\""
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "cierre",
+   "segundos": 6,
+   "vo": "Vos solo lo revisás y lo subís. Comentá SKILL y te paso el flujo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-telefono",
+    "palabra": "SKILL",
+    "texto": "Vos lo revisás y lo subís."
+   }
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "q02-diez",
+ "titulo": "Estás trabajando el doble para que te vean la mitad",
+ "grupo": "A",
+ "palabraClave": "CORTAR",
+ "resaltar": [
+  "Claude",
+  "doble",
+  "mitad",
+  "CORTAR",
+  "Kit"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "Estás trabajando el doble para que te vean la mitad.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "Estás trabajando el doble para que te vean la mitad.",
+    "resaltar": [
+     "doble",
+     "mitad."
+    ],
+    "efecto": "tajo",
+    "estilo": "particulas"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "Mirá: un creador sube un video por semana. Podría subir diez.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "estilo": "particulas",
+    "pov": "POV: grabaste 3 horas y lo subís una vez",
+    "contador": "HORAS GRABANDO",
+    "hasta": 3,
+    "unidad": "h",
+    "objeto": "🎥",
+    "pant": "10 piezas listas",
+    "piel": "#e8bfa0",
+    "pelo": "#8a4a22",
+    "peinado": "largo",
+    "ropa": "#3a2a5a"
+   }
+  },
+  {
+   "id": "despertar",
+   "beat": "despertar",
+   "segundos": 7,
+   "vo": "Si no sabías que un video rinde diez, ahora sí. Si lo sabías pero te da fiaca, te entiendo. Y si los cortás a mano, perdés el día entero.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-tres",
+    "lineas": [
+     "Un video largo rinde diez piezas.",
+     "Adaptar cada formato cansa.",
+     "Una tarde entera cortando clips."
+    ],
+    "estilo": "particulas"
+   }
+  },
+  {
+   "id": "revelacion",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Ahí entra Claude con el Kit Negocio en Marcha. En contenido, agarra tu video y lo reparte en todos los formatos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 2,
+    "resultados": [
+     "Clips verticales",
+     "Carrusel e hilo",
+     "Newsletter"
+    ],
+    "estilo": "particulas",
+    "piel": "#e8bfa0",
+    "pelo": "#8a4a22",
+    "peinado": "largo",
+    "ropa": "#3a2a5a"
+   }
+  },
+  {
+   "id": "multiplica",
+   "beat": "desarrollo",
+   "segundos": 6,
+   "vo": "Reels, TikTok, carrusel, hilo y newsletter. Un video, diez piezas.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-multiplica",
+    "estilo": "particulas"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 5,
+   "vo": "Este video también lo hizo Claude. Comentá CORTAR y te paso cómo hacerlo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "CORTAR",
+    "promesa": "te paso cómo hacerlo",
+    "estilo": "particulas",
+    "pantallaTexto": "10 piezas listas",
+    "piel": "#e8bfa0",
+    "pelo": "#8a4a22",
+    "peinado": "largo",
+    "ropa": "#3a2a5a"
+   }
+  }
+ ]
+}

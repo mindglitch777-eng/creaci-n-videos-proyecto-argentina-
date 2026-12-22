@@ -1,0 +1,128 @@
+{
+ "id": "q03-hook",
+ "titulo": "Nadie te ignora por casualidad",
+ "grupo": "A",
+ "palabraClave": "HOOKS",
+ "resaltar": [
+  "Claude",
+  "casualidad",
+  "HOOKS",
+  "Kit"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "Nadie te ignora por casualidad.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "Nadie te ignora por casualidad.",
+    "resaltar": [
+     "casualidad."
+    ],
+    "efecto": "alarma",
+    "estilo": "cinetica"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "Tus primeros dos segundos te están matando. Mirá este caso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "estilo": "cinetica",
+    "pov": "POV: te scrollean en el segundo 2",
+    "contador": "SEGUNDOS DE ATENCIÓN",
+    "hasta": 2,
+    "unidad": "s",
+    "objeto": "📉",
+    "expresion": "enojado",
+    "pant": "Hook que frena el scroll",
+    "piel": "#8d5a3c",
+    "pelo": "#120b08",
+    "peinado": "rulos",
+    "ropa": "#1f3a4a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "despertar",
+   "beat": "despertar",
+   "segundos": 7,
+   "vo": "Si no sabías que el hook decide todo, ya lo sabés. Si lo sabés pero no se te ocurre ninguno, pasa. Y si los escribís a ojo, es lotería.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-tres",
+    "lineas": [
+     "El hook decide si te miran o no.",
+     "Sabés que importa, pero no se te ocurre.",
+     "Escribirlos a ojo es lotería."
+    ],
+    "estilo": "cinetica"
+   }
+  },
+  {
+   "id": "revelacion",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Claude activa el Kit Negocio en Marcha. En ideas, te tira cincuenta hooks para tu tema.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 3,
+    "resultados": [
+     "50 hooks por tema",
+     "Filtrados por retención",
+     "Los 3 mejores"
+    ],
+    "estilo": "cinetica",
+    "piel": "#8d5a3c",
+    "pelo": "#120b08",
+    "peinado": "rulos",
+    "ropa": "#1f3a4a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "filtro",
+   "beat": "desarrollo",
+   "segundos": 6,
+   "vo": "Y los pasa por un filtro: claridad, curiosidad y retención. Te quedás con los tres que pegan.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-filtro-hooks",
+    "estilo": "cinetica"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 5,
+   "vo": "Este video también lo hizo Claude. Comentá HOOKS y te paso el prompt.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "HOOKS",
+    "promesa": "te paso el prompt",
+    "estilo": "cinetica",
+    "pantallaTexto": "Hook que frena el scroll",
+    "piel": "#8d5a3c",
+    "pelo": "#120b08",
+    "peinado": "rulos",
+    "ropa": "#1f3a4a",
+    "anteojos": true
+   }
+  }
+ ]
+}

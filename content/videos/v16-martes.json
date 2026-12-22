@@ -1,0 +1,86 @@
+{
+ "id": "v16-martes",
+ "titulo": "#16 Nadie habla de lo duro que es pasar de esto… a esto",
+ "grupo": "A",
+ "palabraClave": "MARTES",
+ "resaltar": [
+  "Claude",
+  "MARTES",
+  "martes",
+  "vacío.",
+  "Uno:",
+  "Dos:",
+  "Tres:"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 3.6,
+   "vo": "Nadie habla de lo duro que es pasar de esto, un sábado...",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "sabado-lleno",
+    "titulo": "Nadie habla de lo duro que es pasar de esto…",
+    "resaltar": [
+     "duro"
+    ]
+   }
+  },
+  {
+   "id": "vacio",
+   "beat": "golpe",
+   "segundos": 3.6,
+   "vo": "...a esto. Martes a las cuatro de la tarde, en el café de Lu.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "martes-vacio"
+   }
+  },
+  {
+   "id": "plan",
+   "beat": "giro",
+   "segundos": 8.6,
+   "vo": "Lu le preguntó a Claude qué hacer con los martes. Uno: martes de estudiantes, con enchufes y wifi. Dos: el lunes a la noche, un mensaje a los del barrio. Tres: café con medialuna, dos por uno, si venís acompañado.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "plan-martes",
+    "notas": [
+     "Martes de estudiantes: enchufes + wifi",
+     "Lunes a la noche: mensaje a los del barrio",
+     "2x1 café con medialuna si venís acompañado"
+    ]
+   }
+  },
+  {
+   "id": "despues",
+   "beat": "lo más loco",
+   "segundos": 4.6,
+   "vo": "¿Y el martes siguiente? No se llenó como un sábado. Pero ya no está vacío.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "martes-siguiente",
+    "sello": "YA NO ESTÁ VACÍO"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.4,
+   "vo": "El plan para tu día flojo está en el Kit Negocio en Marcha. Comentá MARTES y te lo paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "MARTES",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "un plan para tu día más flojo"
+   }
+  }
+ ]
+}

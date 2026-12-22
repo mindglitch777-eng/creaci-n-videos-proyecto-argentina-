@@ -1,0 +1,119 @@
+{
+ "id": "v18-lo-hizo-claude",
+ "titulo": "#18 Este video no lo hice yo. Lo hizo Claude.",
+ "grupo": "C",
+ "palabraClave": "VIDEO",
+ "resaltar": [
+  "Claude.",
+  "Claude",
+  "VIDEO",
+  "guion,",
+  "voz,",
+  "dibujo",
+  "edición."
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 3.4,
+   "vo": "Este video no lo hice yo. Lo hizo Claude.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "droste",
+    "titulo": "Este video no lo hice yo. Lo hizo Claude.",
+    "resaltar": [
+     "no",
+     "Claude."
+    ]
+   }
+  },
+  {
+   "id": "a0",
+   "beat": "agente",
+   "segundos": 3.0,
+   "vo": "Un agente escribió el guion...",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "agente-video",
+    "n": 0
+   }
+  },
+  {
+   "id": "a1",
+   "beat": "agente",
+   "segundos": 2.8,
+   "vo": "...otro grabó esta voz...",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "agente-video",
+    "n": 1
+   }
+  },
+  {
+   "id": "a2",
+   "beat": "agente",
+   "segundos": 3.0,
+   "vo": "...otro dibujó cada personaje...",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "agente-video",
+    "n": 2
+   }
+  },
+  {
+   "id": "a3",
+   "beat": "agente",
+   "segundos": 3.0,
+   "vo": "...y otro lo editó con sonido y subtítulos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "agente-video",
+    "n": 3
+   }
+  },
+  {
+   "id": "codigo",
+   "beat": "lo más loco",
+   "segundos": 4.4,
+   "vo": "Y lo más loco: cada escena sale de código. Escribe robot, y aparece el robot.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "codigo-escena"
+   }
+  },
+  {
+   "id": "aprobar",
+   "beat": "giro",
+   "segundos": 3.8,
+   "vo": "¿Y yo? Yo leo, corrijo y apruebo. Nada se publica sin mi OK.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "boton-aprobar",
+    "sello": "VOS APROBÁS"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "Para tu negocio, esto viene en el Kit Negocio en Marcha. Comentá VIDEO.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "VIDEO",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "tus videos armados por agentes"
+   }
+  }
+ ]
+}

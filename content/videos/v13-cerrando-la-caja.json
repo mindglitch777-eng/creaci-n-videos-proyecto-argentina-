@@ -1,0 +1,102 @@
+{
+ "id": "v13-cerrando-la-caja",
+ "titulo": "#13 Otros cerrando la caja / Yo con Claude (rehecho)",
+ "grupo": "B",
+ "palabraClave": "CAJA",
+ "resaltar": [
+  "Claude",
+  "CAJA",
+  "once",
+  "siete",
+  "doce"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "p0",
+   "beat": "golpe",
+   "segundos": 3.4,
+   "vo": "Otros cerrando la caja a las once de la noche...",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "caja-historia",
+    "entrada": "ninguna",
+    "paso": 0
+   }
+  },
+  {
+   "id": "p1",
+   "beat": "giro",
+   "segundos": 2.3,
+   "vo": "...y yo con Claude, a las siete.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "caja-historia",
+    "entrada": "ninguna",
+    "paso": 1
+   }
+  },
+  {
+   "id": "p2",
+   "beat": "ráfaga",
+   "segundos": 4.7,
+   "vo": "Ellos, sumando tickets a mano. Yo: Claude ya me dice cuánto vendí.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "caja-historia",
+    "entrada": "ninguna",
+    "paso": 2
+   }
+  },
+  {
+   "id": "p3",
+   "beat": "ráfaga",
+   "segundos": 2.9,
+   "vo": "A ellos no les cierra por tres mil pesos.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "caja-historia",
+    "entrada": "ninguna",
+    "paso": 3
+   }
+  },
+  {
+   "id": "p4",
+   "beat": "ráfaga",
+   "segundos": 4.4,
+   "vo": "A mí me dice qué hacer mañana: más medialunas de nueve a once.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "caja-historia",
+    "entrada": "ninguna",
+    "paso": 4
+   }
+  },
+  {
+   "id": "p5",
+   "beat": "lo más loco",
+   "segundos": 5.6,
+   "vo": "Y lo más loco: ya les avisó a los doce clientes que preguntaron por pan dulce.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "caja-historia",
+    "entrada": "ninguna",
+    "paso": 5
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4,
+   "vo": "Comentá CAJA y te muestro cómo.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "cierre-kit",
+    "palabra": "CAJA",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "y cerrás la caja a las siete",
+    "entrada": "zoom"
+   }
+  }
+ ]
+}

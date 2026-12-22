@@ -1,0 +1,180 @@
+{
+ "id": "u06-siete",
+ "titulo": "7 cosas para pedirle a Claude y vender más, en 20 segundos",
+ "grupo": "B",
+ "palabraClave": "VENDER",
+ "resaltar": [
+  "Claude",
+  "20",
+  "VENDER",
+  "Kit",
+  "comunidad"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "Siete cosas para pedirle a Claude y vender más. En veinte segundos. Arranca el reloj.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "7 pedidos a Claude para vender más. En 20 segundos.",
+    "resaltar": [
+     "vender",
+     "20"
+    ],
+    "efecto": "cronometro",
+    "estilo": "neon"
+   }
+  },
+  {
+   "id": "s1",
+   "beat": "leccion",
+   "segundos": 5,
+   "vo": "Uno: describí mi producto pensando en quien lo compra. Dos: dame tres títulos para esta promo que den ganas de comprar.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-codigos",
+    "items": [
+     {
+      "codigo": "Describí mi producto pensando en quien lo compra",
+      "para": "Vendés el beneficio, no la ficha"
+     },
+     {
+      "codigo": "Dame 3 títulos para esta promo que den ganas de comprar",
+      "para": "El título frena el scroll"
+     }
+    ],
+    "desde": 1,
+    "total": 7,
+    "etiqueta": "PEDIDO",
+    "reloj": 20.0,
+    "estilo": "neon",
+    "ritmo": 0.865
+   }
+  },
+  {
+   "id": "s2",
+   "beat": "leccion",
+   "segundos": 5,
+   "vo": "Tres: armá un combo que suba el ticket. Cuatro: respondé esta objeción, está caro.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-codigos",
+    "items": [
+     {
+      "codigo": "Armá un combo con mis productos que suba el ticket",
+      "para": "Cada venta deja más"
+     },
+     {
+      "codigo": "Respondé esta objeción: «está caro»",
+      "para": "No perdés al que duda"
+     }
+    ],
+    "desde": 3,
+    "total": 7,
+    "etiqueta": "PEDIDO",
+    "reloj": 14.07,
+    "estilo": "hud",
+    "ritmo": 0.865
+   }
+  },
+  {
+   "id": "s3",
+   "beat": "leccion",
+   "segundos": 5,
+   "vo": "Cinco: escribí un mensaje para clientes que no compran hace dos meses. Seis: dame una oferta de fin de semana sin bajar el precio.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-codigos",
+    "items": [
+     {
+      "codigo": "Escribí un mensaje para clientes que no compran hace 2 meses",
+      "para": "Recuperás ventas dormidas"
+     },
+     {
+      "codigo": "Dame una oferta de fin de semana sin bajar el precio",
+      "para": "Movés stock sin regalar margen"
+     }
+    ],
+    "desde": 5,
+    "total": 7,
+    "etiqueta": "PEDIDO",
+    "reloj": 9.78,
+    "estilo": "vidrio",
+    "ritmo": 0.865
+   }
+  },
+  {
+   "id": "s4",
+   "beat": "leccion",
+   "segundos": 5,
+   "vo": "Siete: revisá mi bio y decime qué cambiar para vender.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-codigos",
+    "items": [
+     {
+      "codigo": "Revisá mi bio y decime qué cambiar para vender",
+      "para": "Tu perfil vende solo"
+     }
+    ],
+    "desde": 7,
+    "total": 7,
+    "etiqueta": "PEDIDO",
+    "reloj": 1.81,
+    "estilo": "particulas",
+    "ritmo": 0.865
+   }
+  },
+  {
+   "id": "llave",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Tiempo. Y los siete ya vienen cargados en el área de Ventas del Kit Negocio en Marcha: no tenés que acordarte de ninguno.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 1,
+    "resultados": [
+     "Los 7 pedidos cargados",
+     "Área de Ventas",
+     "Pegás y vendés"
+    ],
+    "estilo": "neon",
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f2a4a"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá VENDER y te sumo a la comunidad, donde están los siete para copiar. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "VENDER",
+    "promesa": "te sumo a la comunidad",
+    "pantallaTexto": "7 pedidos ✓",
+    "extra": "Primeros 30 de la comunidad: descuento en el Kit",
+    "estilo": "neon",
+    "piel": "#c98a64",
+    "pelo": "#2a1a12",
+    "peinado": "corto",
+    "ropa": "#1f2a4a"
+   }
+  }
+ ]
+}

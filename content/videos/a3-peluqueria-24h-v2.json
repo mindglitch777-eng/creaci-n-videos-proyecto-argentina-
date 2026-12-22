@@ -1,0 +1,32 @@
+{
+  "id": "a3-peluqueria-24h-v2",
+  "titulo": "24 horas para conseguirle clientes a una peluquería (v2 futurista)",
+  "grupo": "A",
+  "palabraClave": "PELUQUERÍA",
+  "resaltar": ["Claude", "24", "turnos"],
+  "estilo": "futurista",
+  "tramos": [
+    {"id": "golpe", "beat": "golpe", "segundos": 5, "vo": "Le di 24 horas a Claude para conseguirle clientes a una peluquería de barrio.",
+     "escena": {"tipo": "heroe", "heroe": "golpe-nucleo", "titulo": "24 HORAS A CLAUDE PARA LLENAR UNA PELUQUERÍA", "resaltar": ["Claude", "24"], "entrada": "ninguna"}},
+    {"id": "giro", "beat": "giro", "segundos": 4.5, "vo": "Spoiler: no la llenó. Pero en una semana entraron [X] turnos nuevos.",
+     "escena": {"tipo": "heroe", "heroe": "giro-sello", "sello": "NO", "pero": "Pero en una semana", "dato": "+[X] TURNOS", "entrada": "ninguna"}},
+    {"id": "promesa", "beat": "promesa", "segundos": 9.5, "vo": "La dueña, [nombre], tiene el local hace [N] años y la agenda tiene huecos martes y miércoles. Le dimos una sola orden a Claude: llená esos huecos.",
+     "escena": {"tipo": "heroe", "heroe": "versus", "izq": "Agenda con huecos", "izqSub": "martes y miércoles vacíos", "der": "CLAUDE", "derSub": "1 sola orden", "orden": "Llená los huecos de martes y miércoles.", "entrada": "ninguna"}},
+    {"id": "mapa", "beat": "mapa", "segundos": 3, "vo": "Lo hizo en 4 pasos.",
+     "escena": {"tipo": "heroe", "heroe": "pasos-orbita", "titulo": "4 PASOS", "pasos": ["Buscar", "Crear", "Ofrecer", "Medir"], "entrada": "zoom"}},
+    {"id": "rafaga-1", "beat": "ráfaga", "segundos": 5, "vo": "Buscar: revisó los [N] clientes que no volvían hace más de 2 meses.",
+     "escena": {"tipo": "heroe", "heroe": "radar", "titulo": "PASO 1 · BUSCAR", "filtro": "última visita > 60 días", "resultado": "[N] CLIENTES", "entrada": "blur"}},
+    {"id": "rafaga-2", "beat": "ráfaga", "segundos": 6.5, "vo": "Crear: armó una promo de martes y miércoles y un mensaje distinto para cada tipo de cliente.",
+     "escena": {"tipo": "heroe", "heroe": "fabrica", "promo": "MARTES DE CORTE + LAVADO", "mensajes": ["Hola Caro! Hace mucho no te vemos. Este martes tenemos corte + lavado…", "Marcos, ¿te guardo el miércoles a la tarde para la barba?", "Hola Sil! Hay lugar para color el martes a las 16. ¿Te anoto?"], "entrada": "zoom"}},
+    {"id": "rafaga-3", "beat": "ráfaga", "segundos": 6, "vo": "Ofrecer: la dueña los mandó desde su WhatsApp, a gente que ya era clienta. Nada de spam.",
+     "escena": {"tipo": "heroe", "heroe": "red-mensajes", "titulo": "PASO 3 · OFRECER", "cantidad": 6, "sello": "SOLO CLIENTES PROPIOS · CERO SPAM", "entrada": "latigazo"}},
+    {"id": "loco", "beat": "lo más loco", "segundos": 7.5, "vo": "Pero lo más loco: respondió las consultas con los horarios libres y los turnos se cargaban solos en la agenda.",
+     "escena": {"tipo": "heroe", "heroe": "agenda-holo", "consulta": "¿Tienen el martes a las 16?", "respuesta": "¡Sí! Quedan 16:00 y 17:30. ¿Te reservo?", "entrada": "zoom"}},
+    {"id": "prueba", "beat": "prueba", "segundos": 7, "vo": "De [N] mensajes, respondieron [R]. [T] sacaron turno. Costo: la cuenta de Claude y una tarde.",
+     "escena": {"tipo": "heroe", "heroe": "embudo", "niveles": [{"label": "mensajes", "valor": "[N]"}, {"label": "respondieron", "valor": "[R]"}, {"label": "turnos", "valor": "[T]"}], "recibo": ["Claude ......... [plan]", "Tiempo ......... 1 tarde", "Turnos ......... [T]"], "entrada": "blur"}},
+    {"id": "cierre", "beat": "cierre", "segundos": 4, "vo": "Claude no hace magia. Pero esto lo puede hacer cualquier local.",
+     "escena": {"tipo": "heroe", "heroe": "antes-despues", "texto": "No es magia. Es método.", "resaltar": ["método"], "entrada": "ninguna"}},
+    {"id": "cta", "beat": "palabra clave", "segundos": 5, "vo": "Si querés el paso a paso para tu negocio, comentá PELUQUERÍA y te lo mando.",
+     "escena": {"tipo": "heroe", "heroe": "cierre-cta", "palabra": "PELUQUERÍA", "entrada": "zoom"}}
+  ]
+}

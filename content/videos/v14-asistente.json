@@ -1,0 +1,137 @@
+{
+ "id": "v14-asistente",
+ "titulo": "#14 El asistente que todo dueño quiere",
+ "grupo": "E",
+ "palabraClave": "ASISTENTE",
+ "resaltar": [
+  "Claude",
+  "ASISTENTE",
+  "diez",
+  "pregunta",
+  "decidís"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 3.0,
+   "vo": "El asistente que todo dueño quiere: Claude.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "asistente-hook",
+    "titulo": "El asistente que todo dueño quiere:",
+    "resaltar": [
+     "asistente",
+     "dueño"
+    ]
+   }
+  },
+  {
+   "id": "t0",
+   "beat": "ráfaga",
+   "segundos": 2.4,
+   "vo": "Contesta las consultas de WhatsApp.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "turbo-tarea",
+    "tarea": 0,
+    "etiqueta": "WhatsApp"
+   }
+  },
+  {
+   "id": "t1",
+   "beat": "ráfaga",
+   "segundos": 2.2,
+   "vo": "Te arma el posteo del día.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "turbo-tarea",
+    "tarea": 1,
+    "etiqueta": "Posteo"
+   }
+  },
+  {
+   "id": "t2",
+   "beat": "ráfaga",
+   "segundos": 2.6,
+   "vo": "Te avisa qué pedirle al proveedor.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "turbo-tarea",
+    "tarea": 2,
+    "etiqueta": "Stock"
+   }
+  },
+  {
+   "id": "t3",
+   "beat": "ráfaga",
+   "segundos": 2.2,
+   "vo": "Prepara los presupuestos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "turbo-tarea",
+    "tarea": 3,
+    "etiqueta": "Presupuestos"
+   }
+  },
+  {
+   "id": "t4",
+   "beat": "ráfaga",
+   "segundos": 2.2,
+   "vo": "Responde las reseñas.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "turbo-tarea",
+    "tarea": 4,
+    "etiqueta": "Reseñas"
+   }
+  },
+  {
+   "id": "t5",
+   "beat": "ráfaga",
+   "segundos": 3.0,
+   "vo": "Y te cierra la caja. Todo a velocidad diez.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "turbo-tarea",
+    "tarea": 5,
+    "etiqueta": "Caja"
+   }
+  },
+  {
+   "id": "freno",
+   "beat": "giro",
+   "segundos": 6.4,
+   "vo": "Pero lo mejor es esto: antes de mandar cualquier cosa, te pregunta. Vos decidís.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "freno-pregunta",
+    "pregunta": "Armé la promo de pintura para tus clientes. ¿La mando?",
+    "sello": "VOS DECIDÍS"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.6,
+   "vo": "Este asistente viene armado en el Kit Negocio en Marcha. Comentá ASISTENTE y te cuento.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "ASISTENTE",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "trabaja rápido y te pregunta antes"
+   }
+  }
+ ]
+}

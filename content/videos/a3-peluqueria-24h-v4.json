@@ -1,0 +1,35 @@
+{
+  "id": "a3-peluqueria-24h-v4",
+  "titulo": "24 horas para conseguirle clientes a una peluquería (v4 robot, prueba interna)",
+  "grupo": "A",
+  "palabraClave": "PELUQUERÍA",
+  "resaltar": ["Claude", "24", "turnos", "23", "agentes"],
+  "estilo": "futurista",
+  "tramos": [
+    {"id": "golpe", "beat": "golpe", "segundos": 4.5, "vo": "Le di 24 horas a Claude para conseguirle clientes a una peluquería de barrio.",
+     "escena": {"tipo": "heroe", "heroe": "golpe-robot", "titulo": "24 HORAS A CLAUDE PARA LLENAR UNA PELUQUERÍA", "resaltar": ["Claude", "24"], "entrada": "ninguna"}},
+    {"id": "giro", "beat": "giro", "segundos": 4.5, "vo": "Spoiler: no la llenó. Pero en una semana entraron 23 turnos nuevos.",
+     "escena": {"tipo": "heroe", "heroe": "giro-robot", "pero": "Pero en una semana", "dato": "+23 TURNOS", "entrada": "ninguna"}},
+    {"id": "promesa", "beat": "promesa", "segundos": 9.5, "vo": "Lorena tiene Estilo Lola en Villa Crespo hace nueve años, y los martes y miércoles la agenda está vacía. Le dimos una sola orden a Claude: llená esos huecos.",
+     "escena": {"tipo": "heroe", "heroe": "versus", "robot": true, "izq": "Estilo Lola", "izqSub": "Villa Crespo · martes y miércoles vacíos", "der": "CLAUDE", "derSub": "1 sola orden", "orden": "Llená los huecos de martes y miércoles.", "entrada": "ninguna"}},
+    {"id": "mapa", "beat": "mapa", "segundos": 3, "vo": "Claude se dividió en 4 agentes.",
+     "escena": {"tipo": "heroe", "heroe": "agentes", "titulo": "4 AGENTES", "agentes": ["Buscar", "Crear", "Ofrecer", "Atender"], "entrada": "ninguna"}},
+    {"id": "rafaga-1", "beat": "ráfaga", "segundos": 6, "vo": "El primero leyó mil doscientas fichas de clientes y encontró 186 que no volvían hace más de dos meses.",
+     "escena": {"tipo": "heroe", "heroe": "escaner", "total": 1240, "encontrados": 186, "filtro": "última visita > 60 días", "entrada": "blur"}},
+    {"id": "rafaga-2", "beat": "ráfaga", "segundos": 6.5, "vo": "El segundo armó una promo y escribió un mensaje distinto para cada tipo de cliente: color, corte y barba.",
+     "escena": {"tipo": "heroe", "heroe": "cerebro", "promo": "MARTES Y MIÉRCOLES: CORTE + LAVADO", "segmentos": [
+       {"nombre": "COLOR", "mensaje": "Hola Sil! El martes a las 16 hay lugar para retocar el color. ¿Te anoto?"},
+       {"nombre": "CORTE", "mensaje": "Caro, hace 3 meses no te vemos. Esta semana corte + lavado en promo."},
+       {"nombre": "BARBA", "mensaje": "Marcos, ¿te guardo el miércoles a la tarde para la barba?"}], "entrada": "zoom"}},
+    {"id": "rafaga-3", "beat": "ráfaga", "segundos": 6, "vo": "El tercero se los preparó a Lorena para mandar desde su WhatsApp, solo a clientes propios. Cero spam.",
+     "escena": {"tipo": "heroe", "heroe": "red-mensajes", "robot": true, "titulo": "AGENTE 3 · OFRECER", "cantidad": 6, "sello": "SOLO CLIENTES PROPIOS · CERO SPAM", "entrada": "latigazo"}},
+    {"id": "loco", "beat": "lo más loco", "segundos": 7, "vo": "Y lo más loco: el cuarto respondía las consultas solo y cargaba cada turno en la agenda.",
+     "escena": {"tipo": "heroe", "heroe": "agenda-holo", "robot": true, "consulta": "¿Tienen el martes a las 16?", "respuesta": "¡Sí! Quedan 16:00 y 17:30. ¿Te reservo?", "entrada": "zoom"}},
+    {"id": "prueba", "beat": "prueba", "segundos": 7, "vo": "De 186 mensajes, respondieron 61 y 23 sacaron turno. Costo: 20 dólares de Claude y una tarde.",
+     "escena": {"tipo": "heroe", "heroe": "embudo", "niveles": [{"label": "mensajes", "valor": "186"}, {"label": "respondieron", "valor": "61"}, {"label": "turnos", "valor": "23"}], "recibo": ["Claude Pro ...... USD 20", "Tiempo .......... 1 tarde", "Turnos nuevos ... 23"], "entrada": "blur"}},
+    {"id": "cierre", "beat": "cierre", "segundos": 4, "vo": "Claude no hace magia. Pero con método, esto lo puede hacer cualquier local.",
+     "escena": {"tipo": "heroe", "heroe": "antes-despues", "texto": "No es magia. Es método.", "resaltar": ["método"], "entrada": "ninguna"}},
+    {"id": "cta", "beat": "palabra clave", "segundos": 5, "vo": "Comentá PELUQUERÍA y te mando el Kit Negocio en Marcha con el paso a paso.",
+     "escena": {"tipo": "heroe", "heroe": "cierre-kit", "palabra": "PELUQUERÍA", "kit": "KIT NEGOCIO EN MARCHA", "entrada": "zoom"}}
+  ]
+}

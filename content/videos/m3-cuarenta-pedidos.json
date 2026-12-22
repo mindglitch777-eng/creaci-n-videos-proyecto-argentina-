@@ -1,0 +1,179 @@
+{
+ "id": "m3-cuarenta-pedidos",
+ "titulo": "Claude, ¿por qué tengo 40 pedidos? (diálogo Marta ↔ Claudio)",
+ "grupo": "A",
+ "palabraClave": "PEDIDOS",
+ "resaltar": [
+  "Claude",
+  "cuarenta",
+  "PEDIDOS",
+  "doscientas",
+  "aprobaste",
+  "hojaldre"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "golpe",
+   "segundos": 5.6,
+   "vo": "Marta: Claude, ¿por qué tengo cuarenta pedidos por WhatsApp a las siete de la mañana?",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "avalancha",
+    "total": 40,
+    "hora": "7:02",
+    "entrada": "ninguna",
+    "turnos": [
+     [
+      "marta",
+      78
+     ]
+    ]
+   }
+  },
+  {
+   "id": "campania",
+   "beat": "ráfaga",
+   "segundos": 4.8,
+   "vo": "Claudio: Porque anoche mandé la promo de merienda a tus clientes.\nMarta: ¿Qué promo?",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "cartero",
+    "promo": "MERIENDA 2x1 · de 17 a 19",
+    "contactos": 86,
+    "entrada": "latigazo",
+    "turnos": [
+     [
+      "claudio",
+      56
+     ],
+     [
+      "marta",
+      11
+     ]
+    ]
+   }
+  },
+  {
+   "id": "diagnostico",
+   "beat": "ráfaga",
+   "segundos": 3.7,
+   "vo": "Claudio: La que armé cuando vi que a la tarde no vendés nada.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "detective",
+    "nota": "A LA TARDE NO VENDE NADA",
+    "entrada": "zoom",
+    "turnos": [
+     [
+      "claudio",
+      52
+     ]
+    ]
+   }
+  },
+  {
+   "id": "contenido",
+   "beat": "ráfaga",
+   "segundos": 5.8,
+   "vo": "Marta: ¿Y las fotos?\nClaudio: Usé la de tu vidriera. Ya te dejé treinta publicaciones para el mes.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "fotografo",
+    "cantidad": 30,
+    "entrada": "latigazo",
+    "turnos": [
+     [
+      "marta",
+      13
+     ],
+     [
+      "claudio",
+      68
+     ]
+    ]
+   }
+  },
+  {
+   "id": "loco",
+   "beat": "lo más loco",
+   "segundos": 8.4,
+   "vo": "Marta: ¿Y el que pidió doscientas medialunas?\nClaudio: Es para un cumpleaños. Ya le pasé el precio por cantidad que vos aprobaste ayer.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "montania",
+    "cantidad": 200,
+    "pedido": "Hola! Necesito 200 medialunas para el sábado, es para un cumple 🎉",
+    "precio": "precio por cantidad enviado",
+    "sello": "APROBADO POR MARTA",
+    "entrada": "zoom",
+    "turnos": [
+     [
+      "marta",
+      38
+     ],
+     [
+      "claudio",
+      80
+     ]
+    ]
+   }
+  },
+  {
+   "id": "remate",
+   "beat": "remate",
+   "segundos": 5.5,
+   "vo": "Marta: ¿Algo más?\nClaudio: Sí. Dejá de hacer facturas de hojaldre los lunes. Nadie las compra.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "remate",
+    "sello": "DEJÁ DE HACER: HOJALDRE LOS LUNES",
+    "filas": [
+     {
+      "producto": "Medialunas",
+      "valor": "+ $ 184.000"
+     },
+     {
+      "producto": "Merienda 2x1",
+      "valor": "+ $ 62.000"
+     },
+     {
+      "producto": "Tortas por encargo",
+      "valor": "+ $ 96.000"
+     },
+     {
+      "producto": "Hojaldre (lunes)",
+      "valor": "− $ 23.000",
+      "malo": true
+     }
+    ],
+    "entrada": "blur",
+    "turnos": [
+     [
+      "marta",
+      10
+     ],
+     [
+      "claudio",
+      67
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 2.4,
+   "vo": "Claudio: Comentá PEDIDOS y te muestro cómo.",
+   "escena": {
+    "tipo": "heroe",
+    "heroe": "cierre-kit",
+    "palabra": "PEDIDOS",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "y te muestro cómo",
+    "entrada": "zoom"
+   }
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "id": "q13-peluqueria",
+ "titulo": "Cada hueco en tu agenda es plata tirada",
+ "grupo": "A",
+ "palabraClave": "TURNOS",
+ "resaltar": [
+  "Claude",
+  "plata",
+  "TURNOS",
+  "Kit"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "Cada hueco en tu agenda es plata tirada.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "Cada hueco en tu agenda es plata tirada.",
+    "resaltar": [
+     "plata"
+    ],
+    "efecto": "zoom",
+    "objeto": "🪑",
+    "estilo": "neon"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "Mirá esta peluquería: tres clientas no vinieron hoy. Y ninguna avisó.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "estilo": "neon",
+    "pov": "POV: 3 clientas faltaron sin avisar",
+    "contador": "TURNOS VACÍOS HOY",
+    "hasta": 3,
+    "unidad": "",
+    "objeto": "💇",
+    "expresion": "enojado",
+    "piel": "#f0c8a8",
+    "pelo": "#1a1010",
+    "peinado": "largo",
+    "ropa": "#2a1a3a",
+    "timeline": false
+   }
+  },
+  {
+   "id": "despertar",
+   "beat": "despertar",
+   "segundos": 7,
+   "vo": "Si no sabías que esto se evita, ahora lo sabés. Si lo sabías pero no sabés cómo, tranqui. Y si confirmás uno por uno, se te pasa.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-tres",
+    "lineas": [
+     "No sabe que los faltazos se pueden evitar.",
+     "Sabe, pero no sabe cómo automatizarlo.",
+     "Confirma turno por turno, si se acuerda."
+    ],
+    "estilo": "neon"
+   }
+  },
+  {
+   "id": "revelacion",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Claude activa el Kit Negocio en Marcha. En clientes, confirma cada turno, manda el recordatorio y llena los huecos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 0,
+    "resultados": [
+     "Confirma cada turno",
+     "Recordatorio 24 h antes",
+     "Lista de espera"
+    ],
+    "estilo": "neon",
+    "piel": "#f0c8a8",
+    "pelo": "#1a1010",
+    "peinado": "largo",
+    "ropa": "#2a1a3a"
+   }
+  },
+  {
+   "id": "resultados",
+   "beat": "resultado",
+   "segundos": 8,
+   "vo": "Lo que cambia: las clientas avisan antes y el hueco se ofrece a la lista de espera. La cuenta: si recuperás tres turnos por semana de quince mil, son ciento ochenta mil pesos por mes.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-resultados",
+    "estilo": "neon",
+    "antes": [
+     [
+      "Confirmación",
+      "A mano, si te acordás"
+     ],
+     [
+      "Ausencias",
+      "Sin aviso"
+     ],
+     [
+      "Hueco libre",
+      "Queda vacío"
+     ]
+    ],
+    "despues": [
+     [
+      "Confirmación",
+      "Automática"
+     ],
+     [
+      "Ausencias",
+      "Avisan antes"
+     ],
+     [
+      "Hueco libre",
+      "Se ofrece a la lista"
+     ]
+    ],
+    "cuenta": [
+     "3 turnos recuperados por semana",
+     "× $15.000 × 4 semanas"
+    ],
+    "total": "+$180.000 / mes",
+    "piel": "#f0c8a8",
+    "pelo": "#1a1010",
+    "peinado": "largo",
+    "ropa": "#2a1a3a"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 5,
+   "vo": "Este video también lo hizo Claude. Comentá TURNOS y te mando el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "TURNOS",
+    "promesa": "te mando el Kit",
+    "pantallaTexto": "Agenda llena ✓",
+    "estilo": "neon",
+    "piel": "#f0c8a8",
+    "pelo": "#1a1010",
+    "peinado": "largo",
+    "ropa": "#2a1a3a"
+   }
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "m1-maquina-del-kit",
+  "titulo": "Una foto entra. Un negocio en marcha sale. (Máquina del Kit)",
+  "grupo": "E",
+  "palabraClave": "MÁQUINA",
+  "resaltar": ["Claude", "foto", "negocio", "MÁQUINA", "loco", "Kit", "30"],
+  "estilo": "futurista",
+  "tramos": [
+    {"id": "golpe", "beat": "golpe", "segundos": 3, "vo": "Le di una foto a Claude. Y salió un negocio en marcha.",
+     "escena": {"tipo": "heroe", "heroe": "foto-entra", "titulo": "UNA FOTO ENTRA. UN NEGOCIO SALE.", "resaltar": ["FOTO", "NEGOCIO"], "entrada": "ninguna"}},
+    {"id": "promesa", "beat": "promesa", "segundos": 3.5, "vo": "Una sola foto de la panadería de Marta, adentro de la Máquina del Kit. Mirá lo que salió.",
+     "escena": {"tipo": "heroe", "heroe": "palanca", "entrada": "ninguna"}},
+    {"id": "mapa", "beat": "mapa", "segundos": 3, "vo": "Cinco compuertas, cinco trabajos.",
+     "escena": {"tipo": "heroe", "heroe": "mapa-compuertas", "entrada": "zoom"}},
+    {"id": "c1", "beat": "ráfaga", "segundos": 5, "vo": "Diagnóstico: detectó que vende bien a la mañana, y que a la tarde se muere.",
+     "escena": {"tipo": "heroe", "heroe": "compuerta", "numero": 1, "salida": {"tipo": "grafico", "nota": "LA TARDE ESTÁ MUERTA"}, "entrada": "ninguna"}},
+    {"id": "c2", "beat": "ráfaga", "segundos": 5, "vo": "Oferta: armó el combo merienda, dos por uno, de cinco a siete de la tarde.",
+     "escena": {"tipo": "heroe", "heroe": "compuerta", "numero": 2, "salida": {"tipo": "oferta", "oferta": "MERIENDA 2x1", "horario": "de 17 a 19 hs"}, "entrada": "ninguna"}},
+    {"id": "c3", "beat": "ráfaga", "segundos": 5, "vo": "Contenido: treinta publicaciones, con la voz de Marta.",
+     "escena": {"tipo": "heroe", "heroe": "compuerta", "numero": 3, "salida": {"tipo": "calendario", "cantidad": 30}, "entrada": "ninguna"}},
+    {"id": "c4", "beat": "ráfaga", "segundos": 4.5, "vo": "Campaña: el mensaje para todos sus clientes de WhatsApp.",
+     "escena": {"tipo": "heroe", "heroe": "compuerta", "numero": 4, "salida": {"tipo": "campania", "mensaje": "¡Hola! Esta semana: merienda 2x1 de 17 a 19 en Panadería Marta 🥐", "destinatarios": 212}, "entrada": "ninguna"}},
+    {"id": "loco", "beat": "lo más loco", "segundos": 8, "vo": "Pero lo más loco es la quinta: te ordena las ventas, y te dice qué dejar de hacer.",
+     "escena": {"tipo": "heroe", "heroe": "compuerta", "numero": 5, "loco": true, "salida": {"tipo": "planilla", "sello": "DEJÁ DE HACER: FACTURAS DE HOJALDRE LOS LUNES", "filas": [
+       {"producto": "Medialunas", "valor": "+ $ 184.000"},
+       {"producto": "Pan de campo", "valor": "+ $ 121.000"},
+       {"producto": "Tortas por encargo", "valor": "+ $ 96.000"},
+       {"producto": "Hojaldre (lunes)", "valor": "− $ 23.000", "malo": true}]}, "entrada": "ninguna"}},
+    {"id": "prueba", "beat": "prueba", "segundos": 5, "vo": "Todo esto lo hizo el Kit Negocio en Marcha, con Claude. Y Marta eligió qué usar.",
+     "escena": {"tipo": "heroe", "heroe": "maquina-final", "aprobado": "MARTA ELIGIÓ QUÉ USAR", "entrada": "blur"}},
+    {"id": "cta", "beat": "palabra clave", "segundos": 4.5, "vo": "Si querés pasar tu negocio por la máquina, comentá MÁQUINA.",
+     "escena": {"tipo": "heroe", "heroe": "cierre-kit", "palabra": "MÁQUINA", "kit": "KIT NEGOCIO EN MARCHA", "abajo": "y pasás tu negocio por la máquina", "entrada": "zoom"}}
+  ]
+}

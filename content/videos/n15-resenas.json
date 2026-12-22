@@ -1,0 +1,107 @@
+{
+ "id": "n15-resenas",
+ "titulo": "N15 Claude leyó las reseñas de la competencia (lavadero)",
+ "grupo": "A",
+ "palabraClave": "RESEÑAS",
+ "resaltar": [
+  "Claude",
+  "RESEÑAS",
+  "reseñas",
+  "queja",
+  "promesa",
+  "Patrón"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.5,
+   "vo": "Claude leyó todas las reseñas de los lavaderos de la zona de Lalo. Y encontró lo que la gente odia.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "resenas-hook",
+    "titulo": "Claude leyó las reseñas de la competencia",
+    "resaltar": [
+     "Claude",
+     "reseñas",
+     "competencia"
+    ]
+   }
+  },
+  {
+   "id": "p1",
+   "beat": "patrón",
+   "segundos": 5.0,
+   "vo": "Queja uno: esperar sin saber cuánto falta. Promesa de Lalo: te avisamos por WhatsApp cuando está listo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "patron-resena",
+    "n": 0,
+    "queja": "Esperar sin saber cuánto falta",
+    "promesa": "Te avisamos por WhatsApp cuando está listo"
+   }
+  },
+  {
+   "id": "p2",
+   "beat": "patrón",
+   "segundos": 5.0,
+   "vo": "Queja dos: por fuera brilla, adentro sucio. Promesa: interior incluido, y te mandamos la foto.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "patron-resena",
+    "n": 1,
+    "queja": "Por fuera brilla, adentro sucio",
+    "promesa": "Interior incluido, con foto antes de entregar"
+   }
+  },
+  {
+   "id": "p3",
+   "beat": "patrón",
+   "segundos": 5.0,
+   "vo": "Queja tres: nunca contestan. Promesa: Claude responde al toque, precio y turno incluidos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "patron-resena",
+    "n": 2,
+    "queja": "Nunca contestan",
+    "promesa": "Respuesta al toque: precio y turno"
+   }
+  },
+  {
+   "id": "final",
+   "beat": "resultado",
+   "segundos": 4.5,
+   "vo": "Lalo puso las tres en la puerta. Ahora su lavadero se elige por lo que los demás no hacen.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "resenas-final",
+    "promesas": [
+     "Te avisamos cuando está listo",
+     "Interior incluido, con foto",
+     "Respondemos al toque"
+    ],
+    "sello": "LO QUE OTROS NO HACEN"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "El lector de reseñas está en el Kit Negocio en Marcha. Comentá RESEÑAS y te lo paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "RESEÑAS",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "el lector de reseñas de tu zona"
+   }
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "v04-rayos-x",
+ "titulo": "#4 ¿Qué pasa si le preguntás a Claude por qué tu negocio no vende?",
+ "grupo": "B",
+ "palabraClave": "VENDER",
+ "resaltar": [
+  "Claude",
+  "VENDER",
+  "Una:",
+  "Dos:",
+  "Tres:",
+  "alta."
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 5.0,
+   "vo": "¿Qué pasa si le preguntás a Claude por qué tu negocio no vende? Le hizo rayos X a la zapatería de Pablo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "rayos-x",
+    "titulo": "¿Qué pasa si le preguntás a Claude por qué tu negocio no vende?",
+    "resaltar": [
+     "Claude",
+     "no",
+     "vende?"
+    ]
+   }
+  },
+  {
+   "id": "f0",
+   "beat": "falla",
+   "segundos": 4.4,
+   "vo": "Una: vidriera linda, pero sin precios. La gente mira y sigue de largo. Claude le armó los carteles.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "falla-zoom",
+    "n": 0,
+    "diagnostico": "La gente mira y no entra: no sabe cuánto sale",
+    "arreglo": "Carteles con precio y una frase gancho"
+   }
+  },
+  {
+   "id": "f1",
+   "beat": "falla",
+   "segundos": 4.2,
+   "vo": "Dos: contestaba WhatsApp seis horas tarde. Ahora tiene respuestas listas.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "falla-zoom",
+    "n": 1,
+    "diagnostico": "Contesta 6 horas tarde y el cliente compra en otro lado",
+    "arreglo": "Respuestas listas para las 10 preguntas de siempre"
+   }
+  },
+  {
+   "id": "f2",
+   "beat": "falla",
+   "segundos": 4.2,
+   "vo": "Tres: Instagram quieto hace cuarenta días. Claude le dejó el mes de posteos.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "falla-zoom",
+    "n": 2,
+    "diagnostico": "40 días sin publicar: parece cerrado",
+    "arreglo": "El mes de posteos armado"
+   }
+  },
+  {
+   "id": "receta",
+   "beat": "lo más loco",
+   "segundos": 4.6,
+   "vo": "Todo sale del Diagnóstico del Kit. Pablo lo hizo en una tarde, y le dieron el alta.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "receta-kit",
+    "lineas": [
+     "Precios en la vidriera",
+     "Respuestas de WhatsApp",
+     "Mes de Instagram"
+    ],
+    "sello": "ALTA"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "Comentá VENDER y te paso el diagnóstico del Kit Negocio en Marcha.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "VENDER",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "el diagnóstico de tu negocio"
+   }
+  }
+ ]
+}

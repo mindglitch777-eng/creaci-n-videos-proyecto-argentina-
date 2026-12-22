@@ -1,0 +1,273 @@
+{
+ "id": "t03-odontologia",
+ "titulo": "Tu presupuesto se muere en un cajón",
+ "grupo": "A",
+ "palabraClave": "SONRISA",
+ "resaltar": [
+  "Claude",
+  "cajón.",
+  "SONRISA",
+  "Kit",
+  "comunidad"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "Tu presupuesto se muere en un cajón.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "Tu presupuesto se muere en un cajón.",
+    "resaltar": [
+     "cajón."
+    ],
+    "efecto": "sello",
+    "objeto": "🦷",
+    "estilo": "hud",
+    "sello": "ARCHIVADO"
+   }
+  },
+  {
+   "id": "promesa",
+   "beat": "promesa",
+   "segundos": 3,
+   "vo": "Te enseño los tres pasos para que el paciente diga que sí.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-promesa",
+    "numero": "3",
+    "que": "pasos para que el paciente diga que sí",
+    "segundos": 60,
+    "estilo": "hud"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "Mirá este consultorio: doce presupuestos de implantes este mes, y ninguno volvió.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "timeline": false,
+    "estilo": "hud",
+    "pov": "POV: 12 presupuestos y ninguno volvió",
+    "contador": "PRESUPUESTOS SIN RESPUESTA",
+    "hasta": 12,
+    "unidad": "",
+    "objeto": "📄",
+    "expresion": "cansado",
+    "piel": "#f0c8a8",
+    "pelo": "#4a2a18",
+    "peinado": "rodete",
+    "ropa": "#1f4a5a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "p1",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Paso uno: explicalo como para un amigo. No: implante óseo integrado, pieza treinta y seis. Sí: te reponemos la muela de abajo con un diente fijo. Lo que no se entiende, no se compra.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 1,
+    "nombre": "Explicalo simple",
+    "formula": "Qué te hacemos: [tratamiento en palabras simples].",
+    "malo": "Implante óseo integrado pieza 36",
+    "bueno": "Te reponemos la muela de abajo con un diente fijo",
+    "porque": "Lo que no se entiende, no se compra.",
+    "estilo": "hud",
+    "etiqueta": "PASO",
+    "de": 3,
+    "piel": "#f0c8a8",
+    "pelo": "#4a2a18",
+    "peinado": "rodete",
+    "ropa": "#1f4a5a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "p2",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Paso dos: la plata clara desde el principio. No: consultá formas de pago. Sí: un millón doscientos, o seis cuotas de doscientos mil, y empezamos el lunes. La duda de pago es la que frena.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 2,
+    "nombre": "La plata, clara",
+    "formula": "[Total] o [cuotas de X]. Empezamos el [fecha].",
+    "malo": "Consultá formas de pago",
+    "bueno": "$1.200.000 o 6 cuotas de $200.000. Empezamos el lunes",
+    "porque": "La duda de pago es la que frena.",
+    "estilo": "hud",
+    "etiqueta": "PASO",
+    "de": 3,
+    "piel": "#f0c8a8",
+    "pelo": "#4a2a18",
+    "peinado": "rodete",
+    "ropa": "#1f4a5a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "p3",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Paso tres: seguimiento a los tres días. No: ¿pudiste pensarlo? Sí: Ana, ¿te quedó alguna duda? Te guardo el turno del lunes. Ayudás a decidir, no presionás.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 3,
+    "nombre": "Seguimiento a los 3 días",
+    "formula": "[Nombre], ¿te quedó alguna duda? Te guardo el turno del [día].",
+    "malo": "¿Pudiste pensarlo?",
+    "bueno": "Ana, ¿te quedó alguna duda? Te guardo el turno del lunes",
+    "porque": "Ayudás a decidir, no presionás.",
+    "estilo": "hud",
+    "etiqueta": "PASO",
+    "de": 3,
+    "piel": "#f0c8a8",
+    "pelo": "#4a2a18",
+    "peinado": "rodete",
+    "ropa": "#1f4a5a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "muro",
+   "beat": "muro",
+   "segundos": 5,
+   "vo": "Ahora, escribir esto para cada paciente, después de atender todo el día.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-muro",
+    "tarea": "Un presupuesto claro por paciente",
+    "porDia": 3,
+    "dias": 30,
+    "estilo": "hud",
+    "piel": "#f0c8a8",
+    "pelo": "#4a2a18",
+    "peinado": "rodete",
+    "ropa": "#1f4a5a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "llave",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Ahí entra Claude con el Kit Negocio en Marcha. Te convierte el presupuesto técnico en uno que se entiende, con cuotas y seguimiento.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 1,
+    "resultados": [
+     "Presupuesto simple",
+     "Cuotas claras",
+     "Seguimiento a los 3 días"
+    ],
+    "estilo": "hud",
+    "piel": "#f0c8a8",
+    "pelo": "#4a2a18",
+    "peinado": "rodete",
+    "ropa": "#1f4a5a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "tiempo",
+   "beat": "resultado",
+   "segundos": 18,
+   "vo": "Mirá lo que cambia. Día uno: doce presupuestos en el cajón. Semana dos: dos pacientes responden y uno acepta. Mes uno: dos tratamientos más por mes. Mes tres: si cada implante es un millón doscientos, son más de siete millones acumulados.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-tiempo",
+    "estilo": "hud",
+    "cuenta": "2 tratamientos más por mes × $1.200.000 aprox. × 3 meses",
+    "etapas": [
+     {
+      "t": "DÍA 1",
+      "plata": 0,
+      "chats": 12,
+      "agenda": 0.3,
+      "horas": 0,
+      "nota": "12 presupuestos en el cajón",
+      "expresion": "cansado",
+      "salida": "21:00"
+     },
+     {
+      "t": "SEMANA 2",
+      "plata": 1200000,
+      "chats": 4,
+      "agenda": 0.5,
+      "horas": 2,
+      "nota": "2 pacientes responden, 1 acepta",
+      "expresion": "concentrado",
+      "salida": "20:00"
+     },
+     {
+      "t": "MES 1",
+      "plata": 2400000,
+      "chats": 1,
+      "agenda": 0.7,
+      "horas": 4,
+      "nota": "2 tratamientos más por mes",
+      "expresion": "sorpresa",
+      "salida": "19:00"
+     },
+     {
+      "t": "MES 3",
+      "plata": 7200000,
+      "chats": 0,
+      "agenda": 0.9,
+      "horas": 5,
+      "nota": "6 tratamientos extra en 3 meses",
+      "expresion": "feliz",
+      "salida": "18:00"
+     }
+    ],
+    "piel": "#f0c8a8",
+    "pelo": "#4a2a18",
+    "peinado": "rodete",
+    "ropa": "#1f4a5a",
+    "anteojos": true
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá SONRISA y te sumo a la comunidad, donde están los presupuestos modelo. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "SONRISA",
+    "promesa": "te sumo a la comunidad",
+    "pantallaTexto": "Tratamiento aceptado ✓",
+    "extra": "Primeros 30 de la comunidad: descuento en el Kit",
+    "estilo": "hud",
+    "piel": "#f0c8a8",
+    "pelo": "#4a2a18",
+    "peinado": "rodete",
+    "ropa": "#1f4a5a",
+    "anteojos": true
+   }
+  }
+ ]
+}

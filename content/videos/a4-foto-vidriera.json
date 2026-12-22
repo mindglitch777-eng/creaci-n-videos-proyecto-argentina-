@@ -1,0 +1,36 @@
+{
+  "id": "a4-foto-vidriera",
+  "titulo": "Una foto de la vidriera y Claude arma el negocio en 15 segundos",
+  "grupo": "A",
+  "palabraClave": "FOTO",
+  "resaltar": ["Claude", "foto", "15", "14", "palta", "FOTO", "9"],
+  "estilo": "futurista",
+  "tramos": [
+    {"id": "golpe", "beat": "golpe", "segundos": 4.5, "vo": "Le saqué una foto a la vidriera de una verdulería y Claude le armó todo el negocio en quince segundos.",
+     "escena": {"tipo": "heroe", "heroe": "disparo", "titulo": "UNA FOTO Y CLAUDE ARMA TODO EN 15 SEGUNDOS", "resaltar": ["FOTO", "CLAUDE", "15"], "entrada": "ninguna"}},
+    {"id": "promesa", "beat": "promesa", "segundos": 5.5, "vo": "Es la verdulería de Marta, en Flores. Sin redes, sin precios claros y sin WhatsApp para pedidos.",
+     "escena": {"tipo": "heroe", "heroe": "vidriera-triste", "duenia": "Verdulería Marta · Flores", "faltas": ["SIN REDES", "SIN PRECIOS", "SIN WHATSAPP"], "entrada": "deslizar"}},
+    {"id": "escaneo", "beat": "ráfaga", "segundos": 5.5, "vo": "Claude miró la foto y reconoció todo: los tomates, las paltas, las mandarinas y hasta el pizarrón escrito a mano.",
+     "escena": {"tipo": "heroe", "heroe": "escaneo-vision", "entrada": "blur"}},
+    {"id": "estallido", "beat": "giro", "segundos": 3, "vo": "Y de esa sola foto salió todo esto.",
+     "escena": {"tipo": "heroe", "heroe": "estallido", "texto": "DE 1 FOTO SALIÓ TODO", "resaltar": ["1", "FOTO"], "entrada": "ninguna"}},
+    {"id": "piezas", "beat": "ráfaga", "segundos": 7, "vo": "La bio del Instagram, la lista de precios, el primer posteo, las respuestas para WhatsApp y un combo para el finde.",
+     "escena": {"tipo": "heroe", "heroe": "piezas-celular", "segundos": 14, "piezas": [
+       {"marca": "instagram", "titulo": "BIO", "texto": "Verdulería Marta 🍅 Fresco todos los días en Flores"},
+       {"marca": "google", "titulo": "LISTA DE PRECIOS", "texto": "Tomate, palta, mandarina y banana, con precio a la vista"},
+       {"marca": "tiktok", "titulo": "PRIMER POSTEO", "texto": "Así llegan las paltas a las 6 de la mañana"},
+       {"marca": "whatsapp", "titulo": "RESPUESTAS", "texto": "¡Hola! Hacemos envíos en Flores hasta las 19"},
+       {"marca": "facebook", "titulo": "COMBO FINDE", "texto": "Bolsa de ensalada: tomate + palta + lechuga"}], "entrada": "zoom"}},
+    {"id": "palta", "beat": "comparación", "segundos": 4.5, "vo": "Catorce segundos. Menos de lo que tardás en elegir una palta.",
+     "escena": {"tipo": "heroe", "heroe": "palta", "nosotros": "47 s", "claude": "14 s", "entrada": "latigazo"}},
+    {"id": "prueba", "beat": "prueba", "segundos": 6, "vo": "Marta lo publicó esa noche y al otro día tenía nueve pedidos por WhatsApp.",
+     "escena": {"tipo": "heroe", "heroe": "pedidos", "total": 9, "pedidos": [
+       {"nombre": "Graciela", "texto": "¿Me mandás la bolsa de ensalada?"},
+       {"nombre": "Nico", "texto": "2 kilos de mandarinas para hoy"},
+       {"nombre": "Susana", "texto": "¿Tenés paltas maduras?"},
+       {"nombre": "Pablo", "texto": "Quiero el combo del finde"},
+       {"nombre": "Vero", "texto": "¿Hasta qué hora envían?"}], "entrada": "zoom"}},
+    {"id": "cta", "beat": "palabra clave", "segundos": 5, "vo": "Comentá FOTO y te mando el Kit Negocio en Marcha para hacerlo con tu local.",
+     "escena": {"tipo": "heroe", "heroe": "cierre-kit", "palabra": "FOTO", "kit": "KIT NEGOCIO EN MARCHA", "abajo": "y lo hacés con la foto de tu local", "entrada": "zoom"}}
+  ]
+}

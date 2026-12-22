@@ -1,0 +1,103 @@
+{
+ "id": "n09-fugas",
+ "titulo": "N9 Tu negocio tiene 3 caños rotos (almacén de Ramón)",
+ "grupo": "A",
+ "palabraClave": "FUGAS",
+ "resaltar": [
+  "Claude",
+  "FUGAS",
+  "Caño",
+  "caños",
+  "Google",
+  "WhatsApp",
+  "vuelve"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.5,
+   "vo": "Claude encontró tres caños rotos en el almacén de Ramón. Por ahí se le escapan clientes todos los días.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "fugas-hook",
+    "titulo": "Tu negocio tiene 3 caños rotos",
+    "resaltar": [
+     "3",
+     "caños",
+     "rotos"
+    ]
+   }
+  },
+  {
+   "id": "f1",
+   "beat": "fuga",
+   "segundos": 5.5,
+   "vo": "Caño uno: no tiene el horario en Google. La gente va, encuentra cerrado y no vuelve. Claude lo carga en un rato.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "fuga-arreglo",
+    "n": 0,
+    "problema": "No tenés el horario en Google: vienen, está cerrado, no vuelven",
+    "arreglo": "Horario, fotos y teléfono cargados en Google Maps"
+   }
+  },
+  {
+   "id": "f2",
+   "beat": "fuga",
+   "segundos": 5.0,
+   "vo": "Caño dos: llega mercadería nueva y nadie se entera. Claude arma el aviso por WhatsApp: llegó el pan dulce.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "fuga-arreglo",
+    "n": 1,
+    "problema": "Llega mercadería nueva y nadie se entera",
+    "arreglo": "Aviso por WhatsApp: ¡llegó el pan dulce! 🍞"
+   }
+  },
+  {
+   "id": "f3",
+   "beat": "fuga",
+   "segundos": 5.5,
+   "vo": "Caño tres: los que dejaron de venir. Claude les escribe: hace mucho no te vemos, Ramón te guardó la yerba de siempre.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "fuga-arreglo",
+    "n": 2,
+    "problema": "Los que dejaron de venir y nadie les escribe",
+    "arreglo": "“Hace mucho no te vemos. Ramón te guardó la yerba de siempre”"
+   }
+  },
+  {
+   "id": "final",
+   "beat": "resultado",
+   "segundos": 3.5,
+   "vo": "Caños cerrados. Los clientes que entran, se quedan.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "fugas-final",
+    "sello": "SIN FUGAS"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "El detector de fugas está en el Kit Negocio en Marcha. Comentá FUGAS y te lo paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "FUGAS",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "el detector de fugas de clientes"
+   }
+  }
+ ]
+}

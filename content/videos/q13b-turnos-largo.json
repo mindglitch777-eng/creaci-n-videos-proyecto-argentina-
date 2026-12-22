@@ -1,0 +1,205 @@
+{
+ "id": "q13b-turnos-largo",
+ "titulo": "El mensaje que evita faltazos",
+ "grupo": "A",
+ "palabraClave": "TURNOS",
+ "resaltar": [
+  "Claude",
+  "TURNOS",
+  "plata",
+  "Kit",
+  "comunidad"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "Cada hueco en tu agenda es plata tirada.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "Cada hueco en tu agenda es plata tirada.",
+    "resaltar": [
+     "plata"
+    ],
+    "efecto": "zoom",
+    "objeto": "🪑",
+    "estilo": "neon"
+   }
+  },
+  {
+   "id": "promesa",
+   "beat": "promesa",
+   "segundos": 3,
+   "vo": "Te enseño el mensaje de tres partes que hace que tus clientas avisen.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-promesa",
+    "numero": "3",
+    "que": "partes del mensaje que evita faltazos",
+    "segundos": 60,
+    "estilo": "neon"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "Porque el problema no es que falten. Es que no avisan.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "timeline": false,
+    "estilo": "neon",
+    "pov": "POV: 3 clientas faltaron sin avisar",
+    "contador": "TURNOS VACÍOS HOY",
+    "hasta": 3,
+    "unidad": "",
+    "objeto": "💇",
+    "expresion": "enojado",
+    "piel": "#f0c8a8",
+    "pelo": "#1a1010",
+    "peinado": "largo",
+    "ropa": "#2a1a3a"
+   }
+  },
+  {
+   "id": "p1",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Uno: nombre y detalle. No: recordatorio de turno. Sí: hola Caro, te espero mañana a las cinco para el color. A un mensaje personal se le responde. A uno de robot, no.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 1,
+    "nombre": "Nombre y detalle",
+    "formula": "Hola [nombre], te espero [día y hora] para [servicio].",
+    "malo": "Recordatorio de turno",
+    "bueno": "Hola Caro, te espero mañana 17 h para el color",
+    "porque": "Lo personal se responde; lo de robot, no.",
+    "estilo": "neon",
+    "etiqueta": "FÓRMULA",
+    "de": 3,
+    "piel": "#f0c8a8",
+    "pelo": "#1a1010",
+    "peinado": "largo",
+    "ropa": "#2a1a3a"
+   }
+  },
+  {
+   "id": "p2",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Dos: pedile una respuesta. No: cualquier cosa avisame. Sí: respondeme SÍ para confirmar. Cuando confirma, se compromete.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 2,
+    "nombre": "Pedí una respuesta",
+    "formula": "Respondeme [SÍ] para confirmar.",
+    "malo": "Cualquier cosa avisame",
+    "bueno": "Respondeme SÍ para confirmar",
+    "porque": "Cuando confirma, se compromete.",
+    "estilo": "neon",
+    "etiqueta": "FÓRMULA",
+    "de": 3,
+    "piel": "#f0c8a8",
+    "pelo": "#1a1010",
+    "peinado": "largo",
+    "ropa": "#2a1a3a"
+   }
+  },
+  {
+   "id": "p3",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Tres: dale una salida fácil. Sí: si no llegás, avisame y se lo paso a alguien de la lista. Avisar le cuesta menos que faltar.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 3,
+    "nombre": "La salida fácil",
+    "formula": "Si no llegás, avisame y [se lo paso a otra clienta].",
+    "malo": "No faltes, por favor",
+    "bueno": "Si no llegás, avisame y se lo paso a la lista",
+    "porque": "Avisar le cuesta menos que faltar.",
+    "estilo": "neon",
+    "etiqueta": "FÓRMULA",
+    "de": 3,
+    "piel": "#f0c8a8",
+    "pelo": "#1a1010",
+    "peinado": "largo",
+    "ropa": "#2a1a3a"
+   }
+  },
+  {
+   "id": "muro",
+   "beat": "muro",
+   "segundos": 5,
+   "vo": "Ahora, mandar esto a cada clienta, el día antes, todos los días.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-muro",
+    "tarea": "Un mensaje por clienta, cada día",
+    "porDia": 12,
+    "dias": 30,
+    "estilo": "neon",
+    "piel": "#f0c8a8",
+    "pelo": "#1a1010",
+    "peinado": "largo",
+    "ropa": "#2a1a3a"
+   }
+  },
+  {
+   "id": "llave",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Ahí entra Claude con el Kit Negocio en Marcha: te arma los mensajes de toda la agenda en un minuto, con este formato.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 0,
+    "resultados": [
+     "Mensajes de toda la agenda",
+     "Con las 3 partes",
+     "En un minuto"
+    ],
+    "estilo": "neon",
+    "piel": "#f0c8a8",
+    "pelo": "#1a1010",
+    "peinado": "largo",
+    "ropa": "#2a1a3a"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá TURNOS y te sumo a la comunidad, donde están los mensajes y la guía. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "TURNOS",
+    "promesa": "te sumo a la comunidad",
+    "pantallaTexto": "Agenda confirmada ✓",
+    "extra": "Primeros 30 de la comunidad: descuento en el Kit",
+    "estilo": "neon",
+    "piel": "#f0c8a8",
+    "pelo": "#1a1010",
+    "peinado": "largo",
+    "ropa": "#2a1a3a"
+   }
+  }
+ ]
+}

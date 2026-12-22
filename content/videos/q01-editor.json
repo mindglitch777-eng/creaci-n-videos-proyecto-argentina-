@@ -1,0 +1,120 @@
+{
+ "id": "q01-editor",
+ "titulo": "Todo lo que hacés a mano ya lo hace una IA",
+ "grupo": "A",
+ "palabraClave": "SKILL",
+ "resaltar": [
+  "Claude",
+  "IA",
+  "SKILL",
+  "Kit"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "Todo lo que hacés a mano, ya lo hace una IA. Y mejor.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-escritorio",
+    "frase": "Todo lo que hacés a mano ya lo hace una IA.",
+    "resaltar": [
+     "IA."
+    ],
+    "piel": "#d9a07a",
+    "pelo": "#3a2416",
+    "peinado": "corto",
+    "ropa": "#2b2f45"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "Este video, por ejemplo: lo hizo Claude. Sin editor.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "pov": "POV: editás 4 horas cada reel",
+    "contador": "HORAS EDITANDO",
+    "hasta": 4,
+    "unidad": "h",
+    "piel": "#d9a07a",
+    "pelo": "#3a2416",
+    "peinado": "corto",
+    "ropa": "#2b2f45"
+   }
+  },
+  {
+   "id": "despertar",
+   "beat": "despertar",
+   "segundos": 7,
+   "vo": "Si no sabías que esto se podía, ahora lo sabés. Si lo sabías pero no sabés cómo, tranqui. Y si seguís editando a mano, frená.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-tres",
+    "lineas": [
+     "No sabe que un video se hace con código.",
+     "Sabe, pero no sabe por dónde empezar.",
+     "Sigue editando a mano, clip por clip."
+    ]
+   }
+  },
+  {
+   "id": "revelacion",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Claude activa el Kit Negocio en Marcha: clientes, ventas, contenido, ideas y sistema. En contenido, te arma el guion, la voz y la animación.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 2,
+    "resultados": [
+     "Guion con hook",
+     "Voz y subtítulos",
+     "Animación lista"
+    ],
+    "piel": "#d9a07a",
+    "pelo": "#3a2416",
+    "peinado": "corto",
+    "ropa": "#2b2f45"
+   }
+  },
+  {
+   "id": "capas",
+   "beat": "desarrollo",
+   "segundos": 6,
+   "vo": "Le escribís una línea, y lo ves armarse capa por capa.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-capas",
+    "comando": "claude \"hacé un reel sobre mi tema\""
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 5,
+   "vo": "Este video también lo hizo Claude. Comentá SKILL y te paso el flujo completo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "SKILL",
+    "promesa": "te paso el flujo completo",
+    "pantallaTexto": "Reel listo para publicar",
+    "piel": "#d9a07a",
+    "pelo": "#3a2416",
+    "peinado": "corto",
+    "ropa": "#2b2f45"
+   }
+  }
+ ]
+}

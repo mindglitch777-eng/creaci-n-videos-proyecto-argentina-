@@ -1,0 +1,114 @@
+{
+ "id": "n07-debate",
+ "titulo": "N7 Puse 5 Claudes a debatir cómo llenar la pizzería un martes",
+ "grupo": "A",
+ "palabraClave": "DEBATE",
+ "resaltar": [
+  "Claude",
+  "Claudes",
+  "DEBATE",
+  "Ventas",
+  "Números",
+  "Cliente",
+  "Redes",
+  "diablo",
+  "martes"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.5,
+   "vo": "Puse cinco Claudes a debatir cómo llenar la pizzería de Tano un martes. Y se pelearon.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "debate-hook",
+    "titulo": "Puse 5 Claudes a debatir cómo llenar la pizzería un martes",
+    "resaltar": [
+     "5",
+     "Claudes",
+     "martes"
+    ]
+   }
+  },
+  {
+   "id": "t1",
+   "beat": "turno",
+   "segundos": 5.0,
+   "vo": "Ventas propone: martes de muzza grande con fainá de regalo. Y el diablo salta: ¿y si regalás y no viene nadie?",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "turno-debate",
+    "habla": 0,
+    "frase": "Martes: muzza grande con fainá de regalo 🍕",
+    "objeta": 4,
+    "objecion": "¿Y si regalás y no viene nadie?",
+    "porciones": 1
+   }
+  },
+  {
+   "id": "t2",
+   "beat": "turno",
+   "segundos": 5.0,
+   "vo": "Números lo arregla: la fainá va de regalo solo si pedís antes de las ocho. Así el horno trabaja cuando está vacío.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "turno-debate",
+    "habla": 1,
+    "frase": "Fainá de regalo solo si pedís antes de las 20. El horno trabaja cuando está vacío.",
+    "porciones": 3
+   }
+  },
+  {
+   "id": "t3",
+   "beat": "turno",
+   "segundos": 5.5,
+   "vo": "Cliente avisa: yo no me entero si no me lo mandan. Y Redes cierra: un WhatsApp el martes a las seis, a los que pidieron el mes pasado.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "turno-debate",
+    "habla": 3,
+    "frase": "Yo no me entero si no me lo mandan...",
+    "objeta": 2,
+    "objecion": "WhatsApp el martes 18 hs a los que pidieron el mes pasado",
+    "porciones": 5
+   }
+  },
+  {
+   "id": "final",
+   "beat": "veredicto",
+   "segundos": 4.5,
+   "vo": "Plan aprobado por los cinco. Hasta el diablo, a regañadientes.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "veredicto-debate",
+    "puntos": [
+     "Muzza grande + fainá",
+     "Solo pidiendo antes de las 20",
+     "WhatsApp martes 18 hs"
+    ],
+    "sello": "APROBADO 5 A 0"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "Los cinco agentes están en el Kit Negocio en Marcha. Comentá DEBATE y te los paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "DEBATE",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "los 5 agentes que debaten tu idea"
+   }
+  }
+ ]
+}

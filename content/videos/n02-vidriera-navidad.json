@@ -1,0 +1,113 @@
+{
+ "id": "n02-vidriera-navidad",
+ "titulo": "N2 Claude armó la vidriera de Navidad de una juguetería",
+ "grupo": "A",
+ "palabraClave": "VIDRIERA",
+ "resaltar": [
+  "Claude",
+  "VIDRIERA",
+  "vidriera",
+  "tren",
+  "cartel",
+  "buzón",
+  "frena"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.5,
+   "vo": "Claude armó esta vidriera de Navidad. Mirá cómo se pega la gente al vidrio. Es la juguetería de Beto.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "vidriera-hook",
+    "titulo": "Claude armó esta vidriera de Navidad",
+    "resaltar": [
+     "Claude",
+     "vidriera",
+     "Navidad"
+    ]
+   }
+  },
+  {
+   "id": "antes",
+   "beat": "antes",
+   "segundos": 4.0,
+   "vo": "Así estaba antes: la misma vidriera de todo el año. La gente pasaba de largo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "antes-vidriera",
+    "titulo": "Antes",
+    "sello": "PASAN DE LARGO"
+   }
+  },
+  {
+   "id": "a1",
+   "beat": "agente",
+   "segundos": 4.5,
+   "vo": "Claude puso tres agentes a trabajar. El primero tuvo la idea: un tren que da vueltas. Lo que se mueve, se mira.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "agente-vidriera",
+    "paso": 0,
+    "titulo": "Un tren que da vueltas: lo que se mueve, se mira"
+   }
+  },
+  {
+   "id": "a2",
+   "beat": "agente",
+   "segundos": 3.8,
+   "vo": "El segundo escribió el cartel: ¿Ya mandaste tu carta a Papá Noel?",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "agente-vidriera",
+    "paso": 1,
+    "titulo": "Un cartel que te hace una pregunta"
+   }
+  },
+  {
+   "id": "a3",
+   "beat": "agente",
+   "segundos": 5.0,
+   "vo": "Y el tercero, lo más loco: un buzón de cartas. Los chicos dejan su carta, y los papás ya saben qué regalar.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "agente-vidriera",
+    "paso": 2,
+    "titulo": "Un buzón: los papás ven qué piden los chicos"
+   }
+  },
+  {
+   "id": "frena",
+   "beat": "resultado",
+   "segundos": 4.0,
+   "vo": "Resultado: la gente frena, saca la foto y entra a preguntar.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "gente-frena",
+    "sello": "LA VEREDA FRENA"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "La guía de vidriera está en el Kit Negocio en Marcha. Comentá VIDRIERA y te la paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "VIDRIERA",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "la guía de vidriera de Navidad"
+   }
+  }
+ ]
+}

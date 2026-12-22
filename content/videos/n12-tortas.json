@@ -1,0 +1,109 @@
+{
+ "id": "n12-tortas",
+ "titulo": "N12 Mi abuela tiene 74 y vende tortas con Claude",
+ "grupo": "A",
+ "palabraClave": "TORTAS",
+ "resaltar": [
+  "Claude",
+  "TORTAS",
+  "74",
+  "audio",
+  "sábado",
+  "hornea"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.5,
+   "vo": "Mi abuela Nelly tiene setenta y cuatro años y vende tortas con Claude. Y no sabe ni qué es una app.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "abuela-hook",
+    "titulo": "Mi abuela tiene 74 y vende tortas con Claude",
+    "resaltar": [
+     "74",
+     "tortas",
+     "Claude"
+    ]
+   }
+  },
+  {
+   "id": "p1",
+   "beat": "audio",
+   "segundos": 6.0,
+   "vo": "Ella le manda un audio: nene, poné que hoy hice de ricota. Y Claude lo convierte en un posteo, con foto y todo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "audio-posteo",
+    "audio": "Nene, poné que hoy hice de ricota, la grande",
+    "posteo": "🥧 Hoy: torta de ricota de la abuela Nelly. Encargala para el sábado por mensaje 💛"
+   }
+  },
+  {
+   "id": "p2",
+   "beat": "cuaderno",
+   "segundos": 5.0,
+   "vo": "Los pedidos le llegan como a ella le gusta: en una lista, con nombre y hora de retiro.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cuaderno-pedidos",
+    "titulo": "Los pedidos, en lista, como le gusta a ella",
+    "pedidos": [
+     "Marta · ricota · 10 hs",
+     "Jorge · pastafrola · 11 hs",
+     "Lucía · ricota · 11:30",
+     "Pocha · coco · 12 hs"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "beat": "recordatorio",
+   "segundos": 4.5,
+   "vo": "Y el sábado a la mañana, Claude le recuerda a cada uno que pase a buscar.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "recordatorio-sabado",
+    "mensaje": "¡Hola {n}! Tu torta ya está lista 🥧 Te esperamos",
+    "nombres": [
+     "Marta",
+     "Jorge",
+     "Lucía",
+     "Pocha"
+    ]
+   }
+  },
+  {
+   "id": "final",
+   "beat": "remate",
+   "segundos": 4.0,
+   "vo": "Ella hornea. Claude hace el resto. Y si ella puede, vos también.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "abuela-final",
+    "sello": "SI ELLA PUEDE..."
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.0,
+   "vo": "El kit para arrancar está en el Kit Negocio en Marcha. Comentá TORTAS y te lo paso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "TORTAS",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "el kit para arrancar a vender"
+   }
+  }
+ ]
+}

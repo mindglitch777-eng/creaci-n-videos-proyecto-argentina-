@@ -1,0 +1,129 @@
+{
+ "id": "v17-equipo-whatsapp",
+ "titulo": "#17 Tengo 5 empleados robot y me escriben por WhatsApp",
+ "grupo": "E",
+ "palabraClave": "OFICINA",
+ "resaltar": [
+  "Claude",
+  "OFICINA",
+  "WhatsApp",
+  "robot",
+  "pregunta"
+ ],
+ "estilo": "futurista",
+ "tramos": [
+  {
+   "id": "hook",
+   "beat": "golpe",
+   "segundos": 4.2,
+   "vo": "Tengo cinco empleados robot de Claude, y me escriben por WhatsApp cuando tienen una duda.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "dueno-plaza",
+    "titulo": "Tengo 5 empleados robot y me escriben por WhatsApp",
+    "resaltar": [
+     "5",
+     "robot",
+     "WhatsApp"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "beat": "duda",
+   "segundos": 4.0,
+   "vo": "El community: hice tres fotos del helado de pistacho, ¿subo la del cucurucho? Dale.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "duda-robot",
+    "i": 2,
+    "pregunta": "Hice 3 fotos del de pistacho. ¿Subo la del cucurucho?",
+    "respuesta": "Dale, esa 👌"
+   }
+  },
+  {
+   "id": "d1",
+   "beat": "duda",
+   "segundos": 4.0,
+   "vo": "El vendedor: piden una torta helada para veinte. ¿Le paso precio? Sí, y ofrecele la de dulce de leche.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "duda-robot",
+    "i": 1,
+    "pregunta": "Piden torta helada para 20. ¿Le paso precio?",
+    "respuesta": "Sí, y ofrecele la de dulce de leche"
+   }
+  },
+  {
+   "id": "d3",
+   "beat": "duda",
+   "segundos": 3.8,
+   "vo": "Campañas: mañana hacen treinta y dos grados. ¿Mando el dos por uno? Mandalo.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "duda-robot",
+    "i": 3,
+    "pregunta": "Mañana hace 32°. ¿Mando el 2x1 a la lista?",
+    "respuesta": "Mandalo 🔥"
+   }
+  },
+  {
+   "id": "d0",
+   "beat": "duda",
+   "segundos": 3.6,
+   "vo": "El analista: la frutilla vuela los sábados. ¿Pido más? Pedí.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "duda-robot",
+    "i": 0,
+    "pregunta": "La frutilla vuela los sábados. ¿Pido más?",
+    "respuesta": "Pedí"
+   }
+  },
+  {
+   "id": "d4",
+   "beat": "duda",
+   "segundos": 3.6,
+   "vo": "Y el administrativo: llegó la factura. ¿La cargo? Sí.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "duda-robot",
+    "i": 4,
+    "pregunta": "Llegó la factura del proveedor. ¿La cargo?",
+    "respuesta": "Sí, cargala"
+   }
+  },
+  {
+   "id": "loco",
+   "beat": "lo más loco",
+   "segundos": 4.0,
+   "vo": "Y lo mejor: ninguno hace nada sin preguntarme. Yo sigo con el mate.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "ninguno-sin-preguntar",
+    "sello": "NADA SIN TU OK"
+   }
+  },
+  {
+   "id": "cta",
+   "beat": "palabra clave",
+   "segundos": 4.4,
+   "vo": "Esta oficina viene en el Kit Negocio en Marcha. Comentá OFICINA y te la muestro.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "cierre-kit",
+    "palabra": "OFICINA",
+    "kit": "KIT NEGOCIO EN MARCHA",
+    "abajo": "5 robots que te consultan por WhatsApp"
+   }
+  }
+ ]
+}

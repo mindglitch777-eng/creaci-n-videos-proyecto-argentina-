@@ -1,0 +1,205 @@
+{
+ "id": "q17b-idea-largo",
+ "titulo": "Las 3 preguntas antes de invertir",
+ "grupo": "A",
+ "palabraClave": "IDEA",
+ "resaltar": [
+  "Claude",
+  "IDEA",
+  "agujero",
+  "Kit",
+  "comunidad"
+ ],
+ "estilo": "pro",
+ "tramos": [
+  {
+   "id": "golpe",
+   "beat": "gancho",
+   "segundos": 3,
+   "vo": "Tu idea tiene un agujero. Y lo vas a descubrir tarde.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-golpe",
+    "frase": "Tu idea tiene un agujero. Y lo vas a descubrir tarde.",
+    "resaltar": [
+     "agujero."
+    ],
+    "efecto": "zoom",
+    "objeto": "🕳️",
+    "estilo": "vidrio"
+   }
+  },
+  {
+   "id": "promesa",
+   "beat": "promesa",
+   "segundos": 3,
+   "vo": "Te enseño las tres preguntas que tenés que hacerte antes de poner un peso.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-promesa",
+    "numero": "3",
+    "que": "preguntas antes de invertir",
+    "segundos": 60,
+    "estilo": "vidrio"
+   }
+  },
+  {
+   "id": "caso",
+   "beat": "caso",
+   "segundos": 4,
+   "vo": "Porque la mayoría invierte primero, y pregunta después.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-pov",
+    "timeline": false,
+    "estilo": "vidrio",
+    "pov": "POV: invertiste todo en una idea sin probarla",
+    "contador": "MESES ARMANDO",
+    "hasta": 6,
+    "unidad": "",
+    "objeto": "💸",
+    "expresion": "concentrado",
+    "piel": "#d9a07a",
+    "pelo": "#1a1010",
+    "peinado": "rodete",
+    "ropa": "#3a2a5a"
+   }
+  },
+  {
+   "id": "p1",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Uno: ¿quién paga hoy por esto? No: a todos les va a encantar. Sí: oficinas que hoy piden viandas por app. Si nadie paga hoy, no hay mercado.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 1,
+    "nombre": "¿Quién paga hoy?",
+    "formula": "Hoy [quién] ya paga por [qué].",
+    "malo": "A todos les va a encantar",
+    "bueno": "Oficinas que hoy piden viandas por app",
+    "porque": "Si nadie paga hoy, no hay mercado.",
+    "estilo": "vidrio",
+    "etiqueta": "PREGUNTA",
+    "de": 3,
+    "piel": "#d9a07a",
+    "pelo": "#1a1010",
+    "peinado": "rodete",
+    "ropa": "#3a2a5a"
+   }
+  },
+  {
+   "id": "p2",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Dos: ¿lo podés probar en una semana? No: alquilo un local y arranco. Sí: vendo diez viandas a tres oficinas este viernes. Probá antes de invertir.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 2,
+    "nombre": "¿Lo probás en 1 semana?",
+    "formula": "Esta semana vendo [poco] a [pocos clientes].",
+    "malo": "Alquilo un local y arranco",
+    "bueno": "Vendo 10 viandas a 3 oficinas este viernes",
+    "porque": "Probá antes de invertir.",
+    "estilo": "vidrio",
+    "etiqueta": "PREGUNTA",
+    "de": 3,
+    "piel": "#d9a07a",
+    "pelo": "#1a1010",
+    "peinado": "rodete",
+    "ropa": "#3a2a5a"
+   }
+  },
+  {
+   "id": "p3",
+   "beat": "leccion",
+   "segundos": 7,
+   "vo": "Tres: ¿qué te mata el negocio? No: después vemos. Sí: si el reparto cuesta más que la ganancia, no cierra. Buscá el agujero antes que los clientes.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-formula",
+    "n": 3,
+    "nombre": "¿Qué te mata?",
+    "formula": "Si [esto] pasa, [el negocio no cierra].",
+    "malo": "Después vemos",
+    "bueno": "Si el reparto cuesta más que la ganancia, no cierra",
+    "porque": "Buscá el agujero antes que los clientes.",
+    "estilo": "vidrio",
+    "etiqueta": "PREGUNTA",
+    "de": 3,
+    "piel": "#d9a07a",
+    "pelo": "#1a1010",
+    "peinado": "rodete",
+    "ropa": "#3a2a5a"
+   }
+  },
+  {
+   "id": "muro",
+   "beat": "muro",
+   "segundos": 5,
+   "vo": "Ahora, analizar cada idea así, con números, sola, a la noche.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-muro",
+    "tarea": "Analizar cada idea con números",
+    "porDia": 2,
+    "dias": 30,
+    "estilo": "vidrio",
+    "piel": "#d9a07a",
+    "pelo": "#1a1010",
+    "peinado": "rodete",
+    "ropa": "#3a2a5a"
+   }
+  },
+  {
+   "id": "llave",
+   "beat": "solucion",
+   "segundos": 7,
+   "vo": "Ahí entra Claude con el Kit Negocio en Marcha: cinco agentes te hacen estas preguntas, y más, sobre tu idea.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-revela-persona",
+    "destaca": 3,
+    "resultados": [
+     "Mercado y precio",
+     "Prueba de 1 semana",
+     "El agujero, antes"
+    ],
+    "estilo": "vidrio",
+    "piel": "#d9a07a",
+    "pelo": "#1a1010",
+    "peinado": "rodete",
+    "ropa": "#3a2a5a"
+   }
+  },
+  {
+   "id": "cierre",
+   "beat": "cta",
+   "segundos": 6,
+   "vo": "Comentá IDEA y te sumo a la comunidad, donde están los cinco agentes. Los primeros treinta tienen descuento en el Kit.",
+   "escena": {
+    "tipo": "heroe",
+    "entrada": "ninguna",
+    "heroe": "pro-cierre-persona",
+    "palabra": "IDEA",
+    "promesa": "te sumo a la comunidad",
+    "pantallaTexto": "Idea revisada ✓",
+    "extra": "Primeros 30 de la comunidad: descuento en el Kit",
+    "estilo": "vidrio",
+    "piel": "#d9a07a",
+    "pelo": "#1a1010",
+    "peinado": "rodete",
+    "ropa": "#3a2a5a"
+   }
+  }
+ ]
+}
