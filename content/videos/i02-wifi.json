@@ -1,0 +1,46 @@
+{
+ "id": "i02-wifi",
+ "estilo": "cine3d",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Tu vecino mira series con tu wifi. Y lo pagás vos."
+  },
+  {
+   "id": "duda",
+   "vo": "¿Te parece mentira? Revisalo ahora, desde el celular."
+  },
+  {
+   "id": "router",
+   "vo": "Da vuelta el router. Abajo está el modelo."
+  },
+  {
+   "id": "foto",
+   "vo": "Sacale una foto y mandásela a Claude. Pero ojo: tapá la clave."
+  },
+  {
+   "id": "pedido",
+   "vo": "Escribile: mostrame paso a paso cómo ver quién está conectado."
+  },
+  {
+   "id": "lista",
+   "vo": "Entrás, y sale la lista. Tu celular. La tele. La compu."
+  },
+  {
+   "id": "quien",
+   "vo": "¿Y este, quién es?"
+  },
+  {
+   "id": "clave",
+   "vo": "No le grites a nadie. Cambiá la clave, y mirá cómo se cae solo."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que vive diciendo que internet anda lento."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá WIFI, y te paso los mensajes para copiar."
+  }
+ ]
+}

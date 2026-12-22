@@ -1,0 +1,46 @@
+{
+ "id": "i10-arrancaste-mal",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Si abriste Claude y le escribiste hola, arrancaste mal."
+  },
+  {
+   "id": "ferrari",
+   "vo": "Tenés una Ferrari, y la usás para ir al kiosco."
+  },
+  {
+   "id": "frena",
+   "vo": "Frená. Tres cosas antes de escribir nada."
+  },
+  {
+   "id": "uno",
+   "vo": "Uno: prendé la memoria. Si no, cada charla sos un desconocido."
+  },
+  {
+   "id": "dos",
+   "vo": "Dos: armá un proyecto. Metele tus archivos y tus reglas, y no le explicás lo mismo nunca más."
+  },
+  {
+   "id": "tres",
+   "vo": "Y la tres, la que casi nadie toca: las preferencias. Decile cómo hablarte. Corto, directo, sin chamuyo."
+  },
+  {
+   "id": "antes",
+   "vo": "Antes: hola, ¿en qué puedo ayudarte?"
+  },
+  {
+   "id": "ahora",
+   "vo": "Ahora: buenas, seguimos con lo de ayer."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que dice que la IA no sirve para nada."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá ARRANQUE, y te paso todo para copiar."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "i08-letra-chica",
+ "estilo": "cine3d",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Firmaste sin leer. Siempre firmás sin leer."
+  },
+  {
+   "id": "trampa",
+   "vo": "Y ahí, en la letra chiquita, te la pusieron."
+  },
+  {
+   "id": "quepasa",
+   "vo": "¿Qué pasa si antes de firmar se lo pasás a Claude?"
+  },
+  {
+   "id": "foto",
+   "vo": "Sacale una foto al contrato. Tapá tu DNI."
+  },
+  {
+   "id": "pedido",
+   "vo": "Escribile: defendeme. Decime qué me perjudica, qué falta y qué pido cambiar."
+  },
+  {
+   "id": "caceria",
+   "vo": "Y arranca la cacería. La multa escondida. El aumento que nadie te dijo. La renovación automática."
+  },
+  {
+   "id": "criollo",
+   "vo": "Te lo pasa al criollo, y te escribe el reclamo."
+  },
+  {
+   "id": "abogado",
+   "vo": "No reemplaza a un abogado. Pero vas sabiendo qué preguntar."
+  },
+  {
+   "id": "pagas",
+   "vo": "Firmás una vez. Lo pagás todos los meses."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que está por alquilar."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá CONTRATO, y te paso el pedido completo."
+  }
+ ]
+}

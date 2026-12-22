@@ -1,0 +1,50 @@
+{
+ "id": "i05-mato-a-excel",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Claude acaba de matar a Excel. Y vos seguís peleando con las fórmulas."
+  },
+  {
+   "id": "error",
+   "vo": "Una celda mal, y explota todo."
+  },
+  {
+   "id": "tickets",
+   "vo": "Agarrá los tickets que tenés tirados en el cajón."
+  },
+  {
+   "id": "foto",
+   "vo": "Sacales una foto, y mandásela a Claude."
+  },
+  {
+   "id": "pedido",
+   "vo": "Escribile: armame una planilla, y decime en qué se me va la plata."
+  },
+  {
+   "id": "arma",
+   "vo": "Y la arma. Con fórmulas, totales y gráfico."
+  },
+  {
+   "id": "duele",
+   "vo": "Ahora, la pregunta que duele: ¿qué gasto corto hoy?"
+  },
+  {
+   "id": "gastos",
+   "vo": "El delivery de los martes. La suscripción que no usás."
+  },
+  {
+   "id": "ojo",
+   "vo": "Eso sí, revisá los números: una foto borrosa lo confunde."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que llega en cero al día quince."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá PLANILLA, y te paso el pedido completo."
+  }
+ ]
+}

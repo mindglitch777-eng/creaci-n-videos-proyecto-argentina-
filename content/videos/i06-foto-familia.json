@@ -1,0 +1,50 @@
+{
+ "id": "i06-foto-familia",
+ "estilo": "cine3d",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Estás dejando morir las fotos de tu familia."
+  },
+  {
+   "id": "caja",
+   "vo": "Están en una caja, y cada año se borran un poco más."
+  },
+  {
+   "id": "cara",
+   "vo": "Un día, esa cara no se va a ver."
+  },
+  {
+   "id": "agarra",
+   "vo": "Agarrá la más rota, y sacale una foto con el celular."
+  },
+  {
+   "id": "chatgpt",
+   "vo": "Claude no hace esto. ChatGPT, sí. Subila, y escribí:"
+  },
+  {
+   "id": "pedido",
+   "vo": "Restaurá esta foto. Sacale manchas y roturas. No cambies la cara."
+  },
+  {
+   "id": "mira",
+   "vo": "Y mirá."
+  },
+  {
+   "id": "color",
+   "vo": "Ahora pedile: en color."
+  },
+  {
+   "id": "ojo",
+   "vo": "Comparala con la original. Si le cambió la cara, pedísela de nuevo."
+  },
+  {
+   "id": "mesa",
+   "vo": "Estas Fiestas, ponela arriba de la mesa. Y mirá la cara de tu vieja."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá RECUERDO, y te paso los textos para copiar."
+  }
+ ]
+}

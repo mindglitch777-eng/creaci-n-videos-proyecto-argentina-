@@ -1,0 +1,50 @@
+{
+ "id": "i03-te-miente",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "La IA te miente en la cara. Y a vos te encanta."
+  },
+  {
+   "id": "idea",
+   "vo": "Contale tu peor idea: vender helado en la Antártida."
+  },
+  {
+   "id": "brillante",
+   "vo": "¿Qué te dice? ¡Qué idea brillante!"
+  },
+  {
+   "id": "palmada",
+   "vo": "Prefiere caerte bien, antes que decirte la verdad. Y vos, poniendo los ahorros."
+  },
+  {
+   "id": "copia",
+   "vo": "Se corta con esto. Copialo."
+  },
+  {
+   "id": "p1",
+   "vo": "No me des la razón. Buscá por qué va a fallar."
+  },
+  {
+   "id": "p2",
+   "vo": "Poneme nota del uno al diez. Y si no sabés, decí: no sé."
+  },
+  {
+   "id": "dos",
+   "vo": "La misma idea, ahora: dos sobre diez."
+  },
+  {
+   "id": "duele",
+   "vo": "Duele. Pero más duele fundirse."
+  },
+  {
+   "id": "pega",
+   "vo": "Pegalo en las preferencias de Claude, y queda para siempre."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá VERDAD, y te paso el texto entero."
+  }
+ ]
+}

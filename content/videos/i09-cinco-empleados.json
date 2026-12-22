@@ -1,0 +1,46 @@
+{
+ "id": "i09-cinco-empleados",
+ "estilo": "cine3d",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Tenés cinco empleados gratis. Y los tenés durmiendo."
+  },
+  {
+   "id": "adentro",
+   "vo": "Están adentro de Claude. Se despiertan con una frase."
+  },
+  {
+   "id": "vendedor",
+   "vo": "El vendedor: ¿qué le contesto al que me dice que está caro?"
+  },
+  {
+   "id": "profe",
+   "vo": "La profe: explicame esto como a un nene, y tomame prueba."
+  },
+  {
+   "id": "cocinero",
+   "vo": "El cocinero: esto hay en mi heladera, ¿qué ceno?"
+  },
+  {
+   "id": "orden",
+   "vo": "El que ordena: te tiro todo lo que tengo en la cabeza, armame el día."
+  },
+  {
+   "id": "jefe",
+   "vo": "Y el que nadie se anima a despertar: el jefe. Decime qué estoy evitando, y no me aceptes excusas."
+  },
+  {
+   "id": "bolsillo",
+   "vo": "Un equipo entero, en el bolsillo. Y vos lo usás para decirle hola."
+  },
+  {
+   "id": "hoy",
+   "vo": "Despertá a uno hoy."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá EQUIPO, y te paso las cinco frases."
+  }
+ ]
+}

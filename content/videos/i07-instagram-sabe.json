@@ -1,0 +1,46 @@
+{
+ "id": "i07-instagram-sabe",
+ "estilo": "cine3d",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Instagram tiene una carpeta con tu nombre. Y no te va a gustar."
+  },
+  {
+   "id": "adentro",
+   "vo": "Qué buscaste. Qué anuncios tocaste. Qué empresas tienen tus datos."
+  },
+  {
+   "id": "pedila",
+   "vo": "Pedísela. Centro de cuentas, tu información, exportar."
+  },
+  {
+   "id": "archivo",
+   "vo": "Te llega un archivo enorme, que no entiende nadie."
+  },
+  {
+   "id": "claude",
+   "vo": "Ahí entra Claude. Pero antes, sacá los mensajes: eso es privado."
+  },
+  {
+   "id": "pedido",
+   "vo": "Escribile: según esto, ¿quién cree Instagram que soy? ¿Y qué me quiere vender?"
+  },
+  {
+   "id": "dice",
+   "vo": "Y te lo dice. Sin anestesia."
+  },
+  {
+   "id": "leer",
+   "vo": "Ellos ya te leyeron a vos. Ahora leelos vos a ellos."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que dice que no tiene nada que ocultar."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá CARPETA, y te paso el paso a paso."
+  }
+ ]
+}

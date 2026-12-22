@@ -45,3 +45,10 @@ Reemplazan a CINE, stick y PS2 como estándar. Guía: `marca/ESTILO.md`. Histori
 - **Historieta** (referencias `h1`, `h2-soy-claude`, `h3-como-lo-hago`): cada video tiene su archivo de escenas `estilos/historieta/<v>.js` (una por frase, función del tiempo de la voz) sobre las piezas compartidas de `piezas.js` y el motor `motor.js`. `src/historieta/capa.tsx` agrega títulos, onomatopeyas, subtítulos, cortes y sonido.
 - **Cine 3D** (referencia `d1-haceme-viral`): mismas piezas, con el nombre del archivo empezado en `d` para que use `cine3d.js` (materiales reales, luces, resplandor). Carteles con `placa` (Archivo Black). `src/historieta/cine.tsx` agrega títulos sin borde, viñeteado, grano y sonido. Sin rayos, onomatopeyas ni Bangers.
 - Cuadros: `NODE_PATH=$(npm root -g) node estilos/historieta/render.cjs <v> <carpeta> <segundos>` (o `t=1,2.5` para pruebas); pasarlos con ffmpeg a `public/historieta/<v>.mp4` (30 fps, 1080x1920; no va al repo) y renderizar la composición. Zona libre: arriba 430 px para el título, subtítulos en y≈1640.
+
+## Serie Instagram i01–i10 (22/12/2026): el molde más nuevo para reels
+Pedido del usuario: animación AGRESIVA y FUERTE, muy fluida. Mismos dos estilos de marca, a **60 fps**.
+- Cada video es UN archivo `estilos/historieta/iNN.js`: lista de escenas `[inicio, {a, b, tb: títulos, h: golpes, o: onomatopeyas, s: sonidos}, (t, u, k) => ({o, cam, luz|bg})]`, sincronizada por palabra con `w('palabra', 'tramo')`. Piezas y cámara en `serie.js` (logos en `logos.js`, foto de familia dibujada en `foto.js`).
+- Historieta: i01, i03, i04, i05, i10. Cine 3D: i02, i06, i07, i08, i09 (cada escena tiene su color de pared con `fondo`).
+- `cae(t, a)` se clava justo en el momento `a`; el golpe (`h`) lleva ese mismo momento. Zona visible: x ±2.3 en z=0 (±1.5 cerca de cámara), y 0–5.
+- Hoja de control: `render.cjs iNN <carpeta> t=1,2,3`. Final: `render.cjs iNN <carpeta> <segundos> 60 4` → ffmpeg a `public/historieta/iNN.mp4` → `npx remotion render src/index.ts <id>` (`src/historieta/serie.tsx`: títulos, latigazos, subtítulos, sonido).

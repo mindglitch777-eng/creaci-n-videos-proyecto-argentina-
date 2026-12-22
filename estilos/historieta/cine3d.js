@@ -5,8 +5,8 @@ import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 const W = 1080, H = 1920;
 Object.assign(KC, {pc: '#CFC3A6', cy: '#5FC9D6', red: '#E2492F', phone: '#1B1920', wood: '#7A4B2E', blanket: '#6A55B8', violet: '#6A55B8', wall: '#17141f', floor: '#1c1820', off: '#6f6880', glow: '#FFB36B', azul: '#5A7CFF'});
 const LUZ = {eye: 0.9, green: 0.9, star: 0.8, glow: 1.6, azul: 1.2};
-const ROUGH = {org: 0.24, visor: 0.06, floor: 0.22, phone: 0.16, wall: 0.9, blanket: 0.85, pc: 0.45, scr: 0.2, dark: 0.3}, METAL = {phone: 0.6, floor: 0.1, gold: 0.35};
-ST.mat = (k, t) => { const o = {color: t ? '#fff' : KC[k] || '#f0f', map: t || null, roughness: ROUGH[k] ?? 0.45, metalness: METAL[k] || 0}; if (t && k === 'scr') Object.assign(o, {emissive: '#ffffff', emissiveMap: t, emissiveIntensity: 0.6}); if (LUZ[k]) Object.assign(o, {emissive: KC[k], emissiveIntensity: LUZ[k]}); return new THREE.MeshStandardMaterial(o); };
+const ROUGH = {org: 0.24, visor: 0.06, floor: 0.55, phone: 0.16, wall: 0.9, blanket: 0.85, pc: 0.45, scr: 0.2, dark: 0.3}, METAL = {phone: 0.6, floor: 0.1, gold: 0.35};
+ST.mat = (k, t) => { const o = {color: t ? '#fff' : KC[k] || '#f0f', map: t || null, roughness: ROUGH[k] ?? 0.45, metalness: METAL[k] || 0}; if (t && k === 'wall') Object.assign(o, {color: '#000', emissive: '#ffffff', emissiveMap: t, emissiveIntensity: 1.1}); if (t && k === 'scr') Object.assign(o, {color: '#8a8a8a', emissive: '#ffffff', emissiveMap: t, emissiveIntensity: 0.6}); if (LUZ[k]) Object.assign(o, {emissive: KC[k], emissiveIntensity: LUZ[k]}); return new THREE.MeshStandardMaterial(o); };
 let R, env, cv, x, bl, bx;
 function init() {
   R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true}); R.setPixelRatio(1); R.setSize(W, H, false); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.02;

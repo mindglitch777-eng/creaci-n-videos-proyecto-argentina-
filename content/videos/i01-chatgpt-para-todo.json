@@ -1,0 +1,46 @@
+{
+ "id": "i01-chatgpt-para-todo",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Usás ChatGPT para todo. Y se nota."
+  },
+  {
+   "id": "escribir",
+   "vo": "¿Escribir? Claude. Lo tuyo suena a robot."
+  },
+  {
+   "id": "buscar",
+   "vo": "¿Buscar con fuentes? Perplexity."
+  },
+  {
+   "id": "pdf",
+   "vo": "¿Un PDF de cien páginas? NotebookLM te lo convierte en un podcast."
+  },
+  {
+   "id": "slides",
+   "vo": "¿Una presentación? Gamma. ¿Un flyer? Canva."
+  },
+  {
+   "id": "foto",
+   "vo": "¿Retocar una foto? Ahí sí: ChatGPT."
+  },
+  {
+   "id": "labura",
+   "vo": "¿Y que alguien labure por vos? Claude, otra vez."
+  },
+  {
+   "id": "sopa",
+   "vo": "Una sola para todo es tomar la sopa con tenedor."
+  },
+  {
+   "id": "captura",
+   "vo": "Sacale captura a esta lista, y decime cuál cambiarías."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá LISTA, y te paso qué pedirle a cada una."
+  }
+ ]
+}

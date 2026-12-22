@@ -1,3 +1,4 @@
+import {SerieI, SERIE_I, metaI} from './historieta/serie';
 import {H1} from './historieta/h1';
 import {H2} from './historieta/h2';
 import {H3} from './historieta/h3';
@@ -58,6 +59,7 @@ const comp = (data: VideoProps['data']) => (
 export const Root: React.FC = () => (
   <>
     <Folder name="campania">{videos.map(comp)}</Folder>
+    <Folder name="serie-instagram">{SERIE_I.map((x) => <Composition key={x.id} id={x.id} component={SerieI} width={theme.ancho} height={theme.alto} fps={60} durationInFrames={600} defaultProps={{...x, timeline: null, meta: null}} calculateMetadata={metaI} />)}</Folder>
     <Folder name="cine">
       <Composition id="h1-antes-de-las-doce" component={H1} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("v1-antes-de-las-doce")} />
       <Composition id="h2-soy-claude" component={H2} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("h2-soy-claude", -343)} />

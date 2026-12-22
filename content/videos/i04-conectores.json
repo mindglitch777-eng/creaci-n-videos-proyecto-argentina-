@@ -1,0 +1,46 @@
+{
+ "id": "i04-conectores",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Tenés a Claude encerrado. Y la llave la tenés vos."
+  },
+  {
+   "id": "caja",
+   "vo": "Sin conectores es un genio en una caja: no ve nada tuyo."
+  },
+  {
+   "id": "drive",
+   "vo": "Uno: Google Drive. Lee tus archivos sin que se los pases."
+  },
+  {
+   "id": "canva",
+   "vo": "Dos: Canva. Le pedís un diseño, y te lo deja para editar."
+  },
+  {
+   "id": "netlify",
+   "vo": "Tres: Netlify. Le contás tu página, y te la sube a internet."
+  },
+  {
+   "id": "vidiq",
+   "vo": "Cuatro: vidIQ. Te muestra qué videos están explotando."
+  },
+  {
+   "id": "composio",
+   "vo": "Y el quinto es una locura: Composio. Uno solo, y entra a tu correo, tu calendario y cientos de aplicaciones más."
+  },
+  {
+   "id": "labura",
+   "vo": "Ahora no te contesta. Labura."
+  },
+  {
+   "id": "donde",
+   "vo": "Están en configuración, conectores. Y vos decidís qué toca."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá CONECTOR, y te paso los cinco, paso a paso."
+  }
+ ]
+}
