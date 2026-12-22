@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<style>body{margin:0}@font-face{font-family:Inter;src:url(/marca/fuente/fuentes/inter-latin-800-normal.woff2);font-weight:800}@font-face{font-family:Inter;src:url(/marca/fuente/fuentes/inter-latin-600-normal.woff2);font-weight:600}@font-face{font-family:Bangers;src:url(/marca/fuente/fuentes/bangers-latin-400-normal.woff2)}</style>
+<script type="module">import {dibujar} from './motor.js';import {escena} from './escenas.js';await Promise.all(['800 20px Inter','600 20px Inter','20px Bangers'].map((f)=>document.fonts.load(f)));
+window.cuadro=(t,q=.95)=>dibujar(escena(t)).toDataURL('image/jpeg',q);window.ok=1</script>

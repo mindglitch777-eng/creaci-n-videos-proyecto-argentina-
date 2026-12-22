@@ -38,3 +38,8 @@ Skills de terceros (MIT, github.com/artemnovitckii/claude-animation-skills) vend
 - **Stick figure** (`estilos/s01-stick`): reel = `web/shots.js` (una escena por frase), `web/env2.js` (kiosco, robot Claude propio, Kit), `web/words.js` (tiempos por palabra). Render: `node .claude/skills/stick-figure/engine/tools/render.js segments ...` con `CHROME=/opt/pw-browsers/chromium-*/chrome-linux64/chrome` y `NODE_PATH` global. Sonido: `audio.py`.
 - **PS2** (`estilos/g01-ps2`): escena propia `scene.js` sobre el kit de `ps2/template.html` (HUD propio: estrellas, radar, títulos dorados; sin logos ni nombres de juegos reales). `build_k.py` renderiza con HyperFrames; el video final se arma con ffmpeg (`armar.sh`).
 - Voz: Gemini TTS (Charon). Tiempos por frase: silencios del audio (Parakeet/Kokoro de la skill no corren acá: huggingface bloqueado).
+
+## Estilos de marca vigentes (21/12/2026): HISTORIETA y CINE 3D
+Reemplazan a CINE, stick y PS2 como estándar. Guía: `marca/ESTILO.md`. Historieta = listas y trucos; Cine 3D = historias.
+- La guía fija el LOOK (robot, colores, acabado), no las escenas: cada video con sus propias situaciones y composición (pedido del usuario: "no limitemos la creatividad").
+- **Historieta** (referencia `h1-antes-de-las-doce`): escenas 3D en `estilos/historieta/escenas.js` (una por frase, función del tiempo de la voz) sobre `motor.js`; cuadros con `NODE_PATH=$(npm root -g) node estilos/historieta/render.cjs <carpeta> <segundos>` (o `t=1,2.5` para pruebas); se pasan a `public/historieta/<id>.mp4` y `src/historieta/capa.tsx` agrega títulos, onomatopeyas, subtítulos, cortes y sonido. Zona libre: arriba 430 px para el título, subtítulos en y≈1640.
