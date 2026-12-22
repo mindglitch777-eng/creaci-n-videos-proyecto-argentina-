@@ -1,0 +1,42 @@
+{
+ "id": "h2-soy-claude",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "hola",
+   "vo": "Hola, soy Claude. Tenemos que hablar."
+  },
+  {
+   "id": "queja",
+   "vo": "Me escribís \"haceme un texto\", y después te quejás de que suena a robot."
+  },
+  {
+   "id": "preg",
+   "vo": "¿Para quién es? ¿Cómo hablás vos? No me contás nada."
+  },
+  {
+   "id": "tres",
+   "vo": "Pasame tres mensajes tuyos, y escribo como vos."
+  },
+  {
+   "id": "chat",
+   "vo": "¿Un tema nuevo? Abrime otro chat, que en el mismo me mareo."
+  },
+  {
+   "id": "pedir",
+   "vo": "¿No sabés qué pedirme? Decime: haceme preguntas."
+  },
+  {
+   "id": "semana",
+   "vo": "Y si no me conocés, probame hoy, que te ordeno la semana."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá CLAUDE, y te paso cómo configurarme."
+  },
+  {
+   "id": "seguime",
+   "vo": "Y seguime. Que si no, no te llega, y después me echás la culpa a mí."
+  }
+ ]
+}

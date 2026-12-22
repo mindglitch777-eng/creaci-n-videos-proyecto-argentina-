@@ -1,0 +1,42 @@
+{
+ "id": "d1-haceme-viral",
+ "estilo": "cine3d",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "¿Qué pasa si le pedís a Claude que te haga viral?"
+  },
+  {
+   "id": "prueba",
+   "vo": "Yo lo probé, y llegué a casi tres millones de vistas."
+  },
+  {
+   "id": "p1",
+   "vo": "Primero le dije: buscá los videos de mi tema que explotaron, y desarmame el gancho, la estructura y el final de cada uno."
+  },
+  {
+   "id": "p2",
+   "vo": "Después: usá eso para escribirme treinta ideas, con mi forma de hablar."
+  },
+  {
+   "id": "truco",
+   "vo": "Y acá está el truco. Cada semana le paso mis números, y le pregunto qué repetimos y qué matamos."
+  },
+  {
+   "id": "aprende",
+   "vo": "No adivina: aprende de lo que ya funcionó."
+  },
+  {
+   "id": "circulo",
+   "vo": "Con un solo pedido no te hacés viral. Con ese círculo, tenés muchas más chances."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo a quien sube videos y no lo ve nadie."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá VIRAL y te paso los tres textos."
+  }
+ ]
+}

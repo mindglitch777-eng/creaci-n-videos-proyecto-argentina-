@@ -7,7 +7,7 @@ export const W = 1215, H = 2160;
 export const KC = {org: '#F2672A', visor: '#15121A', eye: '#FFC46B', ear: '#B9481A', hand: '#F6E7D3', green: '#3DD68C', star: '#FFE0BC', pc: '#E8D9AE', pcs: '#12161C', dark: '#2A2830', key: '#EFE6D0', cy: '#38B6C9', red: '#E2342A', phone: '#26222e', scr: '#FBF6EE', card: '#F4E9DA', wood: '#8A5432', sheet: '#E9DFD0', pillow: '#FFF6E8', skin: '#E0A27C', hair: '#2B1C18', blanket: '#38B6C9', gold: '#FFC83D', violet: '#7C5CE0', wall: '#7C5CE0', floor: '#4b34a0', off: '#8d8399', white: '#FFF7EC'};
 const KINDS = Object.keys(KC), FLAT = ['scr', 'card', 'pcs'], GLOW = ['eye', 'star', 'green'];
 const lambert = {};
-const ST = {seg: 14, pal: null, mat: (k, t) => new THREE.MeshLambertMaterial({color: t ? '#fff' : KC[k] || '#f0f', map: t || null})};
+export const ST = {seg: 14, pal: null, mat: (k, t) => new THREE.MeshLambertMaterial({color: t ? '#fff' : KC[k] || '#f0f', map: t || null})};
 
 export class Pieza extends Kit {
   constructor() { super(ST); this.geo = new Map(); this.texs = new Map(); }

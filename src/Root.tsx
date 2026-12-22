@@ -1,4 +1,7 @@
 import {H1} from './historieta/h1';
+import {H2} from './historieta/h2';
+import {H3} from './historieta/h3';
+import {D1} from './historieta/d1';
 import {V2, V2Portada} from './cine/v2';
 import {V1, V1Portada} from './cine/v1';
 import {V3, V3Portada} from './cine/v3';
@@ -57,6 +60,9 @@ export const Root: React.FC = () => (
     <Folder name="campania">{videos.map(comp)}</Folder>
     <Folder name="cine">
       <Composition id="h1-antes-de-las-doce" component={H1} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("v1-antes-de-las-doce")} />
+      <Composition id="h2-soy-claude" component={H2} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("h2-soy-claude", -343)} />
+      <Composition id="h3-como-lo-hago" component={H3} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("h3-como-lo-hago", -300)} />
+      <Composition id="d1-haceme-viral" component={D1} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("d1-haceme-viral", -289)} />
       <Composition id="v1-antes-de-las-doce" component={V1} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("v1-antes-de-las-doce")} />
       <Still id="v1-antes-de-las-doce-portada" component={V1Portada} width={theme.ancho} height={theme.alto} />
       <Composition id="v2-codigos-foto" component={V2} width={theme.ancho} height={theme.alto} fps={theme.fps} durationInFrames={300} defaultProps={{timeline: null} as PropsTL} calculateMetadata={metaZ("v2-codigos-foto")} />

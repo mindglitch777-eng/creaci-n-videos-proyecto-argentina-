@@ -1,0 +1,58 @@
+{
+ "id": "h3-como-lo-hago",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Todo el mundo hace videos con Claude, y nadie te muestra cómo."
+  },
+  {
+   "id": "promesa",
+   "vo": "Te lo muestro, y desde el celular."
+  },
+  {
+   "id": "p1",
+   "vo": "Uno: abrí Claude y entrá en la parte de Code."
+  },
+  {
+   "id": "p2",
+   "vo": "Dos: creá un proyecto vacío para tus videos."
+  },
+  {
+   "id": "p3",
+   "vo": "Tres: escribile de qué va el video, en una sola línea."
+  },
+  {
+   "id": "ej",
+   "vo": "Por ejemplo: por qué los aviones no vuelan derecho."
+  },
+  {
+   "id": "p4",
+   "vo": "Cuatro: pedile guion, animación y subtítulos."
+  },
+  {
+   "id": "nube",
+   "vo": "Lo arma en la nube, no en tu teléfono."
+  },
+  {
+   "id": "p5",
+   "vo": "Cinco: miralo y corregilo como a un editor: más rápido, más grande, cambiá el final."
+  },
+  {
+   "id": "p6",
+   "vo": "Y seis: descargalo y subilo."
+  },
+  {
+   "id": "voz",
+   "vo": "La voz se agrega con otra herramienta."
+  },
+  {
+   "id": "meta",
+   "vo": "Así hice este que estás mirando."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá VIDEO y te paso el texto que uso para arrancar."
+  }
+ ]
+}

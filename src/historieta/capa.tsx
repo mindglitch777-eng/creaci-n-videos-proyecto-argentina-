@@ -13,7 +13,7 @@ const borde = (w: number): React.CSSProperties => ({paintOrder: 'stroke', Webkit
 export type Titulo = {t0: number; t1: number; a: string; b?: string; color?: string; sa?: number; sb?: number; b0?: number};
 export type Ono = {t: number; txt: string; x: number; y: number; giro?: number; size?: number; color?: string};
 
-const Subs: React.FC<{palabras: Palabra[]; clave: string[]; t: number}> = ({palabras, clave, t}) => {
+export const Subs: React.FC<{palabras: Palabra[]; clave: string[]; t: number}> = ({palabras, clave, t}) => {
   const L: Palabra[][] = []; let q: Palabra[] = [];
   palabras.forEach((p) => { q.push(p); if (/[.,:?!]$/.test(p.text) || q.length >= 3 || q.map((x) => x.text).join(' ').length > 15) { L.push(q); q = []; } }); if (q.length) L.push(q);
   const i = L.findIndex((b, j) => t * 1000 >= b[0].startMs - 40 && (j === L.length - 1 || t * 1000 < L[j + 1][0].startMs - 40)); if (i < 0) return null;

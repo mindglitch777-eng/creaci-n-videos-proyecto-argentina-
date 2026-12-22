@@ -16,10 +16,10 @@ export const useZ = (tl: TL): Z => {
   return {t: f / fps, f, fps, W: buscador(tl), fin: tl.tramos[tl.tramos.length - 1].finMs / 1000};
 };
 
-export const metaZ = (id: string): CalculateMetadataFunction<PropsTL> => async () => {
+export const metaZ = (id: string, cola = 1800): CalculateMetadataFunction<PropsTL> => async () => {
   const res = await fetch(staticFile(`voz/${id}/timeline.json`));
   const timeline = conTramos((await res.json()) as TL);
-  const fin = timeline.tramos[timeline.tramos.length - 1].finMs + 1800;
+  const fin = timeline.tramos[timeline.tramos.length - 1].finMs + cola;
   return {durationInFrames: Math.ceil((fin / 1000) * 30), props: {timeline}};
 };
 
