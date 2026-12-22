@@ -13,19 +13,25 @@ Referencia visual: [historieta.jpg](historieta.jpg) y [cine-3d.jpg](cine-3d.jpg)
 | Cámara | torcida entre 4° y 8°, salta en cada golpe, zoom de impacto | derecha, se mueve lento y continuo, corta solo al cambiar de escena |
 | Movimiento | seco y exagerado, onomatopeyas (¡CRASH!, ¡PUM!) | con peso, polvo y fragmentos que caen |
 
-Un video usa un solo estilo de punta a punta.
+Lo normal es un solo estilo por video. Mezclarlos vale si la idea lo justifica.
 
-## Lo que nunca cambia (así se reconoce la marca)
-1. **El robot naranja está desde el segundo 1**, siempre igual: cabeza redondeada, visor negro, ojos ámbar, chispa en la antena, luz verde en el pecho, manos claras. Naranja #F2672A.
-2. **Solo hablan los ojos y los brazos.** Caras: contento ^ ^, concentrado – –, sorprendido, furioso.
-3. **Título de dos líneas arriba**, blanca y de color, máximo 5 palabras.
-4. **Subtítulos** Archivo Black 62 px (base 810 de ancho) con borde oscuro y la palabra clave en naranja, a 210 px del borde de abajo.
-5. **Lista:** cartel negro con el texto a copiar, el número arriba y cubos que se van llenando de naranja.
-6. **Cierre:** el robot festeja debajo de un globo de comentario con la palabra. "Comentá [PALABRA] y te paso la lista".
-7. **Lo que se dice, se ve**, frase por frase, y un sonido en cada golpe.
+## Esto fija el look, no las ideas
+Pedido del usuario (21/12): "no limitemos a la creatividad, era solo el estilo". Escenas, encuadres, metáforas, ritmo, lugares, objetos y personajes son libres, y cada video tiene que inventar los suyos.
 
-## Prohibido
-Mezclar los dos estilos en un video, brillo en todo, personas con cara tipo caricatura (si hay gente: de espaldas, tapada, o solo las manos), repetir la misma escena en dos videos, textos chicos.
+**Lo que define el look (se mantiene):**
+1. El acabado del estilo elegido: tinta, puntitos y color en Historieta; luz y materiales en Cine 3D.
+2. El robot naranja #F2672A reconocible como Claude: cabeza redondeada, visor negro, ojos ámbar, chispa en la antena. Puede disfrazarse, multiplicarse, cambiar de tamaño, romperse o volar.
+3. Las letras y la paleta como base. Se pueden sumar colores y lugares si la escena lo pide.
+4. Lo que se dice, se ve, frase por frase, y un sonido en cada golpe.
+
+**Puntos de partida, no reglas (cambiarlos cuando haya una idea mejor):**
+- Título de dos líneas arriba, cámara, fondos y movimientos de la tabla de arriba.
+- Subtítulos Archivo Black con la palabra clave en naranja. Lo único que importa es que se lean en un celular.
+- Lista con cartel negro y cubos; cierre con el robot y el globo de comentario.
+- Las seis escenas de las láminas: son muestras del look, no un molde para copiar.
+
+## Evitar
+Repetir la misma escena en dos videos, brillo en todo, gente que parezca caricatura barata, textos chicos y cualquier cosa que se sienta plantilla.
 
 ## Cómo producir
 `fuente/lib3d.js` (robot, compu, celular, cama, tarjetas, escenas) y `fuente/styles.js` (materiales, luces y acabado). En el código, Historieta es `toon` y Cine 3D es `cine`.
