@@ -19,7 +19,7 @@ export const Subs: React.FC<{palabras: Palabra[]; clave: string[]; t: number}> =
   const i = L.findIndex((b, j) => t * 1000 >= b[0].startMs - 40 && (j === L.length - 1 || t * 1000 < L[j + 1][0].startMs - 40)); if (i < 0) return null;
   const b = L[i], limpio = (s: string) => s.replace(/[.,:]$/, '');
   return (
-    <div style={{position: 'absolute', left: 40, right: 40, top: 1640, textAlign: 'center', whiteSpace: 'nowrap', fontFamily: 'Archivo Black', fontSize: 80, lineHeight: 1, letterSpacing: -1, transform: `scale(${0.85 + 0.15 * pop(t, b[0].startMs / 1000 - 0.04, 0.14)})`, ...borde(20)}}>
+    <div style={{position: 'absolute', left: 40, right: 40, top: 1640, textAlign: 'center', whiteSpace: 'nowrap', fontFamily: 'Archivo Black', fontSize: Math.min(80, 1500 / b.map((p) => limpio(p.text)).join(' ').length), lineHeight: 1, letterSpacing: -1, transform: `scale(${0.85 + 0.15 * pop(t, b[0].startMs / 1000 - 0.04, 0.14)})`, ...borde(20)}}>
       {b.map((p, j) => <span key={j} style={{color: clave.includes(limpio(p.text).toLowerCase()) ? '#FF8A4A' : '#fff'}}>{limpio(p.text)}{j < b.length - 1 ? ' ' : ''}</span>)}
     </div>
   );
