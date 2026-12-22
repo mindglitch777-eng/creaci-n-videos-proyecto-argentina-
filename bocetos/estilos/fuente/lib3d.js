@@ -28,11 +28,13 @@ export class Kit{
  G(...a){const g=new THREE.Group();a.flat().forEach(o=>o&&g.add(o));return g}
  at(o,x,y,z,rx=0,ry=0,rz=0,s=1){o.position.set(x,y,z);o.rotation.set(rx,ry,rz);o.scale.multiplyScalar(s);return o}
  // ---------- personajes y objetos
- robot({l=[-1.0,.35,.35],r=[1.0,.35,.35],look=0,tilt=0,happy=false,ll=[-.28,0,.05],rl=[.28,0,.05],k='org'}={}){
+ robot({l=[-1.0,.35,.35],r=[1.0,.35,.35],look=0,tilt=0,happy=false,cara='',ll=[-.28,0,.05],rl=[.28,0,.05],k='org'}={}){
   const T=this,h=T.G(T.rbox(1.62,1.2,1.12,.46,k),T.at(T.rbox(1.26,.76,.3,.3,'visor'),0,0,.47),
    T.at(T.cyl(.2,.2,.16,'ear'),-.86,0,0,0,0,Math.PI/2),T.at(T.cyl(.2,.2,.16,'ear'),.86,0,0,0,0,Math.PI/2),
    T.limb([0,.58,0],[0,.86,0],.035,'ear'));
-  if(happy){for(const s of[-1,1])h.add(T.at(T.G(T.limb([-.15,-.08,0],[0,.08,0],.045,'eye'),T.limb([0,.08,0],[.15,-.08,0],.045,'eye')),s*.29,.0,.63))}
+  if(cara=='sorpresa'){for(const s of[-1,1])h.add(T.at(T.rbox(.25,.36,.08,.12,'eye'),s*.29,0,.62));h.add(T.at(T.rbox(.13,.13,.07,.06,'eye'),0,-.23,.62))}
+  else if(cara=='furia'){for(const s of[-1,1])h.add(T.at(T.G(T.limb([-.16,-s*.09,0],[.16,s*.09,0],.06,'eye')),s*.3,.02,.63))}
+  else if(happy){for(const s of[-1,1])h.add(T.at(T.G(T.limb([-.15,-.08,0],[0,.08,0],.045,'eye'),T.limb([0,.08,0],[.15,-.08,0],.045,'eye')),s*.29,.0,.63))}
   else for(const s of[-1,1])h.add(T.at(T.rbox(.25,.13,.08,.06,'eye'),s*.28+look*.1,0,.62));
   const st=T.G();for(let i=0;i<4;i++){const a=i*Math.PI/4;st.add(T.limb([-Math.cos(a)*.15,-Math.sin(a)*.15,0],[Math.cos(a)*.15,Math.sin(a)*.15,0],.03,'star'))}T.at(st,0,1.03,0);h.add(st);
   T.at(h,0,1.95,0,0,look*.35,tilt);
@@ -92,6 +94,17 @@ export function scene(T,n){setSeed(100+n*31);const s=T.G(),st=T.st,p=st.pal;cons
   const b=T.robot({l:[-1.2,2.05,.35],r:[1.0,1.6,.35],happy:true,tilt:.08});T.at(b,-1.12,0,1.7,0,.2,0,.9);s.add(b);
   const P=[[-1.95,4.75,-.6,.35,.2],[-1.35,3.5,-.9,.3,-.15],[2.35,4.75,.6,-.5,-.18],[1.95,.75,1.7,-.4,.12]];P.forEach((q,i)=>s.add(T.at(T.card(.8,th(i*2+1)),q[0],q[1],q[2],0,q[3]*fl,q[4]*fl)));
   cam={p:[.2,3.0,14.6],t:[0,3.35,0],f:34}}
+ const panel=(w,h,t,k='card')=>T.rbox(w,h,.2,.09,k,t);
+ if(n==3){room(-5);const p2=panel(4.5,2.5,codeTex(st),'scr');T.at(p2,0,4.55,-.4,-.04,-.1,.03);s.add(p2);
+  const b=T.robot({l:[-1.0,.8,.4],r:[1.05,2.25,.35],happy:true,tilt:-.06});T.at(b,-.75,0,1.2,0,.18,0,.98);s.add(b);
+  for(let i=0;i<5;i++){const c=T.rbox(.62,.62,.3,.12,i<3?'org':'pc');T.at(c,-1.6+i*.8,.36,2.75,-.12,0,(i%2?-1:1)*.06);s.add(c)}
+  cam={p:[.8,2.5,14.6],t:[0,3.4,0],f:34}}
+ if(n==4){room(-5);const p2=panel(4.4,2.2,bubTex(st),'scr');T.at(p2,.1,4.7,-.2,-.02,.08,-.03);s.add(p2);s.add(T.at(T.rbox(.7,.7,.1,.05,'sheet'),.75,3.66,-.42,0,0,Math.PI/4));
+  const b=T.robot({l:[-1.15,2.15,.3],r:[1.05,1.75,.5],happy:true,tilt:.06});T.at(b,-.35,0,1.4,0,.1,0,1.08);s.add(b);
+  cam={p:[-.6,2.4,14.6],t:[0,3.4,0],f:34}}
+ if(n==5){const q=[[{l:[-1.1,2.1,.1],r:[1.1,2.1,.1],happy:true},-1.12,3.5],[{l:[-.95,.8,.5],r:[1.1,1.5,.5],look:.7},1.12,3.5],[{cara:'sorpresa',l:[-1.0,1.55,.4],r:[1.0,1.55,.4]},-1.12,.45],[{cara:'furia',l:[-.95,.7,.45],r:[.95,1.75,.75],tilt:.07},1.12,.45]];q.forEach(([o,x,y])=>s.add(T.at(T.robot(o),x,y,0,0,x<0?.15:-.15,0,.82)));
+  if(!st.outline){s.add(T.at(T.rbox(26,18,.2,.02,'wall'),0,5,-3))}for(const y of[3.38,.33])s.add(T.at(T.rbox(4.7,.22,1.6,.1,'wood'),0,y,0));
+  cam={p:[0,3.6,14.6],t:[0,3.35,0],f:34}}
  if(st.cam)Object.assign(cam,st.cam[n]||{});
  return{s,cam}}
 export function isoScene(T,n){setSeed(50+n);const s=T.G(),p=T.st.pal;const th=i=>thumbTex(i,p);const mini=(x,y,z,ry,o={},sc=.36)=>s.add(T.at(T.robot(o),x,y,z,0,ry,0,sc));
@@ -134,3 +147,6 @@ export function vox(T,sc,u,mode){sc.s.updateMatrixWorld(true);const items=[];sc.
  const K=new Kit({mat:()=>null,seg:4});const g=K.rbox(u*.98,u*.98,u*.98,u*.12,'x').geometry;const mat=new THREE.MeshStandardMaterial({roughness:.32});const im=new THREE.InstancedMesh(g,mat,L.length);const sg=new THREE.CylinderGeometry(u*.3,u*.3,u*.2,14);const im2=new THREE.InstancedMesh(sg,mat,L.length);const M=new THREE.Matrix4(),C=new THREE.Color();
  L.forEach((v,i)=>{M.makeTranslation((v.x+.5)*u,(v.y+.5)*u,(v.z+.5)*u);im.setMatrixAt(i,M);const top=!grid.has(v.x+','+(v.y+1)+','+v.z);M.makeTranslation((v.x+.5)*u,(v.y+(top?1.08:.5))*u,(v.z+.5)*u);im2.setMatrixAt(i,M);v.c?C.setRGB(v.c[0]/255,v.c[1]/255,v.c[2]/255,THREE.SRGBColorSpace):C.set(T.st.kc[v.k]||'#888');C.offsetHSL(0,0,(rnd()-.5)*.025);im.setColorAt(i,C);im2.setColorAt(i,C)});
  for(const m of[im,im2])m.castShadow=m.receiveShadow=true;const g2=new THREE.Group();g2.add(im,im2);sc.s.traverse(m=>{if(m.isMesh&&['wall','floor'].includes(m.userData.k))g2.add(m.clone())});return g2}
+
+const codeTex=st=>tex(1350,750,(c,w,h)=>{c.fillStyle='#15121A';c.fillRect(0,0,w,h);c.fillStyle='#8f86a0';c.font='600 84px Inter';c.fillText('Escribile esto',90,170);c.fillStyle='#FFF4E6';c.font='800 250px Inter';c.fillText('/verdad',76,455);c.fillStyle='#FF7A3D';c.fillRect(1035,255,26,230);c.fillStyle='#FFF4E6';c.font='600 76px Inter';c.fillText('y deja de darte la razón',90,630)});
+const bubTex=st=>tex(1320,660,(c,w,h)=>{c.fillStyle='#FFF7EC';c.fillRect(0,0,w,h);c.fillStyle='#F2672A';c.beginPath();c.arc(150,190,76,0,7);c.fill();c.fillStyle='#8b7f74';c.font='600 70px Inter';c.fillText('vos',260,175);c.fillStyle='#17141c';c.font='800 210px Inter';c.fillText('VERDAD',240,390);c.fillStyle='#F2672A';c.font='600 74px Inter';c.fillText('Responder',250,540)});
