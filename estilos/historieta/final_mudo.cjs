@@ -4,7 +4,7 @@ const [, , v, cuadros, out] = process.argv, raiz = path.resolve(__dirname, '../.
 // textos: [desde, tamaño, html]
 const TXT = {
   d2: [[0, 74, 'POV: Claude te pide<br>permiso <b>para hacer algo</b>'], [8.6, 98, 'Y le diste<br><b>“para siempre”</b>']],
-  d3: [[0, 78, 'Mi mayor infidelidad del año<br>fue <b>usar Claude</b>'], [3.55, 72, 'Gemini y ChatGPT no me<br><b>trataban como yo quería</b>'], [7.1, 84, '(En fin…<br><b>me descuidaron)</b>'], [9, 92, 'Y justo<br><b>nos encontraron</b>']],
+  d3: [[0, 78, 'Mi mayor infidelidad<br>del año fue<br><b>usar Claude</b>'], [3.55, 72, 'Gemini y ChatGPT no me<br><b>trataban como yo quería</b>'], [7.1, 84, '(En fin…<br><b>me descuidaron)</b>'], [9, 92, 'Y justo<br><b>nos encontraron</b>']],
 };
 const T = TXT[v];
 (async () => {
