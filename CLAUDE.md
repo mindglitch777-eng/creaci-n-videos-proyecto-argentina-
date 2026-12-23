@@ -54,4 +54,4 @@ Pedido del usuario: animación AGRESIVA y FUERTE, muy fluida. Mismos dos estilos
 - Hoja de control: `render.cjs iNN <carpeta> t=1,2,3`. Final: `render.cjs iNN <carpeta> <segundos> 60 4` → ffmpeg a `public/historieta/iNN.mp4` → `npx remotion render src/index.ts <id>` (`src/historieta/serie.tsx`: títulos, latigazos, subtítulos, sonido).
 
 ## Outliers sin voz (d2, 23/12/2026)
-`d2-claude-te-pide-permiso`: Cine 3D a 60 fps, sin Remotion ni voz. Escenas en `estilos/historieta/d2.js`, música sintetizada (dominio público) en `tts/musica_permiso.py`, armado con `estilos/historieta/final_d2.cjs`. La cámara apunta a y≈2.85 para dejar lugar al texto POV arriba.
+`d2-claude-te-pide-permiso` y `d3-infidelidad-con-claude` (escenas `d3.js`, música `tts/musica_infiel.py`): Cine 3D a 60 fps, sin Remotion ni voz. Escenas en `estilos/historieta/d2.js`, música sintetizada (dominio público) en `tts/musica_permiso.py`, armado con `estilos/historieta/final_mudo.cjs` (textos por video adentro). La cámara apunta a y≈2.85 para dejar lugar al texto POV arriba.
