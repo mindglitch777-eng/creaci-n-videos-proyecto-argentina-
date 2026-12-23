@@ -1,0 +1,54 @@
+{
+ "id": "i11-nunca-le-confies",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Nunca le confíes estas tres cosas a la IA. Ni a ChatGPT. Ni a Claude."
+  },
+  {
+   "id": "google",
+   "vo": "Ya pasó: miles de chats compartidos aparecieron en Google. A la vista de cualquiera."
+  },
+  {
+   "id": "uno",
+   "vo": "Uno: tus contraseñas. Pegaste la clave una vez, y quedó escrita en el historial."
+  },
+  {
+   "id": "celu",
+   "vo": "El que te agarra el celular, te agarra todo."
+  },
+  {
+   "id": "dos",
+   "vo": "Dos: la foto de tu DNI y de tu tarjeta."
+  },
+  {
+   "id": "tapa",
+   "vo": "¿Querés que te lea un papel? Tapá los números. Le alcanza igual."
+  },
+  {
+   "id": "tres",
+   "vo": "Y tres, la peor: los secretos de otros."
+  },
+  {
+   "id": "otros",
+   "vo": "El contrato de tu cliente. El estudio médico de tu vieja. Eso no es tuyo."
+  },
+  {
+   "id": "truco",
+   "vo": "¿Cómo se usa bien? Cambiá el nombre. Poné: Cliente A. La respuesta es la misma."
+  },
+  {
+   "id": "apaga",
+   "vo": "Y hoy mismo, entrá a privacidad y apagá el permiso para entrenar con tus chats."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que le cuenta todo."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá CANDADO, y te paso dónde se apaga en los dos."
+  }
+ ]
+}
