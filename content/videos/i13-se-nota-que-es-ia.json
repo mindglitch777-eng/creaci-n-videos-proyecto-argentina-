@@ -1,0 +1,54 @@
+{
+ "id": "i13-se-nota-que-es-ia",
+ "estilo": "cine3d",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Se nota que lo escribió la IA. Se nota a la legua."
+  },
+  {
+   "id": "ex",
+   "vo": "Le escribiste a tu ex: en resumen, sos fundamental en mi vida."
+  },
+  {
+   "id": "visto",
+   "vo": "Te clavó el visto."
+  },
+  {
+   "id": "gritan",
+   "vo": "Potenciar. Sin duda. Cabe destacar. Esas palabras gritan robot."
+  },
+  {
+   "id": "humano",
+   "vo": "Y pedirle que suene humano, no alcanza."
+  },
+  {
+   "id": "busca",
+   "vo": "Hacé esto. Abrí Claude, y pedile que busque en Wikipedia las señales de un texto escrito por IA."
+  },
+  {
+   "id": "lista",
+   "vo": "Te arma la lista entera: guiones largos, frases hechas, palabras de manual."
+  },
+  {
+   "id": "como",
+   "vo": "Ahora pegale tres mensajes tuyos, y decile: escribí como yo. Nada de esa lista."
+  },
+  {
+   "id": "guarda",
+   "vo": "Guardalo en tus preferencias. Queda para siempre."
+  },
+  {
+   "id": "nuevo",
+   "vo": "Mensaje nuevo: te extraño. ¿Unos mates? Contestó en dos segundos."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que te escribe todo con ChatGPT."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá HUMANO, y te paso el texto para pegar."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "i12-perfil-que-no-vende",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Así se ve el perfil de un negocio que no vende. Claude, arreglalo."
+  },
+  {
+   "id": "foto",
+   "vo": "La foto: tu logo, bien simple. Se tiene que entender en chiquito."
+  },
+  {
+   "id": "usuario",
+   "vo": "El usuario: corto. Sin números. Sin guiones bajos."
+  },
+  {
+   "id": "nombre",
+   "vo": "En el nombre, lo que la gente busca. Luna Store no lo busca nadie. Zapatillas en Rosario, sí."
+  },
+  {
+   "id": "bio",
+   "vo": "La biografía: cuatro renglones. Qué vendés. Por qué a vos. Una prueba. Y qué tienen que tocar."
+  },
+  {
+   "id": "link",
+   "vo": "Un link. Uno solo."
+  },
+  {
+   "id": "dest",
+   "vo": "Destacadas: cinco, y chau. Productos, precios, envíos, reseñas y cómo comprar."
+  },
+  {
+   "id": "antes",
+   "vo": "Mismo negocio. Mismas zapatillas. Ahora se entiende."
+  },
+  {
+   "id": "truco",
+   "vo": "¿Y el tuyo? Mandale una captura a Claude y pedile: arreglame esto."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que vende, y no le escribe nadie."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá PERFIL, y te paso el pedido para copiar."
+  }
+ ]
+}
