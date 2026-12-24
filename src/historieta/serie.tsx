@@ -41,7 +41,7 @@ export const SerieI: React.FC<PropsI> = ({v, cine, timeline: tl, meta}) => {
       {titulos.map((q) => { if (t < q.t0 || t >= q.t1) return null; const a = q.t0 === 0 ? {k: 1, s: 1 + 0.1 * Math.exp(-t * 14), x: 0} : estampa(t, q.t0), b = q.b0 ? estampa(t, q.b0) : a, sal = cl((q.t1 - t) / 0.08);
         const fila = (e: typeof a, txt: string, size: number, color: string) => <div style={{fontSize: size, color, transform: `translateX(${e.x}px) scale(${e.s})`, opacity: e.k > 0 ? Math.min(1, e.k * 1.6) : 0}}>{txt}</div>;
         return <div key={q.t0} style={{position: 'absolute', left: 0, right: 0, top: cine ? 150 : 110, textAlign: 'center', whiteSpace: 'nowrap', fontFamily: cine ? 'Archivo Black' : 'Bangers', lineHeight: cine ? 1.08 : 0.98, letterSpacing: cine ? -3 : 0, transform: `translateY(${(1 - sal) * -420}px) rotate(${cine ? 0 : -4}deg) scale(${1 + (t - q.t0) * 0.008})`, ...(cine ? {textShadow: '0 8px 34px rgba(0,0,0,.75)'} : borde(28))}}>
-          {fila(a, q.a, q.sa ?? (cine ? auto(q.a) : 165), cine ? '#FFF4E6' : '#fff')}{q.b && fila(b, q.b, q.sb ?? (cine ? auto(q.b) : 165), q.color ?? (cine ? '#FF7A3D' : '#FFC83D'))}
+          {fila(a, q.a, cine ? Math.min(q.sa ?? 165, auto(q.a)) : q.sa ?? 165, cine ? '#FFF4E6' : '#fff')}{q.b && fila(b, q.b, cine ? Math.min(q.sb ?? 165, auto(q.b)) : q.sb ?? 165, q.color ?? (cine ? '#FF7A3D' : '#FFC83D'))}
         </div>; })}
       <Subs palabras={tl.palabras} clave={clave} t={t} />
       <PistaSfx lista={L} />
