@@ -49,8 +49,9 @@ Reemplazan a CINE, stick y PS2 como estándar. Guía: `marca/ESTILO.md`. Histori
 ## Serie Instagram i01–i10 (22/12/2026): el molde más nuevo para reels
 Pedido del usuario: animación AGRESIVA y FUERTE, muy fluida. Mismos dos estilos de marca, a **60 fps**.
 - Cada video es UN archivo `estilos/historieta/iNN.js`: lista de escenas `[inicio, {a, b, tb: títulos, h: golpes, o: onomatopeyas, s: sonidos}, (t, u, k) => ({o, cam, luz|bg})]`, sincronizada por palabra con `w('palabra', 'tramo')`. Piezas y cámara en `serie.js` (logos en `logos.js`, foto de familia dibujada en `foto.js`).
-- Historieta: i01, i03, i04, i05, i10, i11, i12, i14, i16 (outliers, 23/12). Cine 3D: i02, i06, i07, i08, i09, i13, i15 (cada escena tiene su color de pared con `fondo`).
+- Historieta: i01, i03, i04, i05, i10, i11, i12, i14, i16 (outliers, 23/12). Cine 3D: i02, i06, i07, i08, i09, i13, i15, i17 (cada escena tiene su color de pared con `fondo`).
 - Tiempos por palabra: `GEMINI_API_KEY=... python3 tts/alinear_trozos.py <id>` (corta la voz en las pausas; pedirle los segundos directo a Gemini adelanta hasta medio segundo).
+- i17 intercala en el relato frases habladas y cantadas por Chimera (sintetizador MIT, `chimera render spanish|notes|beatbox`): `python3 tts/voz_i17.py` rearma voz y tiempos.
 - `cae(t, a)` se clava justo en el momento `a`; el golpe (`h`) lleva ese mismo momento. Zona visible: x ±2.3 en z=0 (±1.5 cerca de cámara), y 0–5.
 - Hoja de control: `render.cjs iNN <carpeta> t=1,2,3`. Final: `render.cjs iNN <carpeta> <segundos> 60 4` → ffmpeg a `public/historieta/iNN.mp4` → `npx remotion render src/index.ts <id>` (`src/historieta/serie.tsx`: títulos, latigazos, subtítulos, sonido).
 

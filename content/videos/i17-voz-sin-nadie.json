@@ -1,0 +1,46 @@
+{
+ "id": "i17-voz-sin-nadie",
+ "estilo": "cine3d",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Esta voz no la grabó nadie. Y no es una inteligencia artificial."
+  },
+  {
+   "id": "abre",
+   "vo": "Claude, abrile la cabeza."
+  },
+  {
+   "id": "adentro",
+   "vo": "Adentro hay una garganta hecha con código. Pulmones. Cuerdas vocales. Lengua. Y labios."
+  },
+  {
+   "id": "mueve",
+   "vo": "Movés la lengua, y cambia el sonido."
+  },
+  {
+   "id": "acento",
+   "vo": "Y habla como nosotros."
+  },
+  {
+   "id": "canta",
+   "vo": "¿Y si canta? Escuchá."
+  },
+  {
+   "id": "letra",
+   "vo": "La letra se la pedís a Claude. La pegás, y la canta."
+  },
+  {
+   "id": "gratis",
+   "vo": "Es gratis. Se abre en el navegador."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que desafina hasta en la ducha."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá GARGANTA, y te paso el link."
+  }
+ ]
+}
