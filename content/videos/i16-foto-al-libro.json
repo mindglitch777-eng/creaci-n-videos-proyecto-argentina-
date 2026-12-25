@@ -1,0 +1,46 @@
+{
+ "id": "i16-foto-al-libro",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Sacale una foto a un libro, y escribile a Claude una sola palabra."
+  },
+  {
+   "id": "resumen",
+   "vo": "Resumen: las ideas clave, en una sola pantalla."
+  },
+  {
+   "id": "ejemplos",
+   "vo": "Ejemplos: cada idea, aplicada a tu vida."
+  },
+  {
+   "id": "mapa",
+   "vo": "Mapa: el capítulo entero, dibujado."
+  },
+  {
+   "id": "examen",
+   "vo": "Examen: te toma lección, y te corrige."
+  },
+  {
+   "id": "pelea",
+   "vo": "Y mi favorita. Peleame: te discute el libro, idea por idea."
+  },
+  {
+   "id": "truco",
+   "vo": "¿El truco? Primero guardale qué significa cada palabra. Una vez sola."
+  },
+  {
+   "id": "indice",
+   "vo": "Y sacale foto al índice: te dice qué capítulo leer primero."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que compra libros, y no los termina."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá LIBRO, y te paso las palabras."
+  }
+ ]
+}

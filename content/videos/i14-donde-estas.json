@@ -1,0 +1,46 @@
+{
+ "id": "i14-donde-estas",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Oye Siri, ¿dónde estás? Y tu iPhone grita, aunque esté en silencio."
+  },
+  {
+   "id": "sofa",
+   "vo": "Abajo del sillón. Adentro de la heladera. Donde sea."
+  },
+  {
+   "id": "idea",
+   "vo": "Claude te lo explica en un minuto. Mirá."
+  },
+  {
+   "id": "uno",
+   "vo": "Uno: abrí Atajos, y creá uno nuevo."
+  },
+  {
+   "id": "dos",
+   "vo": "Dos: agregá Ajustar volumen. Cambialo a tono de llamada, y subilo al cien."
+  },
+  {
+   "id": "tres",
+   "vo": "Tres: agregá Iniciar temporizador, en un segundo."
+  },
+  {
+   "id": "cuatro",
+   "vo": "Cuatro: ponele de nombre: Dónde estás."
+  },
+  {
+   "id": "listo",
+   "vo": "Listo. Gritás desde la cocina, y suena la alarma."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que pierde el celular todos los días."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá SILLÓN, y te paso los pasos. También para Android."
+  }
+ ]
+}

@@ -49,4 +49,4 @@ export const SerieI: React.FC<PropsI> = ({v, cine, timeline: tl, meta}) => {
     </AbsoluteFill>
   );
 };
-export const SERIE_I = [['i01', 'chatgpt-para-todo'], ['i02', 'wifi'], ['i03', 'te-miente'], ['i04', 'conectores'], ['i05', 'mato-a-excel'], ['i06', 'foto-familia'], ['i07', 'instagram-sabe'], ['i08', 'letra-chica'], ['i09', 'cinco-empleados'], ['i10', 'arrancaste-mal'], ['i11', 'nunca-le-confies'], ['i12', 'perfil-que-no-vende'], ['i13', 'se-nota-que-es-ia']].map(([v, n]) => ({v, id: `${v}-${n}`, cine: ['i02', 'i06', 'i07', 'i08', 'i09', 'i13'].includes(v)}));
+export const SERIE_I = [['i01', 'chatgpt-para-todo'], ['i02', 'wifi'], ['i03', 'te-miente'], ['i04', 'conectores'], ['i05', 'mato-a-excel'], ['i06', 'foto-familia'], ['i07', 'instagram-sabe'], ['i08', 'letra-chica'], ['i09', 'cinco-empleados'], ['i10', 'arrancaste-mal'], ['i11', 'nunca-le-confies'], ['i12', 'perfil-que-no-vende'], ['i13', 'se-nota-que-es-ia'], ['i14', 'donde-estas'], ['i15', 'llamadas-spam'], ['i16', 'foto-al-libro']].map(([v, n]) => ({v, id: `${v}-${n}`, cine: ['i02', 'i06', 'i07', 'i08', 'i09', 'i13', 'i15'].includes(v)}));

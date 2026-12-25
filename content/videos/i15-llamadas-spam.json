@@ -1,0 +1,50 @@
+{
+ "id": "i15-llamadas-spam",
+ "estilo": "cine3d",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "¿Quién le dio tu número a toda esta gente? Claude, sacame de ahí."
+  },
+  {
+   "id": "dia",
+   "vo": "Te llaman a las ocho. Te llaman comiendo. Te llaman en el baño."
+  },
+  {
+   "id": "venden",
+   "vo": "Tu número está en listas. Y esas listas se venden."
+  },
+  {
+   "id": "ley",
+   "vo": "Pero hay una ley. Si pedís que te borren, tienen cinco días hábiles."
+  },
+  {
+   "id": "pedido",
+   "vo": "Decile a Claude: escribime el pedido para que borren mis datos."
+  },
+  {
+   "id": "envia",
+   "vo": "Ponés el nombre de la empresa, y lo mandás."
+  },
+  {
+   "id": "registro",
+   "vo": "Segundo: anotate en el registro No Llame. Es gratis, con tu DNI."
+  },
+  {
+   "id": "treinta",
+   "vo": "En treinta días, no te pueden llamar para venderte."
+  },
+  {
+   "id": "siguen",
+   "vo": "¿Siguen llamando? Los denunciás ahí mismo."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que ya no atiende a nadie."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá BASTA, y te paso el pedido y el link."
+  }
+ ]
+}
