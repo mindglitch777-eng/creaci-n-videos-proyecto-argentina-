@@ -41,7 +41,7 @@ def main():
         x *= fuerza(relato) / fuerza(x)
         if tramo == 'canto':  # el ritmo también lo hace Chimera con la boca
             r = leer(DIR / 'chimera/ritmo.wav')[: len(x)]
-            x[: len(r)] += r * (0.8 * np.abs(x).max() / np.abs(r).max()) * 0.32
+            x[: len(r)] += r * (0.8 * np.abs(x).max() / np.abs(r).max()) * 0.1
         n = min(480, len(x) // 4)
         x[-n:] *= np.linspace(1, 0, n)
         T = [t + (s - a) / vel for _, s in ps] + [t + len(x) / SR]
