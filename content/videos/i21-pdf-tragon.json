@@ -1,0 +1,42 @@
+{
+ "id": "i21-pdf-tragon",
+ "estilo": "cine3d",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Este PDF se está comiendo tu Claude. Veinte páginas, hasta noventa mil tokens."
+  },
+  {
+   "id": "dos",
+   "vo": "¿Por qué? Porque lo lee dos veces. Primero el texto. Y después, una foto de cada página."
+  },
+  {
+   "id": "arrastra",
+   "vo": "Y lo arrastra en cada mensaje."
+  },
+  {
+   "id": "texto",
+   "vo": "¿Es puro texto? Sacale las fotos. Microsoft tiene un programa gratis que lo convierte: MarkItDown."
+  },
+  {
+   "id": "mitad",
+   "vo": "Puede pesar hasta la mitad."
+  },
+  {
+   "id": "ojo",
+   "vo": "Ojo: si tiene gráficos, o está escaneado, dejalo en PDF."
+  },
+  {
+   "id": "celu",
+   "vo": "¿Estás con el celu? Mandale solo las páginas que te sirven."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que le tira el apunte entero."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá TEXTO, y te paso los pasos."
+  }
+ ]
+}
