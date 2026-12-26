@@ -58,3 +58,12 @@ Pedido del usuario: animación AGRESIVA y FUERTE, muy fluida. Mismos dos estilos
 
 ## Outliers sin voz (d2, 23/12/2026)
 `d2-claude-te-pide-permiso` y `d3-infidelidad-con-claude` (escenas `d3.js`, música `tts/musica_infiel.py`): Cine 3D a 60 fps, sin Remotion ni voz. Escenas en `estilos/historieta/d2.js`, música sintetizada (dominio público) en `tts/musica_permiso.py`, armado con `estilos/historieta/final_mudo.cjs` (textos por video adentro). La cámara apunta a y≈2.85 para dejar lugar al texto POV arriba.
+
+## Serie J, ciudad gigante (26/12/2026): el molde vigente para reels nuevos
+Pedido del usuario: "me mostrás el mismo ángulo siempre", quiere cosas mucho más locas y cámara que se mueva. Se acabó el cuarto con pared y Claude parado al lado de un objeto.
+- Referencia: `estilos/historieta/j01.js` (24 planos en 34 s) sobre `ciudad.js` (ciudad, titán, derrumbes, humo, cámara). Look Historieta, 60 fps.
+- **Cada plano tiene otra cámara y otra acción**: a ras del piso, helicóptero, montada en el puño, dron entre las piernas, cenital que gira, abajo de la suela, adentro de la heladera, tiempo congelado. No repetir dos encuadres parecidos seguidos ni en el video siguiente. El mundo también cambia de un video a otro (la ciudad es de j01).
+- La cámara la maneja el plano entero: `vuelo(k, [[momento, posición, mira, fov, giro], …])` u `orbita(…)`. Lente ancha (60 a 90) cerca del piso para que algo se vea enorme.
+- `motor.js` suma por escena: `cielo` (dirección del sol, degradé con `bg`), `niebla` [desde, hasta], `sombra` [x, y, z, radio], `vel` (líneas de velocidad), `tinte` (flash y clima). El humo cerca de la cámara tapa todo: ponerlo atrás de la acción.
+- Cortes secos (`limpio`); el barrido queda solo en los planos con `lat: 1`. Carteles grandes: `tarj` de `ciudad.js`.
+- Música: `python3 tts/musica_gigante.py j01` (después de `render.cjs`, lee los golpes) y `tts/mezcla_serie.py` la suma sola.

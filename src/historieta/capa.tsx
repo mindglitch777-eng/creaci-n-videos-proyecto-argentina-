@@ -10,7 +10,7 @@ const TINTA = '#120d1a';
 const pop = (t: number, a: number, d = 0.2) => { const k = Math.min(1, Math.max(0, (t - a) / d)); return k <= 0 ? 0 : 1 + 2.9 * (k - 1) ** 3 + 1.9 * (k - 1) ** 2; };
 const borde = (w: number): React.CSSProperties => ({paintOrder: 'stroke', WebkitTextStroke: `${w}px ${TINTA}`});
 
-export type Titulo = {t0: number; t1: number; a: string; b?: string; color?: string; sa?: number; sb?: number; b0?: number};
+export type Titulo = {t0: number; t1: number; a: string; b?: string; color?: string; sa?: number; sb?: number; b0?: number; y?: number; giro?: number};
 export type Ono = {t: number; txt: string; x: number; y: number; giro?: number; size?: number; color?: string};
 
 export const Subs: React.FC<{palabras: Palabra[]; clave: string[]; t: number}> = ({palabras, clave, t}) => {

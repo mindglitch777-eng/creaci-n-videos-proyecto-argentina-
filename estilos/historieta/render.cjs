@@ -10,7 +10,7 @@ srv.listen(0, async () => {
     const b = await chromium.launch({args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']}); const p = await b.newPage();
     p.on('pageerror', (e) => console.log('ERR', e.message)); p.on('console', (m) => m.type() === 'error' && console.log(m.text().slice(0, 400)));
     await p.goto(`http://127.0.0.1:${srv.address().port}/estilos/historieta/index.html?v=${video}`); await p.waitForFunction('window.ok', null, {timeout: 60000});
-    if (video[0] === 'i') fs.writeFileSync(path.join(raiz, 'public/historieta', video + '.json'), JSON.stringify(await p.evaluate('window.META')));
+    if (/^[ij]/.test(video)) fs.writeFileSync(path.join(raiz, 'public/historieta', video + '.json'), JSON.stringify(await p.evaluate('window.META')));
     for (let i; (i = sig++) < T.length;) { const f = path.join(out, String(i).padStart(5, '0') + '.jpg'); if (!dur.startsWith('t=') && fs.existsSync(f)) continue; const d = await p.evaluate((t) => window.cuadro(t), T[i]); fs.writeFileSync(f, Buffer.from(d.split(',')[1], 'base64')); if (i % 100 === 0) console.log(i, ((Date.now() - t0) / 1000).toFixed(0) + 's'); }
     await b.close();
   })); console.log('listo', T.length, ((Date.now() - t0) / 1000).toFixed(1) + 's'); srv.close(); });

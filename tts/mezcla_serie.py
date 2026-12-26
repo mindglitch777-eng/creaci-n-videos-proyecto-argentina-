@@ -37,7 +37,7 @@ def main():
     voz[: len(v)] = v
     activa = np.sqrt(suave(voz**2, 50))
     voz *= 0.17 / np.sqrt((voz[activa > 0.02] ** 2).mean())
-    lista = [(0, 'flash', 0.6), (0, 'sub', 0.9)] + [(c - 0.13, 'whoosh', 0.45) for c in meta['cortes'][1:]] + [(g, 'sub', 0.45) for g in meta['golpes']] + [(x['t'], x['s'], x.get('v') or 0.5) for x in meta['sfx']]
+    lista = [(0, 'flash', 0.6), (0, 'sub', 0.9)] + [(c - 0.13, 'whoosh', 0.25 if meta.get('limpio') else 0.45) for c in meta['cortes'][1:]] + [(g, 'sub', 0.45) for g in meta['golpes']] + [(x['t'], x['s'], x.get('v') or 0.5) for x in meta['sfx']]
     fx, banco = np.zeros(largo, np.float32), {}
     for t, s, vol in lista:
         if s not in banco:
@@ -48,6 +48,10 @@ def main():
     # con voz los efectos bajan a la mitad; en los silencios respiran
     agacha = 1 - 0.5 * np.clip(suave((activa > 0.02).astype(np.float32), 120), 0, 1)
     mezcla = voz + fx * agacha * 0.52
+    pista = RAIZ / 'public/historieta' / f'{ident.split("-")[0]}-musica.wav'
+    if pista.exists():  # música de fondo, por debajo de la voz
+        m = leer(pista)[:largo]
+        mezcla[: len(m)] += m * (0.35 + 0.65 * agacha[: len(m)] ** 2)
     mezcla = np.tanh(mezcla * 1.65) * 0.89
     tmp = Path(salida).with_suffix('.wav')
     with wave.open(str(tmp), 'wb') as f:

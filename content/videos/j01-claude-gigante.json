@@ -1,0 +1,16 @@
+{
+ "id": "j01-claude-gigante",
+ "estilo": "historieta",
+ "tramos": [
+  {"id": "gancho", "vo": "Claude acaba de destruir cinco aplicaciones de tu celular."},
+  {"id": "ultima", "vo": "Y la última la abrís todos los días."},
+  {"id": "uno", "vo": "Uno: PowerPoint. Le tirás tus apuntes, y te escupe la presentación armada."},
+  {"id": "dos", "vo": "Dos: Duolingo. Le hablás en inglés, te contesta en voz alta, y te corrige."},
+  {"id": "tres", "vo": "Tres: el traductor. Foto al menú en chino, y te dice qué pedir."},
+  {"id": "cuatro", "vo": "Cuatro: la app de la dieta. Le mostrás la heladera, y te arma la semana."},
+  {"id": "cinco", "vo": "Y cinco: Google. Diez links, cuatro anuncios. Claude los lee por vos, y te trae la respuesta."},
+  {"id": "ojo", "vo": "Con las fuentes, para que lo controles."},
+  {"id": "manda", "vo": "Mandáselo al que tiene el celular sin espacio."},
+  {"id": "cta", "vo": "Comentá GIGANTE, y te paso los cinco pedidos."}
+ ]
+}

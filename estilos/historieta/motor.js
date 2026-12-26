@@ -4,7 +4,7 @@ import * as THREE from 'three';
 import {Kit, tex} from '/marca/fuente/lib3d.js';
 export {THREE, tex};
 export const W = 1215, H = 2160;
-export const KC = {org: '#F2672A', visor: '#15121A', eye: '#FFC46B', ear: '#B9481A', hand: '#F6E7D3', green: '#3DD68C', star: '#FFE0BC', pc: '#E8D9AE', pcs: '#12161C', dark: '#2A2830', key: '#EFE6D0', cy: '#38B6C9', red: '#E2342A', phone: '#26222e', scr: '#FBF6EE', card: '#F4E9DA', wood: '#8A5432', sheet: '#E9DFD0', pillow: '#FFF6E8', skin: '#E0A27C', hair: '#2B1C18', blanket: '#38B6C9', gold: '#FFC83D', violet: '#7C5CE0', wall: '#7C5CE0', floor: '#4b34a0', off: '#8d8399', white: '#FFF7EC'};
+export const KC = {org: '#F2672A', visor: '#15121A', eye: '#FFC46B', ear: '#B9481A', hand: '#F6E7D3', green: '#3DD68C', star: '#FFE0BC', pc: '#E8D9AE', pcs: '#12161C', dark: '#2A2830', key: '#EFE6D0', cy: '#38B6C9', red: '#E2342A', phone: '#26222e', scr: '#FBF6EE', card: '#F4E9DA', wood: '#8A5432', sheet: '#E9DFD0', pillow: '#FFF6E8', skin: '#E0A27C', hair: '#2B1C18', blanket: '#38B6C9', gold: '#FFC83D', violet: '#7C5CE0', wall: '#7C5CE0', floor: '#4b34a0', off: '#8d8399', white: '#FFF7EC', lima: '#58CC02', azul: '#4285F4', cemento: '#C9BFB0', asfalto: '#4A4458', vereda: '#8E86A0', humo: '#FFF3E0', tierra: '#D9A273', noche: '#241E3A'};
 const KINDS = Object.keys(KC), FLAT = ['scr', 'card', 'pcs'], GLOW = ['eye', 'star', 'green'];
 const lambert = {};
 export const ST = {seg: 14, pal: null, mat: (k, t) => new THREE.MeshLambertMaterial({color: t ? '#fff' : KC[k] || '#f0f', map: t || null})};
@@ -37,7 +37,7 @@ function init() {
   R = new THREE.WebGLRenderer({antialias: false, preserveDrawingBuffer: true}); R.setPixelRatio(1); R.setSize(W, H, false);
   R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFShadowMap; R.toneMapping = THREE.NoToneMapping; R.outputColorSpace = THREE.LinearSRGBColorSpace; R.setClearColor(0, 0);
   const rt = (o = {}) => new THREE.WebGLRenderTarget(W, H, {minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter, ...o});
-  rtC = rt({type: THREE.HalfFloatType}); rtI = rt(); rtE = rt({depthBuffer: false}); rtH = rt({depthBuffer: false}); rtV = rt({depthBuffer: false});
+  rtC = rt({type: THREE.HalfFloatType}); rtI = rt({depthTexture: new THREE.DepthTexture(W, H, THREE.UnsignedIntType)}); rtE = rt({depthBuffer: false}); rtH = rt({depthBuffer: false}); rtV = rt({depthBuffer: false});
   qs = new THREE.Scene(); qc = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1); quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2)); quad.frustumCulled = false; qs.add(quad);
   const kEye = (KINDS.indexOf('eye') + 1).toFixed(1);
   mE = fsq(`uniform sampler2D I;float e(vec4 a,vec4 b){if(abs(a.x-b.x)>.002)return 1.;if(a.x<.002)return 0.;if(abs(a.y-b.y)>.03)return 1.;vec2 d=abs(a.zw-b.zw);return d.x+d.y>.26?.5:0.;}
@@ -46,28 +46,39 @@ function init() {
   mH = fsq(dil('vec2(P.x,0.)'), {I: u(rtE.texture)}); mV = fsq(dil('vec2(0.,P.y)'), {I: u(rtH.texture)});
   const cols = [new THREE.Vector3(), ...KINDS.map((k) => { const c = parseInt(KC[k].slice(1), 16); return new THREE.Vector3((c >> 16) / 255, ((c >> 8) & 255) / 255, (c & 255) / 255); })];
   const tipo = [0, ...KINDS.map((k) => (k === 'wall' ? 3 : k === 'floor' ? 4 : FLAT.includes(k) ? 1 : GLOW.includes(k) ? 2 : 0))];
-  mF = fsq(`uniform sampler2D C,I,K;uniform vec3 B[${cols.length}];uniform float T[${cols.length}];uniform vec3 c1,c2;uniform vec2 foco;uniform float giro,liso;
+  mF = fsq(`uniform sampler2D C,I,K;uniform vec3 B[${cols.length}];uniform float T[${cols.length}];uniform vec3 c1,c2;uniform vec2 foco,sol;uniform float giro,liso,cielo,hor,vel,sem;uniform vec4 nie;uniform vec3 cn,tinte;uniform sampler2D D;
+   float h1(float x){return fract(sin(x*91.7+sem)*43758.5);}
    vec3 s(vec3 c){return mix(c*12.92,1.055*pow(max(c,0.),vec3(1./2.4))-.055,step(.0031308,c));}
    float dt(vec2 p,float n){vec2 q=mod(vec2(p.x+p.y,p.x-p.y),n)-n*.5;return dot(q,q);}
    void main(){vec2 p=vec2(u.x*${W}.,(1.-u.y)*${H}.);int k=int(texture2D(I,u).x*255.+.5);vec3 c=s(texture2D(C,u).rgb),q;float ty=T[k];
-    if(k==0||ty>2.5){vec2 d=p-foco;float a=atan(d.y,d.x)+giro,r=length(d);q=mix(c1,c2,liso>.5?0.:step(1.,mod(floor(a/6.2831853*44.+88.),2.)));if(dt(p,22.)<(liso>.5?26.:max(0.,(r/${H}.-.25)*110.)))q*=.82;if(ty>3.5)q*=c.b<.42?.38:.6;}
+    if(k==0&&cielo>.5){float g=clamp((u.y-hor)/(1.-hor),0.,1.);q=mix(c2,c1,g);vec2 d=p-sol;float a=atan(d.y,d.x)+giro,r=length(d);
+      if(mod(floor(a/6.2831853*36.+72.),2.)<1.)q=mix(q,min(c2*1.18,vec3(1.)),.55*exp(-r/900.));if(r<150.)q=vec3(1.,.96,.82);else if(r<162.)q=vec3(.071,.051,.102);
+      if(dt(p,20.)<g*g*62.)q*=.84;}
+    else if(k==0||ty>2.5){vec2 d=p-foco;float a=atan(d.y,d.x)+giro,r=length(d);q=mix(c1,c2,liso>.5?0.:step(1.,mod(floor(a/6.2831853*44.+88.),2.)));if(dt(p,22.)<(liso>.5?26.:max(0.,(r/${H}.-.25)*110.)))q*=.82;if(ty>3.5)q*=c.b<.42?.38:.6;}
     else if(ty==1.)q=c;
     else{vec3 b=B[k];float v=max(c.r,max(c.g,c.b))/max(b.r,max(b.g,b.b));float z=ty==2.?1.:v>1.05?1.12:v>.72?.98:v>.5?(dt(p,14.)<30.?.62:.98):.58;q=min(b*z,1.);}
-    vec2 k2=texture2D(K,u).xy;q=mix(q,vec3(.071,.051,.102),max(k2.x,k2.y));gl_FragColor=vec4(q,1.);}`,
-  {C: u(rtC.texture), I: u(rtI.texture), K: u(rtV.texture), B: u(cols), T: u(tipo), c1: u(new THREE.Color()), c2: u(new THREE.Color()), foco: u(new THREE.Vector2()), giro: u(0), liso: u(0)});
+    vec2 k2=texture2D(K,u).xy;float fz=0.;if(nie.y>0.&&k>0){float z=texture2D(D,u).x*2.-1.;float L=2.*nie.z*nie.w/(nie.w+nie.z-z*(nie.w-nie.z));fz=clamp((L-nie.x)/(nie.y-nie.x),0.,1.);fz*=fz;}
+    if(nie.y>0.&&k==0){float z=texture2D(D,u-vec2(0.,P.y*7.)).x*2.-1.;float L=2.*nie.z*nie.w/(nie.w+nie.z-z*(nie.w-nie.z));if(L>nie.y&&L<nie.w*.99)k2=vec2(0.);}
+    q=mix(q,vec3(.071,.051,.102),max(k2.x,k2.y));q=mix(q,cn,fz);q*=tinte;
+    if(vel>0.){vec2 d=p-foco;float a=atan(d.y,d.x)/6.2831853+.5,r=length(d)/1240.;float i=floor(a*150.),w=h1(i),f=abs(fract(a*150.)-.5);float s=1.-vel*(.35+.4*h1(i+7.));if(w>.52&&r>s&&f<(r-s)*.9*w)q=w>.8?vec3(.071,.051,.102):vec3(1.,.97,.9);}
+    gl_FragColor=vec4(q,1.);}`,
+  {C: u(rtC.texture), I: u(rtI.texture), K: u(rtV.texture), B: u(cols), T: u(tipo), c1: u(new THREE.Color()), c2: u(new THREE.Color()), foco: u(new THREE.Vector2()), giro: u(0), liso: u(0), D: u(rtI.depthTexture), sol: u(new THREE.Vector2(-9e3, 0)), cielo: u(0), hor: u(0.4), vel: u(0), sem: u(0), nie: u(new THREE.Vector4()), cn: u(new THREE.Color()), tinte: u(new THREE.Vector3(1, 1, 1))});
   document.body.appendChild(R.domElement);
 }
 const srgb = (h) => { const c = parseInt(h.slice(1), 16); return [(c >> 16) / 255, ((c >> 8) & 255) / 255, (c & 255) / 255]; };
 const pasa = (m, t) => { quad.material = m; R.setRenderTarget(t); R.render(qs, qc); };
-export function dibujar({s, cam, bg, foco = [0.5, 0.5], giro = 0, liso = 0}) {
+export function dibujar({s, cam, bg, foco = [0.5, 0.5], giro = 0, liso = 0, cielo = null, niebla = null, tinte = [1, 1, 1], vel = 0, sombra = null, lejos = 100, cerca = 0.1}) {
   if (!R) init();
   S = new THREE.Scene(); S.add(s); S.add(new THREE.HemisphereLight('#fff', '#fff', 1.5));
   const l = new THREE.DirectionalLight('#fff', 2.6); l.position.set(-7, 11, 9); l.castShadow = true; l.shadow.mapSize.set(1536, 1536); l.shadow.bias = -0.0006; l.shadow.normalBias = 0.03; Object.assign(l.shadow.camera, {left: -8, right: 8, top: 10, bottom: -6, near: 0.5, far: 60}); S.add(l);
-  const c = new THREE.PerspectiveCamera(cam.f, W / H, 0.1, 100); c.position.set(...cam.p); c.lookAt(...cam.t); if (cam.roll) c.rotateZ(cam.roll);
+  if (sombra) { const [x, y, z, r] = sombra; l.position.set(x - 42, y + 66, z + 54); l.target.position.set(x, y, z); S.add(l.target); l.shadow.mapSize.set(2048, 2048); l.shadow.normalBias = 0.02 * r / 8; Object.assign(l.shadow.camera, {left: -r, right: r, top: r, bottom: -r, near: 1, far: 260}); }
+  const c = new THREE.PerspectiveCamera(cam.f, W / H, cerca, lejos); c.position.set(...cam.p); c.lookAt(...cam.t); if (cam.roll) c.rotateZ(cam.roll);
   R.shadowMap.needsUpdate = true; R.setRenderTarget(rtC); R.clear(); R.render(S, c);
   const L = []; let i = 0; s.traverse((m) => { if (m.isMesh) { L.push([m, m.material]); m.material = idMat(m.userData.k, i++ % 251); } });
   R.shadowMap.autoUpdate = false; R.setRenderTarget(rtI); R.clear(); R.render(S, c); R.shadowMap.autoUpdate = true; L.forEach(([m, q]) => { m.material = q; }); l.shadow.dispose();
   pasa(mE, rtE); pasa(mH, rtH); pasa(mV, rtV);
   const U = mF.uniforms; U.c1.value.setRGB(...srgb(bg[0]), THREE.LinearSRGBColorSpace); U.c2.value.setRGB(...srgb(bg[1]), THREE.LinearSRGBColorSpace); U.foco.value.set(foco[0] * W, foco[1] * H); U.giro.value = giro; U.liso.value = liso;
+  U.cielo.value = cielo ? 1 : 0; U.vel.value = vel; U.sem.value = Math.floor(giro * 60) % 97; U.tinte.value.set(...tinte); U.nie.value.set(niebla ? niebla[0] : 0, niebla ? niebla[1] : 0, cerca, lejos); if (niebla) U.cn.value.setRGB(...srgb(niebla[2] || bg[1]), THREE.LinearSRGBColorSpace);
+  if (cielo) { c.updateMatrixWorld(); const q = (v) => new THREE.Vector3(...v).normalize().multiplyScalar(lejos * 0.9).add(c.position), d = q(cielo), del = d.clone().sub(c.position).dot(c.getWorldDirection(new THREE.Vector3())) > 0; d.project(c); U.sol.value.set(del ? (d.x * 0.5 + 0.5) * W : -9e3, (0.5 - d.y * 0.5) * H); const dir = c.getWorldDirection(new THREE.Vector3()); U.hor.value = Math.max(-1.5, Math.min(0.9, 0.5 - Math.tan(Math.asin(dir.y)) / (2 * Math.tan(cam.f * Math.PI / 360)))); }
   pasa(mF, null); return R.domElement;
 }
