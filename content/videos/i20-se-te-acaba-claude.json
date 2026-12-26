@@ -1,0 +1,42 @@
+{
+ "id": "i20-se-te-acaba-claude",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "¿Se te acaba Claude a mitad del día? No es por lo que le pedís. Es por lo que arrastra."
+  },
+  {
+   "id": "relee",
+   "vo": "Con cada mensaje, vuelve a leer la charla entera. Desde el hola."
+  },
+  {
+   "id": "pesa",
+   "vo": "Le escribís un renglón, y carga con todo el día."
+  },
+  {
+   "id": "uno",
+   "vo": "Uno: un tema, un chat. ¿Cambiaste de tema? Chat nuevo."
+  },
+  {
+   "id": "dos",
+   "vo": "Dos: antes de cortar, pedile un resumen. Mañana arrancás desde ahí."
+  },
+  {
+   "id": "tres",
+   "vo": "Tres: elegí el modelo al empezar. Si lo cambiás en el medio, relee todo."
+  },
+  {
+   "id": "cuatro",
+   "vo": "Y cuatro: juntá las preguntas. Tres en un mensaje, no una por una."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que usa el mismo chat desde marzo."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá LÍMITE, y te paso el resumen para copiar."
+  }
+ ]
+}
