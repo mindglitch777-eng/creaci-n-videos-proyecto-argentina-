@@ -31,6 +31,8 @@ export const armar = (E, fin, clave) => {
   };
   return {CORTES: ini, META, escena};
 };
+// títulos de Historieta (Bangers) con el tamaño justo para que entren en pantalla
+export const tit = (a, b, tb) => ({a, b, tb, sa: Math.min(225, 2350 / a.length), sb: b && Math.min(215, 2350 / b.length)});
 export const cam = (x, y, z, tx = 0, ty = 2.6, f = 40, roll = 0) => [[x, y, z], [tx, ty, 0], f, roll];
 
 // ---- logos

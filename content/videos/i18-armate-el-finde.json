@@ -1,0 +1,42 @@
+{
+ "id": "i18-armate-el-finde",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Este finde no mires series. Armate cinco cosas con Claude, y el lunes arrancás con un equipo."
+  },
+  {
+   "id": "uno",
+   "vo": "Uno: un secretario. Lee tu correo, y te dice a quién contestarle primero."
+  },
+  {
+   "id": "dos",
+   "vo": "Dos: una segunda memoria. Le cargás tu vida una vez, y deja de preguntarte lo mismo."
+  },
+  {
+   "id": "tres",
+   "vo": "Tres: tu tablero. Plata, hábitos y pendientes, en una sola pantalla."
+  },
+  {
+   "id": "cuatro",
+   "vo": "Cuatro, mi favorita: un guionista. Diez ideas para videos, con el guion listo."
+  },
+  {
+   "id": "cinco",
+   "vo": "Y cinco: un jefe con cuatro empleados. Les das una idea, y te la destrozan antes que el mercado."
+  },
+  {
+   "id": "nada",
+   "vo": "Todo sin programar."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que siempre dice: el lunes arranco."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá FINDE, y te paso los cinco pedidos."
+  }
+ ]
+}
