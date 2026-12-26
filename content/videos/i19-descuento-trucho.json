@@ -1,0 +1,42 @@
+{
+ "id": "i19-descuento-trucho",
+ "estilo": "cine3d",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Ese descuento es trucho. Y te lo voy a demostrar."
+  },
+  {
+   "id": "dato",
+   "vo": "Midieron ciento cincuenta mil ofertas del Hot Sale. Siete de cada diez, casi no bajaron."
+  },
+  {
+   "id": "sommier",
+   "vo": "Un sommier decía: casi ochenta por ciento menos. Costaba más caro que en abril."
+  },
+  {
+   "id": "truco",
+   "vo": "La trampa es el precio tachado. Lo inflan, y el descuento parece enorme."
+  },
+  {
+   "id": "claude",
+   "vo": "Antes de pagar, preguntale a Claude. Le conectás Historial de Precios, y te dice cuánto costaba de verdad."
+  },
+  {
+   "id": "captura",
+   "vo": "¿Te mintieron? Sacale captura, y reclamá gratis en Defensa del Consumidor."
+  },
+  {
+   "id": "diez",
+   "vo": "¿Ya compraste por internet? Tenés diez días para devolverlo."
+  },
+  {
+   "id": "manda",
+   "vo": "Mandáselo al que ya tiene el carrito lleno."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá TACHADO, y te paso los pasos."
+  }
+ ]
+}
