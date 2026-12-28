@@ -17,12 +17,12 @@ export const orbita = (cx, cy, cz, r, a, y, f = 55, roll = 0) => [[cx + S(a) * r
 // ---- armado: cada plano devuelve {o, cam: [pos, mira, fov, giro], cielo, colores…}; el temblor va en ángulo, así pega igual de cerca o de lejos
 export const armarJ = (E, fin, clave) => {
   const ini = E.map((x) => x[0]); ini.forEach((x, i) => { if (i && x <= ini[i - 1]) throw new Error('plano fuera de orden ' + i); });
-  const META = {cortes: ini, fin, clave, limpio: true, latigos: ini.filter((_, i) => E[i][1].lat), titulos: E.map(([t0, m], i) => m.a && {t0: m.t0 ?? t0, t1: m.t1 ?? ini[i + 1] ?? 99, a: m.a, b: m.b, b0: m.tb, sa: m.sa, sb: m.sb, color: m.c, y: m.y, giro: m.g}).filter(Boolean),
+  const META = {cortes: ini, fin, clave, limpio: true, latigos: ini.filter((_, i) => E[i][1].lat), titulos: E.map(([t0, m], i) => m.a && {t0: m.t0 ?? t0, t1: m.t1 ?? ini[i + 1] ?? 99, a: m.a, b: m.b, b0: m.tb, sa: m.sa, sb: m.sb, color: m.c, y: m.y, giro: m.g, f: m.f}).filter(Boolean),
     golpes: E.flatMap((x) => x[1].h || []), onos: E.flatMap((x) => (x[1].o || []).map(([t, txt, x, y, size, color, giro]) => ({t, txt, x, y, size, color, giro}))), sfx: E.flatMap((x) => (x[1].s || []).map(([t, s, v]) => ({t, s, v})))};
   const escena = (t) => {
     let i = 0; while (i < E.length - 1 && t >= ini[i + 1]) i++; const t0 = ini[i], d = (ini[i + 1] ?? fin) - t0, u = t - t0, m = E[i][1], {o, cam: [p, q, f = 60, roll = 0], ...r} = E[i][2](t, u, cl(u / d), d);
     const D = Math.hypot(q[0] - p[0], q[1] - p[1], q[2] - p[2]), [sx, sy] = sac(t, m.h || [], (m.fuerza ?? 0.05)), mano = 0.0025 * D, x = sx * D + S(t * 2.3) * mano, y = sy * D + S(t * 3.1 + 1) * mano;
-    return {s: G(o.flat(4).filter(Boolean)), lejos: 700, cerca: 0.3, giro: t * 0.12, cielo: [0.25, 0.32, -1], foco: [0.5, 0.45], ...r, cam: {p, t: [q[0] + x, q[1] + y, q[2]], f, roll: roll + sx * 0.6}};
+    return {s: G(o.flat(4).filter(Boolean)), lejos: 700, cerca: 0.3, giro: t * 0.12, tm: t, cielo: [0.25, 0.32, -1], foco: [0.5, 0.45], ...r, cam: {p, t: [q[0] + x, q[1] + y, q[2]], f, roll: roll + sx * 0.6}};
   };
   return {CORTES: ini, META, escena};
 };

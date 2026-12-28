@@ -67,3 +67,10 @@ Pedido del usuario: "me mostrás el mismo ángulo siempre", quiere cosas mucho m
 - `motor.js` suma por escena: `cielo` (dirección del sol, degradé con `bg`), `niebla` [desde, hasta], `sombra` [x, y, z, radio], `vel` (líneas de velocidad), `tinte` (flash y clima). El humo cerca de la cámara tapa todo: ponerlo atrás de la acción.
 - Cortes secos (`limpio`); el barrido queda solo en los planos con `lat: 1`. Carteles grandes: `tarj` de `ciudad.js`.
 - Música: `python3 tts/musica_gigante.py j01` (después de `render.cjs`, lee los golpes) y `tts/mezcla_serie.py` la suma sola.
+
+### j02 (28/12/2026): un estilo de animación por plano
+- `estilos.js`: 24 acabados (plastilina, pixel, papel, neon, oleo, tejido, oro…) sobre las mismas piezas. Cada escena elige el suyo con `est: 'neon'`. Sin `est`, Historieta.
+- Letra del título por estilo con `f` en la escena (`pixel`, `marcador`, `mono`, `neon`, `maquina`; tabla `LETRAS` en `serie.tsx`). En el gancho usar la de siempre: `maquina` se lee mal sobre fondos cargados.
+- `img/laminas.jpg` = 96 miniaturas del robot (se rehacen con `jlaminas.js`). Música que cambia de timbre en cada corte: `python3 tts/musica_estilos.py <v>`.
+- Los carteles 3D no van en la zona del subtítulo. Para corregir un tramo: borrar sus cuadros, volver a correr `render.cjs`, renderizar solo ese rango con `--frames` y empalmar con ffmpeg.
+- Regalo de la palabra ESTILO: `docs/regalos/196-estilos` (página con buscador, publicada como artefacto).

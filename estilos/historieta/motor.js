@@ -2,6 +2,7 @@
 // pero con la geometría en caché y la tinta, los puntitos y los rayos calculados en la placa (shader).
 import * as THREE from 'three';
 import {Kit, tex} from '/marca/fuente/lib3d.js';
+import {acabado} from './estilos.js';
 export {THREE, tex};
 export const W = 1215, H = 2160;
 export const KC = {org: '#F2672A', visor: '#15121A', eye: '#FFC46B', ear: '#B9481A', hand: '#F6E7D3', green: '#3DD68C', star: '#FFE0BC', pc: '#E8D9AE', pcs: '#12161C', dark: '#2A2830', key: '#EFE6D0', cy: '#38B6C9', red: '#E2342A', phone: '#26222e', scr: '#FBF6EE', card: '#F4E9DA', wood: '#8A5432', sheet: '#E9DFD0', pillow: '#FFF6E8', skin: '#E0A27C', hair: '#2B1C18', blanket: '#38B6C9', gold: '#FFC83D', violet: '#7C5CE0', wall: '#7C5CE0', floor: '#4b34a0', off: '#8d8399', white: '#FFF7EC', lima: '#58CC02', azul: '#4285F4', cemento: '#C9BFB0', asfalto: '#4A4458', vereda: '#8E86A0', humo: '#FFF3E0', tierra: '#D9A273', noche: '#241E3A'};
@@ -67,7 +68,7 @@ function init() {
 }
 const srgb = (h) => { const c = parseInt(h.slice(1), 16); return [(c >> 16) / 255, ((c >> 8) & 255) / 255, (c & 255) / 255]; };
 const pasa = (m, t) => { quad.material = m; R.setRenderTarget(t); R.render(qs, qc); };
-export function dibujar({s, cam, bg, foco = [0.5, 0.5], giro = 0, liso = 0, cielo = null, niebla = null, tinte = [1, 1, 1], vel = 0, sombra = null, lejos = 100, cerca = 0.1}) {
+export function dibujar({s, cam, bg, foco = [0.5, 0.5], giro = 0, liso = 0, cielo = null, niebla = null, tinte = [1, 1, 1], vel = 0, sombra = null, lejos = 100, cerca = 0.1, est = null, tm = 0}) {
   if (!R) init();
   S = new THREE.Scene(); S.add(s); S.add(new THREE.HemisphereLight('#fff', '#fff', 1.5));
   const l = new THREE.DirectionalLight('#fff', 2.6); l.position.set(-7, 11, 9); l.castShadow = true; l.shadow.mapSize.set(1536, 1536); l.shadow.bias = -0.0006; l.shadow.normalBias = 0.03; Object.assign(l.shadow.camera, {left: -8, right: 8, top: 10, bottom: -6, near: 0.5, far: 60}); S.add(l);
@@ -80,5 +81,6 @@ export function dibujar({s, cam, bg, foco = [0.5, 0.5], giro = 0, liso = 0, ciel
   const U = mF.uniforms; U.c1.value.setRGB(...srgb(bg[0]), THREE.LinearSRGBColorSpace); U.c2.value.setRGB(...srgb(bg[1]), THREE.LinearSRGBColorSpace); U.foco.value.set(foco[0] * W, foco[1] * H); U.giro.value = giro; U.liso.value = liso;
   U.cielo.value = cielo ? 1 : 0; U.vel.value = vel; U.sem.value = Math.floor(giro * 60) % 97; U.tinte.value.set(...tinte); U.nie.value.set(niebla ? niebla[0] : 0, niebla ? niebla[1] : 0, cerca, lejos); if (niebla) U.cn.value.setRGB(...srgb(niebla[2] || bg[1]), THREE.LinearSRGBColorSpace);
   if (cielo) { c.updateMatrixWorld(); const q = (v) => new THREE.Vector3(...v).normalize().multiplyScalar(lejos * 0.9).add(c.position), d = q(cielo), del = d.clone().sub(c.position).dot(c.getWorldDirection(new THREE.Vector3())) > 0; d.project(c); U.sol.value.set(del ? (d.x * 0.5 + 0.5) * W : -9e3, (0.5 - d.y * 0.5) * H); const dir = c.getWorldDirection(new THREE.Vector3()); U.hor.value = Math.max(-1.5, Math.min(0.9, 0.5 - Math.tan(Math.asin(dir.y)) / (2 * Math.tan(cam.f * Math.PI / 360)))); }
-  pasa(mF, null); return R.domElement;
+  if (est && est !== 'historieta') { U.nie.value.z = cerca; U.nie.value.w = lejos; const m = acabado(est, fsq, U, W, H, U.B.value.length, {E: u(rtE.texture), tm: u(0)}); m.uniforms.tm.value = tm; pasa(m, null); } else pasa(mF, null);
+  return R.domElement;
 }

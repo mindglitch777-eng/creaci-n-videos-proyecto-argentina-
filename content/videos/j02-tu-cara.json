@@ -1,0 +1,16 @@
+{
+ "id": "j02-tu-cara",
+ "estilo": "historieta",
+ "tramos": [
+  {"id": "gancho", "vo": "Tu cara no le importa a nadie. Y es la mejor noticia del año."},
+  {"id": "creencia", "vo": "Te dijeron que para hacerte viral había que mostrarse. Mentira."},
+  {"id": "prueba", "vo": "Este canal hizo dos millones setecientas mil vistas en menos de dos meses, con videos hechos con Claude."},
+  {"id": "estilos", "vo": "Le contás una idea, y te la anima en plastilina, en historieta, en píxeles, en papel, en neón."},
+  {"id": "numero", "vo": "Hay más de ciento noventa estilos."},
+  {"id": "como", "vo": "Uno: la idea. Dos: el estilo. Tres: Claude escribe el código, y el código se hace video."},
+  {"id": "plata", "vo": "¿Y la plata? Un negocio te paga el anuncio. Una marca, los videos del mes. Y YouTube, si llegás al mínimo."},
+  {"id": "giro", "vo": "Este video también lo hizo Claude. ¿Y mi cara? Ni la viste, y llegaste hasta acá."},
+  {"id": "manda", "vo": "Mandáselo al que no sube nada por vergüenza."},
+  {"id": "cta", "vo": "Comentá ESTILO, y te paso la lista completa."}
+ ]
+}
