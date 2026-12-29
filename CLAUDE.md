@@ -81,3 +81,4 @@ Pedido del usuario: "me mostrás el mismo ángulo siempre", quiere cosas mucho m
 - Tiempos por palabra sin API: `python3 tts/alinear_ritmo.py <id>`. Con palabras repetidas (la, y, el, que) pasar el número a `w(...)`; si no, error "plano fuera de orden".
 - Música que sube un escalón en cada "peor" y corta antes de la respuesta: `python3 tts/musica_escalada.py <id>`.
 - j05 usa capturas reales de la casa 3D de `docs/regalos/plano` (atlas en `img/casa`), regalo de la palabra PLANO.
+- Antes de unir con Remotion: `node estilos/historieta/capa_titulos.cjs <v>` achica los títulos que se salen del borde (en j03 y j04 hubo que emparchar). Al empalmar un tramo sobre `out/<v>-mix.mp4`, pasar todo por `scale=in_range=pc:out_range=tv,format=yuv420p` o cambia el color.
