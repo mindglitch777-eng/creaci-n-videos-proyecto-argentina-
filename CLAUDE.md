@@ -82,3 +82,10 @@ Pedido del usuario: "me mostrás el mismo ángulo siempre", quiere cosas mucho m
 - Música que sube un escalón en cada "peor" y corta antes de la respuesta: `python3 tts/musica_escalada.py <id>`.
 - j05 usa capturas reales de la casa 3D de `docs/regalos/plano` (atlas en `img/casa`), regalo de la palabra PLANO.
 - Antes de unir con Remotion: `node estilos/historieta/capa_titulos.cjs <v>` achica los títulos que se salen del borde (en j03 y j04 hubo que emparchar). Al empalmar un tramo sobre `out/<v>-mix.mp4`, pasar todo por `scale=in_range=pc:out_range=tv,format=yuv420p` o cambia el color.
+
+## Serie "Feo contra real" (f01, 29/12/2026)
+Molde: Claude entrega una escena fea y ocho palabras la llevan a cine, una por vez. Sin voz, 36 s, 60 fps, sin Remotion.
+- `estilos/feo-real/f01-mundo.js`: una sola escena three.js con `escena(nivel 0 a 8, t, cámara, foco)`; cada nivel suma una técnica real (sombras, escala, niebla, noche, reflejos, lluvia, gente, cine). `f01.js`: guion, cámaras, textos y portada (t=100). Para el próximo ángulo: copiar los dos, cambiar el mundo y dejar el ritmo (2,4 s por palabra, el cambio cae 0,5 s después de escribirla).
+- Cuadros: `NODE_PATH=$(npm root -g) node estilos/feo-real/render.cjs f01 <carpeta> 36 60 4` (unos 25 minutos; con `t=1,2` prueba). Música que suma un instrumento por palabra: `python3 tts/musica_feo_real.py <salida.wav>`.
+- Unir: ffmpeg con `scale=in_range=pc:out_range=tv,format=yuv420p`.
+- En el texto del reel aclarar siempre que la primera versión se simplificó a propósito.
