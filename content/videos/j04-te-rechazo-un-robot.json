@@ -1,0 +1,42 @@
+{
+ "id": "j04-te-rechazo-un-robot",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "¿No te llamaron del trabajo? Capaz que te rechazó un robot. Y eso es lo menos grave."
+  },
+  {
+   "id": "promesa",
+   "vo": "Cómo ganarle te lo digo al final."
+  },
+  {
+   "id": "malo",
+   "vo": "Malo: en muchas empresas, tu currículum lo lee una IA."
+  },
+  {
+   "id": "peor",
+   "vo": "Peor: un estudio probó que prefiere los que escribió ella misma. El que escribiste vos, al fondo."
+  },
+  {
+   "id": "entrevista",
+   "vo": "Mucho peor: uno mandó a su IA a la entrevista. Y del otro lado, había otra IA. Le arreglaron un sueldo que él nunca aprobó."
+  },
+  {
+   "id": "ridiculo",
+   "vo": "¿Y lo más ridículo? No podían cortar. Chau. No, chau vos. No, chau vos."
+  },
+  {
+   "id": "pelea",
+   "vo": "Las máquinas se contratan entre ellas, y vos seguís mandando el currículum del dos mil diecinueve."
+  },
+  {
+   "id": "respuesta",
+   "vo": "¿Cómo le ganás? Pegale el aviso a Claude, y decile: sos el entrevistador más cruel de esta empresa. Haceme pedazos. Que te destroce él, y no ellos."
+  },
+  {
+   "id": "cta",
+   "vo": "Mandáselo al que busca laburo. Y comentá SUELDO."
+  }
+ ]
+}

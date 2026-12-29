@@ -1,0 +1,42 @@
+{
+ "id": "j03-tu-pin-no-sirve",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Tu PIN no sirve para nada. Y el que te vende es tu pulgar."
+  },
+  {
+   "id": "promesa",
+   "vo": "Cómo salvarte te lo digo al final. Si te lo digo ahora, te vas."
+  },
+  {
+   "id": "malo",
+   "vo": "Malo: una IA miró cinco videos de gente desbloqueando el celular. Sin ver la pantalla, sacó cuatro PIN de cinco."
+  },
+  {
+   "id": "peor",
+   "vo": "Peor: no hackeó nada. Te miró el dedo. Fue ChatGPT. Claude se negó."
+  },
+  {
+   "id": "calor",
+   "vo": "Mucho peor: tu dedo deja calor. Con una cámara térmica, otra IA leyó claves veinte segundos después."
+  },
+  {
+   "id": "verguenza",
+   "vo": "¿Y lo más vergonzoso? Uno de cada once PIN filtrados era: uno, dos, tres, cuatro. A ese no lo hackean. A ese lo saludan."
+  },
+  {
+   "id": "pelea",
+   "vo": "Y no me digas que no tenés nada que esconder. Tenés el banco ahí adentro."
+  },
+  {
+   "id": "respuesta",
+   "vo": "Ahora sí. Huella o cara. Seis números. Y la otra mano arriba, como en el cajero."
+  },
+  {
+   "id": "cta",
+   "vo": "Mandáselo al del uno, dos, tres, cuatro. Y comentá PULGAR."
+  }
+ ]
+}

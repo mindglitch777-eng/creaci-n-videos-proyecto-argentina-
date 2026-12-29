@@ -1,0 +1,42 @@
+{
+ "id": "j05-perdon-arquitectos",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Arquitectos, no miren esto. Claude les acaba de sacar el trabajo."
+  },
+  {
+   "id": "promesa",
+   "vo": "Hay una sola cosa que no puede hacer. Te la digo al final."
+  },
+  {
+   "id": "malo",
+   "vo": "Malo: una casa horrible, dibujada en una servilleta. Claude la armó en tres D."
+  },
+  {
+   "id": "peor",
+   "vo": "Peor: se camina. Entrás, desde el celular."
+  },
+  {
+   "id": "cambios",
+   "vo": "Mucho peor: sacame esa pared. La sacó. Agrandame la cocina. Listo. Sin poner mala cara, y sin cobrarte el cambio."
+  },
+  {
+   "id": "sol",
+   "vo": "¿Y lo que más duele? Te muestra a qué hora entra el sol en tu pieza. Antes de poner un ladrillo."
+  },
+  {
+   "id": "pelea",
+   "vo": "Arquitectos, los leo en los comentarios. Vengan de a uno."
+  },
+  {
+   "id": "respuesta",
+   "vo": "Ahora, lo que no puede: hacerse cargo. Si el techo se cae, Claude no va preso. El arquitecto, sí. Diseñala con Claude. Construila con un arquitecto."
+  },
+  {
+   "id": "cta",
+   "vo": "Mandáselo al que sueña con la casa. Y comentá PLANO."
+  }
+ ]
+}

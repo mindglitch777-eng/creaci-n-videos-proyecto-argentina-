@@ -1,0 +1,46 @@
+{
+ "id": "j07-control-de-mi-cuerpo",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Le di a Claude el control de mi cuerpo por un día. Terminé llorando."
+  },
+  {
+   "id": "promesa",
+   "vo": "Lo más humillante es lo que hice al final."
+  },
+  {
+   "id": "malo",
+   "vo": "Malo: a las seis, me levantó. Sin cinco minutitos más."
+  },
+  {
+   "id": "peor",
+   "vo": "Peor: quise agarrar el celular, y la mano no me hizo caso."
+  },
+  {
+   "id": "pizza",
+   "vo": "Mucho peor: iba a buscar una pizza, y las piernas me llevaron al gimnasio."
+  },
+  {
+   "id": "ex",
+   "vo": "Todavía peor: le fui a escribir a mi ex, y me apagó el pulgar."
+  },
+  {
+   "id": "libre",
+   "vo": "A la noche, lo desenchufé. ¡Libre! Me comí la pizza, le escribí a mi ex, y me clavó el visto."
+  },
+  {
+   "id": "respuesta",
+   "vo": "¿Lo más humillante? Lo volví a enchufar yo solo."
+  },
+  {
+   "id": "pelea",
+   "vo": "Es un chiste. Pero vos decís que no te maneja nadie, y mirás el celular cien veces por día."
+  },
+  {
+   "id": "cta",
+   "vo": "Claude no te mueve las piernas, pero el día te lo ordena en serio. Mandáselo al que le escribe a la ex. Y comentá CUERPO."
+  }
+ ]
+}

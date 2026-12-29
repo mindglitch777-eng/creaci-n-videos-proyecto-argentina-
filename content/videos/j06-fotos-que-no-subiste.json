@@ -1,0 +1,42 @@
+{
+ "id": "j06-fotos-que-no-subiste",
+ "estilo": "historieta",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Hay fotos tuyas en internet que vos nunca subiste. Y la peor la subió alguien de tu casa."
+  },
+  {
+   "id": "promesa",
+   "vo": "Cómo borrarlas, al final. Primero, asustate."
+  },
+  {
+   "id": "malo",
+   "vo": "Malo: el boliche, el gimnasio, la escuela. Te publicaron, y nadie te preguntó."
+  },
+  {
+   "id": "peor",
+   "vo": "Peor: una empresa juntó sesenta mil millones de fotos, sin pedir permiso, para reconocer caras."
+  },
+  {
+   "id": "ciudad",
+   "vo": "Mucho peor: una IA mira el fondo de tu foto, y dice la ciudad. En una prueba, acertó nueve de cada diez."
+  },
+  {
+   "id": "mama",
+   "vo": "¿Y la peor de todas? Vos, a los siete años, disfrazado de árbol. Pública. La subió tu mamá."
+  },
+  {
+   "id": "pelea",
+   "vo": "Y vos preocupado porque el celular te escucha."
+  },
+  {
+   "id": "respuesta",
+   "vo": "Ahora sí. Poné tu foto en Google Lens. Que Claude busque tu nombre y te arme la lista. Y que te escriba el reclamo: la ley te deja pedir que las borren."
+  },
+  {
+   "id": "cta",
+   "vo": "Mandáselo a tu mamá. Y comentá RASTRO."
+  }
+ ]
+}
