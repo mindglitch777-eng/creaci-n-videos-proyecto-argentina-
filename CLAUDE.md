@@ -74,3 +74,10 @@ Pedido del usuario: "me mostrás el mismo ángulo siempre", quiere cosas mucho m
 - `img/laminas.jpg` = 96 miniaturas del robot (se rehacen con `jlaminas.js`). Música que cambia de timbre en cada corte: `python3 tts/musica_estilos.py <v>`.
 - Los carteles 3D no van en la zona del subtítulo. Para corregir un tramo: borrar sus cuadros, volver a correr `render.cjs`, renderizar solo ese rango con `--frames` y empalmar con ffmpeg.
 - Regalo de la palabra ESTILO: `docs/regalos/196-estilos` (página con buscador, publicada como artefacto).
+
+### j03 a j07 (29/12/2026): "la respuesta al final" (regla de guion del usuario)
+- Guion: gancho que pelea, promesa ("te lo digo al final"), Malo, Peor, Mucho peor, lo más vergonzoso, pelea con el que mira, y RECIÉN AHÍ la respuesta. Cada dato peor que el anterior. Datos siempre reales, con la salvedad a la vista. Guiones en `content/videos/j0N-*.json`.
+- `elenco.js`: persona de frente con gestos (`humano`, `cabeza`), pulgar, manota, otra IA, teclado, ojo, reja. `G(...)` acepta listas pero no listas de listas: usar `flatMap`.
+- Tiempos por palabra sin API: `python3 tts/alinear_ritmo.py <id>`. Con palabras repetidas (la, y, el, que) pasar el número a `w(...)`; si no, error "plano fuera de orden".
+- Música que sube un escalón en cada "peor" y corta antes de la respuesta: `python3 tts/musica_escalada.py <id>`.
+- j05 usa capturas reales de la casa 3D de `docs/regalos/plano` (atlas en `img/casa`), regalo de la palabra PLANO.
