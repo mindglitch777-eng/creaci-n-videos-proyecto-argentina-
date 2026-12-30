@@ -34,9 +34,9 @@ def juguete(t0, t1, g=.16):
         d = .15; pon(chip(MEL[i % 8], .2), t, g, .15); 
         if i % 2 == 0: pon(chip([45, 52][i // 2 % 2], .14), t, g * .9, -.15)
         t += d; i += 1
-juguete(0, .72); juguete(1.2, 5.3)
-pon(golpe(), 0, .7, 0, .15); pon(golpe(), .72, .9, 0, .5); pon(cuerda(45, .5, .02) + cuerda(57, .5, .02) + cuerda(64, .5, .02), .72, .13, 0, .6)
-for a in (1.2, 1.75, 3.0, 3.6): pon(bombo(.25, 300, 120), a, .5)
+juguete(1.35, 5.3)
+pon(golpe(), 0, 1.0, 0, .5); pon(sube(.5), .75, .3, 0, .2); pon(cuerda(45, 1.4, .02) + cuerda(57, 1.4, .02) + cuerda(64, 1.4, .02), 0, .13, 0, .6)
+for a in (1.25, 1.75, 3.0, 3.6): pon(bombo(.25, 300, 120), a, .5)
 pon(env(np.sign(np.sin(2 * np.pi * np.cumsum(np.linspace(420, 140, int(.45 * SR))) / SR)), .01, .1), 1.75, .10)
 # capas: el compás cae justo en cada cambio
 C0 = 5.3; B = 2.4; b = .6; PAL = [7, 6, 6, 5, 8, 6, 5, 4]
@@ -84,7 +84,7 @@ def tramo(x, a, b_, f=.15):
     e = np.zeros(N); i, j = int(a * SR), min(N, int(b_ * SR)); e[i:j] = 1; k = int(f * SR); e[i:i + k] = np.linspace(0, 1, min(k, N - i)); e[max(i, j - k):j] *= np.linspace(1, 0, j - max(i, j - k)); return x * e
 for ch in (0, 1):
     ll = filt(ruido(FIN), 700, 7500) * .028 + filt(ruido(FIN), 200, 900) * .012; ci = filt(ruido(FIN), 40, 260) * .05
-    for a, z in ((.72, 1.2), (17.3, 36)): M[:, ch] += tramo(ll, a, z)
+    for a, z in ((0, 1.3), (17.3, 36)): M[:, ch] += tramo(ll, a, z)
     M[:, ch] += tramo(ci, 12.5, 36)
 for t, g in ((17.35, .5), (28.0, .32)): x = filt(ruido(3.2), 25, 170); e = np.exp(-T(3.2) * 1.1) * (1 + .6 * np.sin(T(3.2) * 11)); pon(x * e / 3 * 2.5, t, g, 0, .5)
 for t, m in ((13.4, 66), (15.9, 62), (20.3, 64)): pon(env(chip(m, .22) * 0 + np.sin(2 * np.pi * hz(m) * T(.22)) + np.sin(2 * np.pi * hz(m + 4) * T(.22)) * .8, .01, .05), t, .025, .6, .8)
