@@ -88,4 +88,5 @@ Molde: Claude entrega una escena fea y ocho palabras la llevan a cine, una por v
 - `estilos/feo-real/f01-mundo.js`: una sola escena three.js con `escena(nivel 0 a 8, t, cámara, foco)`; cada nivel suma una técnica real (sombras, escala, niebla, noche, reflejos, lluvia, gente, cine). `f01.js`: guion, cámaras, textos y portada (t=100). Para el próximo ángulo: copiar los dos, cambiar el mundo y dejar el ritmo (2,4 s por palabra, el cambio cae 0,5 s después de escribirla).
 - Cuadros: `NODE_PATH=$(npm root -g) node estilos/feo-real/render.cjs f01 <carpeta> 36 60 4` (unos 25 minutos; con `t=1,2` prueba). Música que suma un instrumento por palabra: `python3 tts/musica_feo_real.py <salida.wav>`.
 - Unir: ffmpeg con `scale=in_range=pc:out_range=tv,format=yuv420p`.
+- Voz (f01): frases cortas en `content/videos/f01-*.json`, Charon con `generar_voz.py --motor gemini --una-llamada`; `python3 tts/voz_feo_real.py voz.wav musica.wav salida.wav` clava cada frase a su palabra y baja la música debajo (tabla `F01`, sacar los cortes de los silencios). Se mezcla sin volver a renderizar.
 - En el texto del reel aclarar siempre que la primera versión se simplificó a propósito.
