@@ -1,0 +1,58 @@
+{
+ "id": "f01-buenos-aires",
+ "estilo": "feo-real",
+ "tramos": [
+  {
+   "id": "resultado",
+   "vo": "Le pedí esto a Claude."
+  },
+  {
+   "id": "torta",
+   "vo": "Y me dio esta torta."
+  },
+  {
+   "id": "ocho",
+   "vo": "Le contesté ocho palabras."
+  },
+  {
+   "id": "sombras",
+   "vo": "Sombras: para que nada flote."
+  },
+  {
+   "id": "escala",
+   "vo": "Escala: todo en medidas reales."
+  },
+  {
+   "id": "niebla",
+   "vo": "Niebla: ahora hay distancia."
+  },
+  {
+   "id": "noche",
+   "vo": "Noche: la luz sale de los faroles."
+  },
+  {
+   "id": "reflejos",
+   "vo": "Reflejos: el asfalto es un espejo."
+  },
+  {
+   "id": "lluvia",
+   "vo": "Lluvia: mirá las gotas."
+  },
+  {
+   "id": "gente",
+   "vo": "Gente: y nadie camina igual."
+  },
+  {
+   "id": "cine",
+   "vo": "Y la última: cine."
+  },
+  {
+   "id": "mismo",
+   "vo": "Es la misma avenida. Y el mismo Claude. Lo único que cambió fue cómo se lo pedí."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá CIUDAD, y te paso las ocho, en orden."
+  }
+ ]
+}
