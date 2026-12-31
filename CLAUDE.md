@@ -90,3 +90,12 @@ Molde: Claude entrega una escena fea y ocho palabras la llevan a cine, una por v
 - Unir: ffmpeg con `scale=in_range=pc:out_range=tv,format=yuv420p`.
 - Voz (f01): frases cortas en `content/videos/f01-*.json`, Charon con `generar_voz.py --motor gemini --una-llamada`; `python3 tts/voz_feo_real.py voz.wav musica.wav salida.wav` clava cada frase a su palabra y baja la música debajo (tabla `F01`, sacar los cortes de los silencios). Se mezcla sin volver a renderizar.
 - En el texto del reel aclarar siempre que la primera versión se simplificó a propósito.
+
+## Serie P, formatos outlier del nicho IA (p01 a p07, 30/12/2026)
+Un video por cada formato de IA que explotó esa semana, cada uno con mundo propio y voz. Mirar primero el reel original y copiar el formato, no la escena.
+- `estilos/formatos/`: `kit.js` (figuras orgánicas por SDF convertidas en malla, luces, posprocesado), `familia.js` y `robot.js` (elenco y Claude), `guion.js` (subtítulos por palabra y carteles), `pNN.js` (escenas, `t=100` es la portada) y `pNN.json` (tiempos por palabra). p03 es 2D en canvas (un chat que dibuja).
+- Cuadros: `cd estilos/formatos; NODE_PATH=$(npm root -g) node render.cjs pNN <carpeta> <segundos> 30 4` (retoma si se corta; `t=1,2,3` prueba). Un solo render por vez.
+- Sonido: `cd tts; python3 musica_formatos.py pNN m.wav && python3 voz_formatos.py pNN <voz.wav> m.wav salida.wav` (una función por video, golpes sincronizados a la escena; la voz baja la música).
+- Unir con ffmpeg: `scale=in_range=pc:out_range=tv,format=yuv420p`, crf 20 y `-maxrate 14M`.
+- Formatos: p01 preguntas incómodas de fin de año, p02 historia animada, p03 chat que dibuja, p04 boxeo de IA, p05 programador contra IA, p06 "lo dibujó Claude con código" + reto corporal, p07 palabras que lo vuelven real (aclarar siempre que la primera versión se simplificó a propósito).
+- Errores que ya pasaron: personajes o plantas que tapan la cámara, huesos de la mano que se funden (bajar `k`), giros al revés vistos por el espectador, carteles que pisan la cabeza.
