@@ -299,18 +299,18 @@
   "comentario": ""
  },
  {
-  "id": "i06",
+  "id": "i16",
   "fecha": "2027-01-07",
   "hora": "20:00",
-  "ok": true,
-  "titulo": "Las fotos de tu familia",
+  "ok": false,
+  "titulo": "Una foto a un libro",
   "redes": [
    "instagram",
    "tiktok"
   ],
-  "video": "https://raw.githubusercontent.com/mindglitch777-eng/creaci-n-videos-proyecto-argentina-/claude/project-thread-sz57d9/borradores/i06-foto-familia.mp4",
-  "portada": "https://raw.githubusercontent.com/mindglitch777-eng/creaci-n-videos-proyecto-argentina-/claude/project-thread-sz57d9/borradores/i06-foto-familia-portada.jpg",
-  "texto": "Cada año se borran un poco más. Rescatá una esta semana y mirá la cara de tu vieja. Comentá RECUERDO y te paso los textos para copiar.\n#familia #recuerdos #fotosantiguas #chatgpt",
-  "comentario": ""
+  "video": "https://raw.githubusercontent.com/mindglitch777-eng/creaci-n-videos-proyecto-argentina-/claude/project-thread-sz57d9/borradores/i16-foto-al-libro.mp4",
+  "portada": "https://raw.githubusercontent.com/mindglitch777-eng/creaci-n-videos-proyecto-argentina-/claude/project-thread-sz57d9/borradores/i16-foto-al-libro-portada.jpg",
+  "texto": "Una foto, una palabra, y Claude te da vuelta el libro entero.\nMandáselo al que compra libros y no los termina.\n#libros #claude #estudiar #inteligenciaartificial",
+  "comentario": "Comentá LIBRO y te mando las 5 palabras listas para guardar 👇"
  }
 ]
