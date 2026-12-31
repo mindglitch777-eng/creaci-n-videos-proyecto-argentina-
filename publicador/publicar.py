@@ -115,15 +115,16 @@ class Redes:
     def tiktok(self, p):
         f = str(Path(self.tmp) / f"{p['id']}.mp4")
         urllib.request.urlretrieve(p["video"], f)
-        d = self.usar("TIKTOK_UPLOAD_VIDEO", {"file_to_upload": f, "caption": p["texto"], "publish": True,
-                                              "privacy_level": "PUBLIC_TO_EVERYONE", "is_aigc": True}, "tiktok")
+        # TikTok no deja publicar en público desde una app sin auditar (403, 31/12): va a la bandeja
+        # y el usuario lo publica desde la notificación, pegando el texto.
+        d = self.usar("TIKTOK_UPLOAD_VIDEO", {"file_to_upload": f, "publish": False}, "tiktok")
         pid = d.get("publish_id") or d.get("data", {}).get("publish_id")
         for i in range(12):
             time.sleep(10)
             s = self.usar("TIKTOK_FETCH_PUBLISH_STATUS", {"publish_id": pid}, "tiktok")
             s = s.get("data", s)
-            if s.get("status") == "PUBLISH_COMPLETE":
-                return {"estado": "publicado", "media": pid}
+            if s.get("status") in ("SEND_TO_USER_INBOX", "PUBLISH_COMPLETE"):
+                return {"estado": "en la bandeja", "media": pid}
             if s.get("status") == "FAILED":
                 raise RuntimeError(f"TikTok lo rechazó: {s.get('fail_reason')}")
         return {"estado": "enviado", "media": pid}
