@@ -1,0 +1,34 @@
+{
+ "id": "p04-claude-contra-chatgpt",
+ "estilo": "formatos",
+ "tramos": [
+  {
+   "id": "t0",
+   "vo": "¡Claude contra ChatGPT! ¡Suena la campana!"
+  },
+  {
+   "id": "t1",
+   "vo": "¡Pega Claude! ¡Responde ChatGPT! ¡Están parejísimos!"
+  },
+  {
+   "id": "t2",
+   "vo": "¡Pará, pará! ¡Se mete uno del público!"
+  },
+  {
+   "id": "t3",
+   "vo": "Les pide: haceme algo copado. ¿Algo copado? ¿Qué es algo copado?"
+  },
+  {
+   "id": "t4",
+   "vo": "Se miran los dos... ¡Nocaut! ¡Nocaut doble, al que pide mal!"
+  },
+  {
+   "id": "t5",
+   "vo": "La pelea no es entre las IA. Es con tu pedido."
+  },
+  {
+   "id": "t6",
+   "vo": "Comentá ROUND, y te paso los cinco golpes para pedir bien."
+  }
+ ]
+}

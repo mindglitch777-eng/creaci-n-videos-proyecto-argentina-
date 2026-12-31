@@ -1,0 +1,46 @@
+{
+ "id": "p07-un-dinosaurio",
+ "estilo": "formatos",
+ "tramos": [
+  {
+   "id": "t0",
+   "vo": "Le pedí a Claude un dinosaurio. Me dio esto."
+  },
+  {
+   "id": "t1",
+   "vo": "No le dije mejoralo. Le dije seis palabras."
+  },
+  {
+   "id": "t2",
+   "vo": "Huesos."
+  },
+  {
+   "id": "t3",
+   "vo": "Piel."
+  },
+  {
+   "id": "t4",
+   "vo": "Peso."
+  },
+  {
+   "id": "t5",
+   "vo": "Selva."
+  },
+  {
+   "id": "t6",
+   "vo": "Tormenta."
+  },
+  {
+   "id": "t7",
+   "vo": "Hambre."
+  },
+  {
+   "id": "t8",
+   "vo": "Es el mismo bicho. Cambió el pedido."
+  },
+  {
+   "id": "t9",
+   "vo": "Comentá DINO, y te paso las seis."
+  }
+ ]
+}

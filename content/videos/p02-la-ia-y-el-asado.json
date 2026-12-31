@@ -1,0 +1,46 @@
+{
+ "id": "p02-la-ia-y-el-asado",
+ "estilo": "formatos",
+ "tramos": [
+  {
+   "id": "ia",
+   "vo": "Nene: ¡Pa! ¡La inteligencia artificial tomó el control del mundo!"
+  },
+  {
+   "id": "falta",
+   "vo": "Viejo: Ajá. Le falta."
+  },
+  {
+   "id": "ala",
+   "vo": "Nene: ¿A la inteligencia artificial?"
+  },
+  {
+   "id": "vacio",
+   "vo": "Viejo: Al vacío."
+  },
+  {
+   "id": "casa",
+   "vo": "Nene: ¡Papá! ¡Los robots se llevan la casa!"
+  },
+  {
+   "id": "puerta",
+   "vo": "Viejo: Que cierren la puerta, que entra tierra."
+  },
+  {
+   "id": "todos",
+   "vo": "Nene: ¡Nos van a reemplazar a todos!"
+  },
+  {
+   "id": "parrilla",
+   "vo": "Viejo: Que vengan a hacer el fuego, a ver."
+  },
+  {
+   "id": "mesa",
+   "vo": "Viejo: Ahora sí. A la mesa."
+  },
+  {
+   "id": "aplauso",
+   "vo": "Nene: ¡Un aplauso para el asador!"
+  }
+ ]
+}

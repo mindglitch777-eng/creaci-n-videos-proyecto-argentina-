@@ -153,6 +153,12 @@ class Gemini:
             raise SystemExit("Falta GEMINI_API_KEY (creala gratis en https://aistudio.google.com/apikey).")
         self.voz, self.modelo, self.estilo = voz, modelo, estilo
 
+    def partes(self, texto: str) -> list[dict]:
+        if not self.voces:
+            return [{"text": f"{self.estilo} {texto}".strip()}]
+        lineas = [l.split(":", 1) for l in texto.splitlines() if ":" in l]  # diálogo: una parte por línea, con su personaje
+        return [{"text": (self.estilo + " " if i == 0 else "") + t.strip(), "speechMetadata": {"speaker": n.strip()}} for i, (n, t) in enumerate(lineas)]
+
     def decir(self, texto: str) -> np.ndarray:
         import io
         import time
@@ -162,7 +168,7 @@ class Gemini:
         else:
             speech = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": self.voz}}}
         cuerpo = {
-            "contents": [{"parts": [{"text": f"{self.estilo} {texto}".strip()}]}],
+            "contents": [{"parts": self.partes(texto)}],
             "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": speech},
         }
         for intento in range(12):

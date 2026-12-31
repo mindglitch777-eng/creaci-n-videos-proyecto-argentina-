@@ -1,0 +1,30 @@
+{
+ "id": "p01-tres-preguntas",
+ "estilo": "formatos",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Tres preguntas para hacerle a Claude antes del treinta y uno. La última duele."
+  },
+  {
+   "id": "uno",
+   "vo": "Uno. ¿Qué vengo diciendo que voy a hacer, y no hago hace un año?"
+  },
+  {
+   "id": "dos",
+   "vo": "Dos. ¿A quién le echo la culpa, de algo que depende de mí?"
+  },
+  {
+   "id": "tres",
+   "vo": "Y tres. Si el año que viene me sale igual que este, ¿qué voy a estar lamentando?"
+  },
+  {
+   "id": "pero",
+   "vo": "Ojo. Si no le contás nada de tu vida, te contesta un horóscopo. Contale cómo fue tu año, sin mentirle."
+  },
+  {
+   "id": "cta",
+   "vo": "Comentá ESPEJO, y te paso las tres completas."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "p05-un-programador-contra-tres-ia",
+ "estilo": "formatos",
+ "tramos": [
+  {
+   "id": "t0",
+   "vo": "Un programador contra tres IA. El que hace el puente, gana."
+  },
+  {
+   "id": "t1",
+   "vo": "La primera terminó en dos segundos. Le falta el medio."
+  },
+  {
+   "id": "t2",
+   "vo": "La segunda lo hizo hermoso. Apunta para cualquier lado."
+  },
+  {
+   "id": "t3",
+   "vo": "La tercera preguntó: ¿qué va a pasar por arriba?"
+  },
+  {
+   "id": "t4",
+   "vo": "El programador sigue tomando mate."
+  },
+  {
+   "id": "t5",
+   "vo": "Ahora, la prueba. Pasa un camión."
+  },
+  {
+   "id": "t6",
+   "vo": "Se cae. Se pierde. Aguanta."
+  },
+  {
+   "id": "t7",
+   "vo": "¿Y el programador? Puso la firma."
+  },
+  {
+   "id": "t8",
+   "vo": "Comentá PUENTE, y te paso la pregunta que hay que hacerle."
+  }
+ ]
+}

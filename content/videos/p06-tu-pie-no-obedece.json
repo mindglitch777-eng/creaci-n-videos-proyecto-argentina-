@@ -1,0 +1,34 @@
+{
+ "id": "p06-tu-pie-no-obedece",
+ "estilo": "formatos",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Tu pie no te hace caso. Y te lo demuestro ahora."
+  },
+  {
+   "id": "pie",
+   "vo": "Levantá el pie derecho, y hacelo girar para la derecha."
+  },
+  {
+   "id": "seis",
+   "vo": "Sin frenar, dibujá un seis en el aire, con la mano derecha."
+  },
+  {
+   "id": "viste",
+   "vo": "¿Viste? Tu pie se dio vuelta solo."
+  },
+  {
+   "id": "porque",
+   "vo": "La mano derecha y el pie derecho los maneja el mismo lado del cerebro: el izquierdo. Y le cuesta muchísimo mandar dos giros opuestos a la vez."
+  },
+  {
+   "id": "truco",
+   "vo": "Ahora probá con la mano izquierda. Sale más fácil, porque la maneja el otro lado."
+  },
+  {
+   "id": "claude",
+   "vo": "Y todo esto lo dibujó Claude, escribiendo código. Comentá PIE, y te paso el pedido."
+  }
+ ]
+}
