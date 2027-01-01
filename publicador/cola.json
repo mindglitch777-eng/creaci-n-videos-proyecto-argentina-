@@ -30,6 +30,21 @@
   "comentario": "Comentá DINO y te mando los seis pedidos para copiar y pegar. ¿Qué bicho hago ahora? El que más se repita, sale."
  },
  {
+  "id": "i09",
+  "fecha": "2027-01-01",
+  "hora": "19:00",
+  "ok": true,
+  "titulo": "Cinco empleados gratis",
+  "redes": [
+   "instagram",
+   "tiktok"
+  ],
+  "video": "https://raw.githubusercontent.com/mindglitch777-eng/creaci-n-videos-proyecto-argentina-/claude/project-thread-sz57d9/borradores/i09-cinco-empleados.mp4",
+  "portada": "https://raw.githubusercontent.com/mindglitch777-eng/creaci-n-videos-proyecto-argentina-/claude/project-thread-sz57d9/borradores/i09-cinco-empleados-portada.jpg",
+  "texto": "Los tenés adentro del celular y los usás para decirles hola. ¿A cuál despertás primero? Comentá EQUIPO y te paso las cinco frases.\n#claude #productividad #inteligenciaartificial #emprendedores #organizacion",
+  "comentario": ""
+ },
+ {
   "id": "i02",
   "fecha": "2027-01-02",
   "hora": "12:00",
