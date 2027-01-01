@@ -1,6 +1,8 @@
 {
  "i02/tiktok": {
-  "estado": "intentando",
+  "estado": "en buffer",
+  "post": "6b3837d15491fab3506a302d",
+  "sale": "2027-01-02T15:00:00.000Z",
   "cuando": "2027-01-01T20:33-03:00"
  }
 }
