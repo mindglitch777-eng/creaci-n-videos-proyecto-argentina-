@@ -103,9 +103,6 @@ def main():
     c = canal()
     print(f"Canal correcto: {c['service']} {c['name']}")
     if orden["accion"] == "probar":
-        for t in ("PostInput", "PostPublishingError", "CreatePostInput", "PostInputMetaData", "TikTokPostMetadataInput", "PostStatus"):
-            x = gql('{__type(name:"%s"){name fields{name} enumValues{name} inputFields{name type{name kind ofType{name}}}}}' % t)["__type"]
-            print(t, x and {k: [(f["name"], (f.get("type") or {}).get("name") or ((f.get("type") or {}).get("ofType") or {}).get("name")) for f in v] for k, v in x.items() if isinstance(v, list)})
         return 0
     enviados = {k: v for k, v in estado.items() if v.get("estado") == "en buffer"}
     fallas = 0
