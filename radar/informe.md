@@ -1,5 +1,9 @@
 # Radar viral, 01/01/2027 21:43 (hora argentina)
 
+- Aviso: falta el secreto YOUTUBE_API_KEY: no busqué videos nuevos.
+- Aviso: falta el secreto GEMINI_API_KEY: no miré videos.
+- Aviso: falta el secreto COMPOSIO_API_KEY: uso las últimas vistas nuestras guardadas.
+
 Lo normal nuestro en Instagram: 134 vistas.
 
 ## Moldes, del mejor al peor
