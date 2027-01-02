@@ -1,8 +1,4 @@
-# Radar viral, 01/01/2027 21:43 (hora argentina)
-
-- Aviso: falta el secreto YOUTUBE_API_KEY: no busqué videos nuevos.
-- Aviso: falta el secreto GEMINI_API_KEY: no miré videos.
-- Aviso: falta el secreto COMPOSIO_API_KEY: uso las últimas vistas nuestras guardadas.
+# Radar viral, 01/01/2027 21:44 (hora argentina)
 
 Lo normal nuestro en Instagram: 134 vistas.
 
@@ -10,35 +6,36 @@ Lo normal nuestro en Instagram: 134 vistas.
 
 | Molde | Cuentas que rompieron | Videos nuestros | Corrección propia | Puntaje |
 |---|---|---|---|---|
+| feo_real | 2 | 2 | x3.13 | 4.7 |
 | pregunta | 5 | 1 | x1.06 | 4.06 |
 | foto | 3 | 0 | x1.0 | 3.81 |
-| feo_real | 2 | 2 | x2.46 | 3.7 |
-| hacelo_vos | 6 | 5 | x1.1 | 3.27 |
+| hacelo_vos | 6 | 5 | x1.11 | 3.29 |
 | mal_bien | 1 | 1 | x1.16 | 2.93 |
 | hallazgo | 1 | 4 | x1.21 | 2.93 |
 | celular | 1 | 0 | x1.0 | 2.53 |
 | mato_a | 0 | 5 | x1.13 | 0.0 |
 | duelo | 0 | 1 | x1.02 | 0.0 |
-| humor | 0 | 2 | x1.22 | 0.0 |
+| humor | 0 | 3 | x1.17 | 0.0 |
 | acusacion | 0 | 3 | x0.92 | 0.0 |
 
 ## Próximos 21 videos
 
-- 4 hermanos de «Le pedí a Claude Buenos Aires y me dio una torta de cumpleaños con autos que flotan.»
+- 3 hermanos de «Le pedí a Claude Buenos Aires y me dio una torta de cumpleaños con autos que flotan.»
 - 3 hermanos de «DEJA de mirar series y arma cosas con CLAUDE»
-- 3 hermanos de «CLAUDE acaba de matar a EXCEL»
-- 3 con el molde pregunta
+- 2 hermanos de «CLAUDE acaba de matar a EXCEL»
+- 2 hermanos de «Le pedí a Claude un dinosaurio y me dio un sapo con dientes. Bueno, sin dientes.»
+- 3 con el molde feo_real
+- 2 con el molde pregunta
 - 2 con el molde foto
-- 2 con el molde feo_real
 - 2 con el molde hacelo_vos
 - 2 con el molde mal_bien
 
 ## Nuestros que rompieron: sacarles hermanos ya
 
-- x10.8 [Le pedí a Claude Buenos Aires y me dio una torta de cumpleaños con autos que flotan.](https://www.instagram.com/reel/DhqDrmwPUw7/)
+- x10.9 [Le pedí a Claude Buenos Aires y me dio una torta de cumpleaños con autos que flotan.](https://www.instagram.com/reel/DhqDrmwPUw7/)
 - x10.3 [DEJA de mirar series y arma cosas con CLAUDE](https://www.instagram.com/reel/DhZVlvlhg4K/)
 - x9.2 [CLAUDE acaba de matar a EXCEL](https://www.instagram.com/reel/DhY-8a0pl1y/)
-- x3.4 [Le pedí a Claude un dinosaurio y me dio un sapo con dientes. Bueno, sin dientes.](https://www.instagram.com/reel/DhqExSPBvpm/)
+- x8.8 [Le pedí a Claude un dinosaurio y me dio un sapo con dientes. Bueno, sin dientes.](https://www.instagram.com/reel/DhqExSPBvpm/)
 - x3.4 [¿Cuál de las tres ya le contaste? 👀 Comentá CANDADO y te paso dónde se apaga en los dos.](https://www.instagram.com/reel/DhT35Mcv0Y3/)
 
 ## Los 15 de afuera que más rompieron
