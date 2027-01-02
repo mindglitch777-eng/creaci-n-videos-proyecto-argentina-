@@ -91,7 +91,7 @@ def programar(p, c, asset):
 
 
 def mirar(pid):
-    return gql("{post(input:{id:%s}){id status sentAt externalLink error{message}}}" % json.dumps(pid))["post"]
+    return gql("{post(input:{id:%s}){id status dueAt sentAt externalLink error{message rawError}}}" % json.dumps(pid))["post"]
 
 
 def main():
@@ -101,11 +101,11 @@ def main():
     orden, estado = leer(AQUI / "orden.json", {"accion": "probar"}), leer(ESTADO, {})
     sello = lambda: datetime.now(AR).isoformat(timespec="minutes")
     c = canal()
-    print(f"Canal correcto: {c['service']} {c['name']}")
+    print(f"Canal correcto: {c['service']} {c['name']}", "(cola en pausa)" if c.get("isQueuePaused") else "")
     if orden["accion"] == "probar":
         return 0
     enviados = {k: v for k, v in estado.items() if v.get("estado") == "en buffer"}
-    fallas = 0
+    fallas, cambios = 0, False
     for k, v in enviados.items():
         s = mirar(v["post"])
         print(k, s)
@@ -113,7 +113,8 @@ def main():
             estado[k] = {"estado": "publicado" if s["status"] == "sent" else "fallo", "post": v["post"],
                          "enlace": s.get("externalLink"), "detalle": (s.get("error") or {}).get("message"), "cuando": sello()}
             fallas += s["status"] == "error"
-    if enviados and orden["accion"] == "estado":
+            cambios = True
+    if cambios:
         guardar(estado, "Buffer: anota qué salió")
     if orden["accion"] != "cargar":
         return 1 if fallas else 0
