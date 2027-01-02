@@ -1,0 +1,58 @@
+{
+ "id": "b01-el-bondi",
+ "estilo": "feo-real",
+ "tramos": [
+  {
+   "id": "colectivo",
+   "vo": "Le pedí un colectivo a Claude."
+  },
+  {
+   "id": "ladrillo",
+   "vo": "Me hizo un ladrillo con ruedas."
+  },
+  {
+   "id": "ocho",
+   "vo": "Ocho palabras después, te subís."
+  },
+  {
+   "id": "forma",
+   "vo": "Forma. Bueno, es una heladera."
+  },
+  {
+   "id": "chapa",
+   "vo": "Chapa. Empieza a dar miedo."
+  },
+  {
+   "id": "fileteado",
+   "vo": "Fileteado. Ahora sí es argentino."
+  },
+  {
+   "id": "peso",
+   "vo": "Peso. Frena como frenan todos."
+  },
+  {
+   "id": "calle",
+   "vo": "Calle. Mirá al chofer: no hay nadie."
+  },
+  {
+   "id": "lluvia",
+   "vo": "Lluvia. Y vos en la parada."
+  },
+  {
+   "id": "gente",
+   "vo": "Gente. Y ningún asiento."
+  },
+  {
+   "id": "cine",
+   "vo": "Cine. Dale, subite."
+  },
+  {
+   "id": "quien",
+   "vo": "¿Y quién maneja?"
+  },
+  {
+   "id": "el",
+   "vo": "Él."
+  }
+ ]
+}
