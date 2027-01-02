@@ -20,6 +20,7 @@ MODOS = {
     'j04': (124, 38, 'sierra', [0, 0, None, 0, 7, None, 6, None, 0, 0, None, 0, 3, None, 1, None]),
     'j05': (132, 43, 'marimba', [0, None, 4, 7, None, 4, 9, None, 7, None, 4, 0, None, 2, 4, None]),
     'j06': (112, 45, 'cajita', [0, None, 7, None, 3, None, 8, 7, None, 0, None, 3, 2, None, -1, None]),
+    'i40': (126, 41, 'marimba', [0, None, 4, 7, None, 12, None, 7, 9, None, 7, 4, None, 7, 2, None]),
     'j07': (146, 41, 'tuba', [0, None, 7, None, 0, None, 7, None, 5, None, 0, None, 7, 6, 5, 4]),
 }
 
@@ -57,7 +58,7 @@ def main():
     meta = json.loads((RAIZ / 'public/historieta' / f'{v}.json').read_text())
     tramos = json.loads((RAIZ / 'public/voz' / ident / 'timeline.json').read_text())['tramos']
     ini = {t['id']: t['inicioMs'] / 1000 for t in tramos}
-    fin, resp = meta['fin'], ini['respuesta']
+    fin, resp = meta['fin'], ini.get('respuesta', ini.get('cta'))
     sube = [ini[t['id']] for t in tramos if ini[t['id']] < resp][2:]  # cada "peor" es un escalón
     y = np.zeros(int(fin * SR) + SR * 2)
 

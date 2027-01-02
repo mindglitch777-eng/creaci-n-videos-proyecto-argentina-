@@ -55,6 +55,7 @@ Pedido del usuario: animación AGRESIVA y FUERTE, muy fluida. Mismos dos estilos
 - En Historieta, `tit(a, b, tb)` (en `serie.js`) arma el título con el tamaño justo para que no se corte.
 - `cae(t, a)` se clava justo en el momento `a`; el golpe (`h`) lleva ese mismo momento. Zona visible: x ±2.3 en z=0 (±1.5 cerca de cámara), y 0–5.
 - Hoja de control: `render.cjs iNN <carpeta> t=1,2,3`. Final: `render.cjs iNN <carpeta> <segundos> 60 4` → ffmpeg a `public/historieta/iNN.mp4` → `npx remotion render src/index.ts <id>` (`src/historieta/serie.tsx`: títulos, latigazos, subtítulos, sonido).
+- i40 (canal de YouTube como prueba, Cine 3D): la captura es `estilos/historieta/img/captura4m.jpg` (1080x1512, sin barra de estado ni lista de videos); para actualizar el número se reemplaza ese archivo y se vuelve a renderizar. El gancho es un trozo de voz aparte (`tramos/gancho.wav`). Nunca decir nombre ni tema del canal.
 
 ## Outliers sin voz (d2, 23/12/2026)
 `d2-claude-te-pide-permiso` y `d3-infidelidad-con-claude` (escenas `d3.js`, música `tts/musica_infiel.py`): Cine 3D a 60 fps, sin Remotion ni voz. Escenas en `estilos/historieta/d2.js`, música sintetizada (dominio público) en `tts/musica_permiso.py`, armado con `estilos/historieta/final_mudo.cjs` (textos por video adentro). La cámara apunta a y≈2.85 para dejar lugar al texto POV arriba.

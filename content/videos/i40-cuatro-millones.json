@@ -1,0 +1,46 @@
+{
+ "id": "i40-cuatro-millones",
+ "estilo": "cine3d",
+ "tramos": [
+  {
+   "id": "gancho",
+   "vo": "Así moneticé mi canal con Claude."
+  },
+  {
+   "id": "millones",
+   "vo": "Casi cuatro millones de vistas. ¿Usás Claude, y no sabés por dónde empezar? Empezá con esto."
+  },
+  {
+   "id": "prueba",
+   "vo": "Canal nuevo, desde cero, con el celular. Son cinco pasos, y el cuarto va al revés de lo que te enseñaron."
+  },
+  {
+   "id": "uno",
+   "vo": "Uno: Claude mira lo que ya explotó. Antes de inventar nada, cruzamos más de seis mil videos."
+  },
+  {
+   "id": "dos",
+   "vo": "Dos: el primer cuadro decide. Con uno oscuro se quedó el doce por ciento. Con uno claro y en movimiento, la mitad."
+  },
+  {
+   "id": "tres",
+   "vo": "Tres: abrí una pregunta que solo se contesta mirando."
+  },
+  {
+   "id": "cuatro",
+   "vo": "Cuatro: cuando llega la respuesta, cortá. Sin despedida, sin seguime."
+  },
+  {
+   "id": "premio",
+   "vo": "En octubre miraban dos tercios de cada video. En diciembre, más de una vez y media."
+  },
+  {
+   "id": "cinco",
+   "vo": "Cinco: lo que no funciona, se va. Ya saqué once formatos."
+  },
+  {
+   "id": "cta",
+   "vo": "En este video usé tres de los cinco con vos. ¿Los viste? Comentá CANAL y te paso los cinco pedidos."
+  }
+ ]
+}
