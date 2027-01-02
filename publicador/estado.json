@@ -43,7 +43,9 @@
   "cuando": "2027-01-02T12:07-03:00"
  },
  "p05/tiktok": {
-  "estado": "intentando",
+  "estado": "en buffer",
+  "post": "6b3912cf5871fb99d50da044",
+  "sale": "2027-01-04T23:00:00.000Z",
   "cuando": "2027-01-02T12:07-03:00"
  }
 }
