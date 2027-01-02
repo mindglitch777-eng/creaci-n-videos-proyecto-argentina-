@@ -1,0 +1,35 @@
+name: Radar viral
+on:
+  schedule:
+    - cron: "40 9 * * *" # 6:40 de Argentina
+  push:
+    branches: [claude/project-thread-arb5dd]
+    paths: [radar/orden.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: radar
+  cancel-in-progress: false
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q composio==0.37.0
+      - run: python radar/radar.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
+      - run: |
+          git config user.name "Radar"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add radar
+          git diff --cached --quiet && exit 0
+          git commit -m "Radar: datos del día"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase; done; exit 1
