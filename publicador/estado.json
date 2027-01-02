@@ -1,8 +1,9 @@
 {
  "i02/tiktok": {
-  "estado": "en buffer",
+  "estado": "publicado",
   "post": "6b3837d15491fab3506a302d",
-  "sale": "2027-01-02T15:00:00.000Z",
-  "cuando": "2027-01-01T20:33-03:00"
+  "enlace": "https://tiktok.com/@en.accin.ia/video/7726226000610118964",
+  "detalle": null,
+  "cuando": "2027-01-02T12:06-03:00"
  }
 }
