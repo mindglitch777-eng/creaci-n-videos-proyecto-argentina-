@@ -8,6 +8,8 @@ Busca videos cortos de IA en español que rompieron, los mira enteros y dice qu�
 - `config.json`: búsquedas, cortes y moldes.
 - `orden.json`: cambiarlo y subirlo dispara una corrida desde esta rama. El horario diario anda recién cuando esto esté en `main`.
 
+**La búsqueda corre en `proyecto-youtube-futbol-quiz`, carpeta `radar_ia/`**, porque ahí ya están las claves de YouTube y Gemini. Este código es la copia de referencia: si cambia acá, copiarlo allá. Antes de una tanda, traer de ahí `afuera.json`.
+
 Secretos: `YOUTUBE_API_KEY` y `GEMINI_API_KEY` (gratis), `COMPOSIO_API_KEY` (opcional, lee nuestras vistas).
 
 Probar: `python radar/test_radar.py`. Recalcular sin red: `python radar/radar.py --informe`.
