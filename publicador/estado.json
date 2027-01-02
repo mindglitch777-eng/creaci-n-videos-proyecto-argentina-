@@ -1,0 +1,51 @@
+{
+ "i02/tiktok": {
+  "estado": "publicado",
+  "post": "6b3837d15491fab3506a302d",
+  "enlace": "https://tiktok.com/@en.accin.ia/video/7726226000610118964",
+  "detalle": null,
+  "cuando": "2027-01-02T12:06-03:00"
+ },
+ "p04/tiktok": {
+  "estado": "en buffer",
+  "post": "6b3912b2392b2fb2d356cc4c",
+  "sale": "2027-01-02T20:00:00.000Z",
+  "cuando": "2027-01-02T12:07-03:00"
+ },
+ "j07/tiktok": {
+  "estado": "en buffer",
+  "post": "6b3912b757624d7ef761f7a0",
+  "sale": "2027-01-02T23:00:00.000Z",
+  "cuando": "2027-01-02T12:07-03:00"
+ },
+ "j06/tiktok": {
+  "estado": "en buffer",
+  "post": "6b3912bc57624d7ef761f957",
+  "sale": "2027-01-03T15:00:00.000Z",
+  "cuando": "2027-01-02T12:07-03:00"
+ },
+ "d3/tiktok": {
+  "estado": "en buffer",
+  "post": "6b3912c06f411e80c71e349f",
+  "sale": "2027-01-03T23:00:00.000Z",
+  "cuando": "2027-01-02T12:07-03:00"
+ },
+ "i10/tiktok": {
+  "estado": "en buffer",
+  "post": "6b3912c57dc5efb273ddddd4",
+  "sale": "2027-01-04T15:00:00.000Z",
+  "cuando": "2027-01-02T12:07-03:00"
+ },
+ "i15/tiktok": {
+  "estado": "en buffer",
+  "post": "6b3912ca392b2fb2d356d791",
+  "sale": "2027-01-04T20:00:00.000Z",
+  "cuando": "2027-01-02T12:07-03:00"
+ },
+ "p05/tiktok": {
+  "estado": "en buffer",
+  "post": "6b3912cf5871fb99d50da044",
+  "sale": "2027-01-04T23:00:00.000Z",
+  "cuando": "2027-01-02T12:07-03:00"
+ }
+}
